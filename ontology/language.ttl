@@ -1,0 +1,91 @@
+@prefix aria: <https://hiltonroscoe.com/ns/gufo/aria#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix gufo: <http://purl.org/nemo/gufo#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#language> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/aria#> ;
+    dc:title "WAI-ARIA 1.2 language"@en ;
+    rdfs:comment "Language, conformance, and violation module. Imports the spine only. No owner axiom of markup:FormalLanguage, markup:Recommendation, markup:Constraint, or markup:Violation is false of the subclasses here. DOM exposure is a constraint of this recommendation. It does not import https://hiltonroscoe.com/ns/gufo/dom#."@en .
+
+aria:WaiAria a owl:Class, gufo:AbstractIndividualType ;
+    rdfs:subClassOf markup:FormalLanguage ;
+    rdfs:label "WAI-ARIA"@en ;
+    rdfs:comment "Particular: abstract individual. Stereotype: AbstractIndividualType. The rule-set stated by the recommendation of 6 June 2023. No owner axiom of markup:FormalLanguage is false of this class."@en ;
+    cov:clauseNumber "x1-introduction" .
+
+aria:WaiAriaRecommendation a owl:Class, gufo:SubKind ;
+    rdfs:subClassOf markup:Recommendation ;
+    rdfs:label "WAI-ARIA recommendation"@en ;
+    rdfs:comment "Particular: object, via markup:Recommendation. Stereotype: SubKind. The W3C Recommendation of 6 June 2023. No owner axiom of markup:Recommendation is false of this class."@en ;
+    cov:clauseNumber "x3-conformance" .
+
+aria:Conformance a owl:Class, gufo:AbstractIndividualType ;
+    rdfs:subClassOf markup:Constraint ;
+    rdfs:label "conformance"@en ;
+    rdfs:comment "Particular: abstract individual. Stereotype: AbstractIndividualType. The conformance rule for authors, user agents, and checkers. No owner axiom of markup:Constraint is false of this class."@en ;
+    cov:clauseNumber "x3-conformance" .
+
+aria:NonInterference a owl:Class, gufo:AbstractIndividualType ;
+    rdfs:subClassOf markup:Constraint ;
+    rdfs:label "non-interference"@en ;
+    rdfs:comment "Particular: abstract individual. Stereotype: AbstractIndividualType. Using a WAI-ARIA feature leaves host-language behavior unchanged except where this recommendation states a change. No owner axiom of markup:Constraint is false of this class."@en ;
+    cov:clauseNumber "x3-1-non-interference-with-the-host-language" .
+
+aria:DomExposure a owl:Class, gufo:AbstractIndividualType ;
+    rdfs:subClassOf markup:Constraint ;
+    rdfs:label "DOM exposure"@en ;
+    rdfs:comment "Particular: abstract individual. Stereotype: AbstractIndividualType. Every WAI-ARIA feature a host exposes is available through the DOM. This is a constraint of this recommendation. It does not import the DOM ontology. No owner axiom of markup:Constraint is false of this class."@en ;
+    cov:clauseNumber "x3-2-all-wai-aria-in-dom" .
+
+aria:AtNotification a owl:Class, gufo:EventType ;
+    rdfs:subClassOf gufo:Event ;
+    rdfs:label "assistive technology notification"@en ;
+    rdfs:comment "An event in which an assistive technology notifies an application of a change. Particular: event. Stereotype: EventType."@en ;
+    cov:clauseNumber "x3-3-assistive-technology-notifications-communicated-to-web-applications" .
+
+aria:ConformanceChecker a owl:Class, gufo:Kind ;
+    rdfs:subClassOf gufo:FunctionalComplex ;
+    rdfs:label "conformance checker"@en ;
+    rdfs:comment "A program that checks host-language content against this recommendation. Particular: object, via FunctionalComplex. Stereotype: Kind."@en ;
+    cov:clauseNumber "x3-4-conformance-checkers" .
+
+aria:DeprecatedRequirement a owl:Class, gufo:AbstractIndividualType ;
+    rdfs:subClassOf markup:Constraint ;
+    rdfs:label "deprecated requirement"@en ;
+    rdfs:comment "Particular: abstract individual. Stereotype: AbstractIndividualType. A requirement this edition retires. The retired feature is not a second class of role. No owner axiom of markup:Constraint is false of this class."@en ;
+    cov:clauseNumber "x3-5-deprecated-requirements" .
+
+aria:AuthorRoleError a owl:Class, gufo:SituationType ;
+    rdfs:subClassOf markup:Violation ;
+    rdfs:label "author role error"@en ;
+    rdfs:comment "Particular: situation. Stereotype: SituationType. A situation in which an author uses a role token against the role rules. The user agent may still build an accessible object. The situation is not an unsatisfiable class. No owner axiom of markup:Violation is false of this class."@en ;
+    cov:clauseNumber "x9-1-roles" .
+
+aria:AuthorStateError a owl:Class, gufo:SituationType ;
+    rdfs:subClassOf markup:Violation ;
+    rdfs:label "author state error"@en ;
+    rdfs:comment "Particular: situation. Stereotype: SituationType. A situation in which an author uses a state or property against its value rules. No owner axiom of markup:Violation is false of this class."@en ;
+    cov:clauseNumber "x9-2-states-and-properties" .
+
+aria:HostSemanticConflict a owl:Class, gufo:SituationType ;
+    rdfs:subClassOf markup:Violation ;
+    rdfs:label "host semantic conflict"@en ;
+    rdfs:comment "Particular: situation. Stereotype: SituationType. A situation in which a WAI-ARIA feature conflicts with the host language's own semantics. No owner axiom of markup:Violation is false of this class."@en ;
+    cov:clauseNumber "x8-5-conflicts-with-host-language-semantics" .
+
+aria:PresentationalConflict a owl:Class, gufo:SituationType ;
+    rdfs:subClassOf markup:Violation ;
+    rdfs:label "presentational conflict"@en ;
+    rdfs:comment "Particular: situation. Stereotype: SituationType. A situation in which a presentational role is defeated by a global state or property. The none role and the presentation role remain taxonomic classes. No owner axiom of markup:Violation is false of this class."@en ;
+    cov:clauseNumber "presentational-roles-conflict-resolution" .
+
+aria:rec20230606 a aria:WaiAriaRecommendation, markup:HostSpecification ;
+    rdfs:label "WAI-ARIA 1.2, 6 June 2023"@en ;
+    markup:defines aria:waiAria12 .
+aria:waiAria12 a aria:WaiAria ;
+    rdfs:label "WAI-ARIA"@en .

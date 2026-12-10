@@ -1,0 +1,32 @@
+@prefix aria: <https://hiltonroscoe.com/ns/gufo/aria#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix gufo: <http://purl.org/nemo/gufo#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#host> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/aria#> ,
+        <https://hiltonroscoe.com/ns/gufo/selectors#language> ;
+    dc:title "WAI-ARIA 1.2 host language"@en ;
+    rdfs:comment "No owner axiom of selectors:AttributeSelector is false of the selector support constraint. An attribute selector still matches an attribute, including a WAI-ARIA attribute. This module does not declare a selector class. It imports https://hiltonroscoe.com/ns/gufo/selectors#language and uses selectors:AttributeSelector."@en .
+
+# No owner axiom of selectors:AttributeSelector is false of this constraint.
+# An attribute selector still matches an attribute, including a WAI-ARIA attribute.
+# This module does not declare a selector class.
+aria:AttributeSelectorSupport a owl:Class, gufo:AbstractIndividualType ;
+    rdfs:subClassOf markup:Constraint ;
+    rdfs:label "attribute selector support"@en ;
+    rdfs:comment "Particular: abstract individual. Stereotype: AbstractIndividualType. No owner axiom of selectors:AttributeSelector is false of this constraint. An attribute selector still matches an attribute, including a WAI-ARIA attribute. This is not a new selector class. No owner axiom of markup:Constraint is false of this class."@en ;
+    cov:clauseNumber "x8-7-css-selectors" ;
+    aria:selectableBy <https://hiltonroscoe.com/ns/gufo/selectors#AttributeSelector> .
+aria:selectableBy a owl:AnnotationProperty ;
+    rdfs:label "selectable by"@en ;
+    rdfs:comment "Points at selectors:AttributeSelector. The property is an annotation so this module does not redeclare that class."@en .
+aria:ImplicitHostSemantics a owl:Class, gufo:AbstractIndividualType ;
+    rdfs:subClassOf markup:Constraint ;
+    rdfs:label "implicit host semantics"@en ;
+    rdfs:comment "Particular: abstract individual. Stereotype: AbstractIndividualType. A host language may give an element an implicit role. The implicit role is still a role individual of this ontology. No owner axiom of markup:Constraint is false of this class."@en ;
+    cov:clauseNumber "x8-4-implicit-wai-aria-semantics" .

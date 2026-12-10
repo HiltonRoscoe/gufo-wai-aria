@@ -1,0 +1,1427 @@
+@prefix aria: <https://hiltonroscoe.com/ns/gufo/aria#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix gufo: <http://purl.org/nemo/gufo#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#coverage> a owl:Ontology ;
+    dc:title "WAI-ARIA 1.2 coverage"@en .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-abstract> a cov:ClauseCoverage ;
+    cov:clauseNumber "abstract" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Abstract states no requirement keyword and does not define a role, a state, a property, or a tree construct." ;
+    cov:owningPhase "P2" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-sotd> a cov:ClauseCoverage ;
+    cov:clauseNumber "sotd" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Status of This Document states no requirement keyword and does not define a role, a state, a property, or a tree construct." ;
+    cov:owningPhase "P2" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-table-of-contents> a cov:ClauseCoverage ;
+    cov:clauseNumber "table-of-contents" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Table of Contents states no requirement keyword and does not define a role, a state, a property, or a tree construct." ;
+    cov:owningPhase "P2" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-dedication-0> a cov:ClauseCoverage ;
+    cov:clauseNumber "dedication-0" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Dedication states no requirement keyword and does not define a role, a state, a property, or a tree construct." ;
+    cov:owningPhase "P2" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x1-1-rich-internet-application-accessibility> a cov:ClauseCoverage ;
+    cov:clauseNumber "x1-1-rich-internet-application-accessibility" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 1.1 Rich Internet Application Accessibility states no requirement keyword and does not define a role, a state, a property, or a tree construct." ;
+    cov:owningPhase "P2" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x1-2-target-audience> a cov:ClauseCoverage ;
+    cov:clauseNumber "x1-2-target-audience" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 1.2 Target Audience states no requirement keyword and does not define a role, a state, a property, or a tree construct." ;
+    cov:owningPhase "P2" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x1-3-user-agent-support> a cov:ClauseCoverage ;
+    cov:clauseNumber "x1-3-user-agent-support" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#UserAgent> ;
+    cov:owningPhase "P2" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x1-4-co-evolution-of-wai-aria-and-host-languages> a cov:ClauseCoverage ;
+    cov:clauseNumber "x1-4-co-evolution-of-wai-aria-and-host-languages" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 1.4 Co-Evolution of WAI-ARIA and Host Languages states no requirement keyword and does not define a role, a state, a property, or a tree construct." ;
+    cov:owningPhase "P2" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x1-5-1-authoring-tools> a cov:ClauseCoverage ;
+    cov:clauseNumber "x1-5-1-authoring-tools" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 1.5.1 Authoring Tools states no requirement keyword and does not define a role, a state, a property, or a tree construct." ;
+    cov:owningPhase "P2" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x1-5-2-testing-practices-and-tools> a cov:ClauseCoverage ;
+    cov:clauseNumber "x1-5-2-testing-practices-and-tools" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 1.5.2 Testing Practices and Tools states no requirement keyword and does not define a role, a state, a property, or a tree construct." ;
+    cov:owningPhase "P2" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x1-6-assistive-technologies> a cov:ClauseCoverage ;
+    cov:clauseNumber "x1-6-assistive-technologies" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section describes assistive technologies as users of the accessibility tree. It states no requirement keyword. Notification of changes is the event AtNotification, whose clause is 3.3." ;
+    cov:owningPhase "P2" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x2-important-terms> a cov:ClauseCoverage ;
+    cov:clauseNumber "x2-important-terms" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This glossary fixes meanings of terms used in the recommendation. Those meanings are the classes in the language, role, and state modules. This section states no requirement keyword." ;
+    cov:owningPhase "P2" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x3-conformance> a cov:ClauseCoverage ;
+    cov:clauseNumber "x3-conformance" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Conformance> ;
+    cov:owningPhase "P2" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x3-1-non-interference-with-the-host-language> a cov:ClauseCoverage ;
+    cov:clauseNumber "x3-1-non-interference-with-the-host-language" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#NonInterference> ;
+    cov:owningPhase "P2" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x3-2-all-wai-aria-in-dom> a cov:ClauseCoverage ;
+    cov:clauseNumber "x3-2-all-wai-aria-in-dom" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#DomExposure> ;
+    cov:owningPhase "P2" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x3-3-assistive-technology-notifications-communicated-to-web-applications> a cov:ClauseCoverage ;
+    cov:clauseNumber "x3-3-assistive-technology-notifications-communicated-to-web-applications" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#AtNotification> ;
+    cov:owningPhase "P2" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x3-4-conformance-checkers> a cov:ClauseCoverage ;
+    cov:clauseNumber "x3-4-conformance-checkers" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#ConformanceChecker> ;
+    cov:owningPhase "P2" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x3-5-deprecated-requirements> a cov:ClauseCoverage ;
+    cov:clauseNumber "x3-5-deprecated-requirements" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#DeprecatedRequirement> ;
+    cov:owningPhase "P2" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x4-1-wai-aria-roles> a cov:ClauseCoverage ;
+    cov:clauseNumber "x4-1-wai-aria-roles" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Role> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x4-2-wai-aria-states-and-properties> a cov:ClauseCoverage ;
+    cov:clauseNumber "x4-2-wai-aria-states-and-properties" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#State> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x4-3-1-information-for-authors> a cov:ClauseCoverage ;
+    cov:clauseNumber "x4-3-1-information-for-authors" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Focus> ;
+    cov:owningPhase "P5" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x4-3-2-information-for-user-agents> a cov:ClauseCoverage ;
+    cov:clauseNumber "x4-3-2-information-for-user-agents" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#FocusMove> ;
+    cov:owningPhase "P5" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x5-1-1-superclass-role> a cov:ClauseCoverage ;
+    cov:clauseNumber "x5-1-1-superclass-role" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#superclassRole> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x5-1-2-subclass-roles> a cov:ClauseCoverage ;
+    cov:clauseNumber "x5-1-2-subclass-roles" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#superclassRole> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x5-1-3-related-concepts> a cov:ClauseCoverage ;
+    cov:clauseNumber "x5-1-3-related-concepts" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#relatedConcept> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x5-1-4-base-concept> a cov:ClauseCoverage ;
+    cov:clauseNumber "x5-1-4-base-concept" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#baseConcept> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x5-2-1-abstract-roles> a cov:ClauseCoverage ;
+    cov:clauseNumber "x5-2-1-abstract-roles" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#AbstractRole> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x5-2-2-required-states-and-properties> a cov:ClauseCoverage ;
+    cov:clauseNumber "x5-2-2-required-states-and-properties" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#requiresAttribute> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x5-2-3-supported-states-and-properties> a cov:ClauseCoverage ;
+    cov:clauseNumber "x5-2-3-supported-states-and-properties" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#supportsAttribute> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x5-2-4-inherited-states-and-properties> a cov:ClauseCoverage ;
+    cov:clauseNumber "x5-2-4-inherited-states-and-properties" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#supportsAttribute> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x5-2-5-prohibited-states-and-properties> a cov:ClauseCoverage ;
+    cov:clauseNumber "x5-2-5-prohibited-states-and-properties" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#prohibitsAttribute> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x5-2-6-required-owned-elements> a cov:ClauseCoverage ;
+    cov:clauseNumber "x5-2-6-required-owned-elements" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#requiresOwnedRole> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x5-2-7-required-context-role> a cov:ClauseCoverage ;
+    cov:clauseNumber "x5-2-7-required-context-role" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#requiresContextRole> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x5-2-8-accessible-name-calculation> a cov:ClauseCoverage ;
+    cov:clauseNumber "x5-2-8-accessible-name-calculation" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Name and description computation is specified by Accessible Name and Description Computation 1.2, a Working Draft of 11 July 2019. This ontology does not declare a name-calculation class. Name-from characteristics of a role are the data properties nameFromAuthor, nameFromContent, and nameProhibited." ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x5-2-8-1-name-computation> a cov:ClauseCoverage ;
+    cov:clauseNumber "x5-2-8-1-name-computation" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Name computation is specified by Accessible Name and Description Computation 1.2, a Working Draft of 11 July 2019. This ontology does not declare a name-calculation class." ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x5-2-8-2-description-computation> a cov:ClauseCoverage ;
+    cov:clauseNumber "x5-2-8-2-description-computation" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Description computation is specified by Accessible Name and Description Computation 1.2, a Working Draft of 11 July 2019. This ontology does not declare a description-calculation class." ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x5-2-8-3-accessible-name-and-description-computation> a cov:ClauseCoverage ;
+    cov:clauseNumber "x5-2-8-3-accessible-name-and-description-computation" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "The combined name and description steps are specified by Accessible Name and Description Computation 1.2, a Working Draft of 11 July 2019. This ontology does not declare a calculation class." ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x5-2-8-4-roles-supporting-name-from-author> a cov:ClauseCoverage ;
+    cov:clauseNumber "x5-2-8-4-roles-supporting-name-from-author" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#nameFromAuthor> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x5-2-8-5-roles-supporting-name-from-content> a cov:ClauseCoverage ;
+    cov:clauseNumber "x5-2-8-5-roles-supporting-name-from-content" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#nameFromContent> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x5-2-8-6-roles-which-cannot-be-named-name-prohibited> a cov:ClauseCoverage ;
+    cov:clauseNumber "x5-2-8-6-roles-which-cannot-be-named-name-prohibited" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#nameProhibited> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x5-2-9-presentational-children> a cov:ClauseCoverage ;
+    cov:clauseNumber "x5-2-9-presentational-children" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#childrenPresentational> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x5-2-10-implicit-value-for-role> a cov:ClauseCoverage ;
+    cov:clauseNumber "x5-2-10-implicit-value-for-role" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#implicitValue> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x5-3-1-abstract-roles> a cov:ClauseCoverage ;
+    cov:clauseNumber "x5-3-1-abstract-roles" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#AbstractRole> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x5-3-2-widget-roles> a cov:ClauseCoverage ;
+    cov:clauseNumber "x5-3-2-widget-roles" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#widgetRoles> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x5-3-3-document-structure-roles> a cov:ClauseCoverage ;
+    cov:clauseNumber "x5-3-3-document-structure-roles" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#documentStructureRoles> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x5-3-4-landmark-roles> a cov:ClauseCoverage ;
+    cov:clauseNumber "x5-3-4-landmark-roles" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#landmarkRoles> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x5-3-5-live-region-roles> a cov:ClauseCoverage ;
+    cov:clauseNumber "x5-3-5-live-region-roles" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#liveRegionRoles> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x5-3-6-window-roles> a cov:ClauseCoverage ;
+    cov:clauseNumber "x5-3-6-window-roles" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#windowRoles> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x5-4-definition-of-roles> a cov:ClauseCoverage ;
+    cov:clauseNumber "x5-4-definition-of-roles" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Role> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-alert> a cov:ClauseCoverage ;
+    cov:clauseNumber "alert" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Alert> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-alertdialog> a cov:ClauseCoverage ;
+    cov:clauseNumber "alertdialog" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Alertdialog> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-application> a cov:ClauseCoverage ;
+    cov:clauseNumber "application" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Application> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-article> a cov:ClauseCoverage ;
+    cov:clauseNumber "article" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Article> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-banner> a cov:ClauseCoverage ;
+    cov:clauseNumber "banner" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Banner> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-blockquote> a cov:ClauseCoverage ;
+    cov:clauseNumber "blockquote" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Blockquote> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-button> a cov:ClauseCoverage ;
+    cov:clauseNumber "button" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Button> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-caption> a cov:ClauseCoverage ;
+    cov:clauseNumber "caption" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Caption> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-cell> a cov:ClauseCoverage ;
+    cov:clauseNumber "cell" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Cell> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-checkbox> a cov:ClauseCoverage ;
+    cov:clauseNumber "checkbox" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Checkbox> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-code> a cov:ClauseCoverage ;
+    cov:clauseNumber "code" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Code> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-columnheader> a cov:ClauseCoverage ;
+    cov:clauseNumber "columnheader" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Columnheader> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-combobox> a cov:ClauseCoverage ;
+    cov:clauseNumber "combobox" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Combobox> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-command> a cov:ClauseCoverage ;
+    cov:clauseNumber "command" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Command> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-complementary> a cov:ClauseCoverage ;
+    cov:clauseNumber "complementary" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Complementary> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-composite> a cov:ClauseCoverage ;
+    cov:clauseNumber "composite" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Composite> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-contentinfo> a cov:ClauseCoverage ;
+    cov:clauseNumber "contentinfo" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Contentinfo> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-definition> a cov:ClauseCoverage ;
+    cov:clauseNumber "definition" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Definition> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-deletion> a cov:ClauseCoverage ;
+    cov:clauseNumber "deletion" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Deletion> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-dialog> a cov:ClauseCoverage ;
+    cov:clauseNumber "dialog" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Dialog> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-directory> a cov:ClauseCoverage ;
+    cov:clauseNumber "directory" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Directory> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-document> a cov:ClauseCoverage ;
+    cov:clauseNumber "document" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#DocRole> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-emphasis> a cov:ClauseCoverage ;
+    cov:clauseNumber "emphasis" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Emphasis> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-feed> a cov:ClauseCoverage ;
+    cov:clauseNumber "feed" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Feed> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-figure> a cov:ClauseCoverage ;
+    cov:clauseNumber "figure" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Figure> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-form> a cov:ClauseCoverage ;
+    cov:clauseNumber "form" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Form> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-generic> a cov:ClauseCoverage ;
+    cov:clauseNumber "generic" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Generic> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-grid> a cov:ClauseCoverage ;
+    cov:clauseNumber "grid" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Grid> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-gridcell> a cov:ClauseCoverage ;
+    cov:clauseNumber "gridcell" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Gridcell> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-group> a cov:ClauseCoverage ;
+    cov:clauseNumber "group" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Group> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-heading> a cov:ClauseCoverage ;
+    cov:clauseNumber "heading" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Heading> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-img> a cov:ClauseCoverage ;
+    cov:clauseNumber "img" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Img> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-input> a cov:ClauseCoverage ;
+    cov:clauseNumber "input" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Input> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-insertion> a cov:ClauseCoverage ;
+    cov:clauseNumber "insertion" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Insertion> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-landmark> a cov:ClauseCoverage ;
+    cov:clauseNumber "landmark" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Landmark> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-link> a cov:ClauseCoverage ;
+    cov:clauseNumber "link" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Link> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-list> a cov:ClauseCoverage ;
+    cov:clauseNumber "list" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#List> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-listbox> a cov:ClauseCoverage ;
+    cov:clauseNumber "listbox" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Listbox> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-listitem> a cov:ClauseCoverage ;
+    cov:clauseNumber "listitem" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Listitem> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-log> a cov:ClauseCoverage ;
+    cov:clauseNumber "log" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Log> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-main> a cov:ClauseCoverage ;
+    cov:clauseNumber "main" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Main> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-marquee> a cov:ClauseCoverage ;
+    cov:clauseNumber "marquee" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Marquee> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-math> a cov:ClauseCoverage ;
+    cov:clauseNumber "math" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Math> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-mathml-example-with-embedded-tex-annotation> a cov:ClauseCoverage ;
+    cov:clauseNumber "mathml-example-with-embedded-tex-annotation" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section MathML Example with Embedded TeX Annotation states no requirement keyword and does not define a role, a state, a property, or a tree construct." ;
+    cov:owningPhase "P2" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-plain-html-or-polyfill-dom-result-of-the-mathml-quadratic-formula> a cov:ClauseCoverage ;
+    cov:clauseNumber "plain-html-or-polyfill-dom-result-of-the-mathml-quadratic-formula" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section Plain HTML or Polyfill DOM Result of the MathML Quadratic Formula states no requirement keyword and does not define a role, a state, a property, or a tree construct." ;
+    cov:owningPhase "P2" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-meter> a cov:ClauseCoverage ;
+    cov:clauseNumber "meter" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Meter> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-menu> a cov:ClauseCoverage ;
+    cov:clauseNumber "menu" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Menu> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-menubar> a cov:ClauseCoverage ;
+    cov:clauseNumber "menubar" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Menubar> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-menuitem> a cov:ClauseCoverage ;
+    cov:clauseNumber "menuitem" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Menuitem> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-menuitemcheckbox> a cov:ClauseCoverage ;
+    cov:clauseNumber "menuitemcheckbox" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Menuitemcheckbox> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-menuitemradio> a cov:ClauseCoverage ;
+    cov:clauseNumber "menuitemradio" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Menuitemradio> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-navigation> a cov:ClauseCoverage ;
+    cov:clauseNumber "navigation" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Navigation> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-none> a cov:ClauseCoverage ;
+    cov:clauseNumber "none" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#NoneRole> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-note> a cov:ClauseCoverage ;
+    cov:clauseNumber "note" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Note> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-option> a cov:ClauseCoverage ;
+    cov:clauseNumber "option" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Option> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-paragraph> a cov:ClauseCoverage ;
+    cov:clauseNumber "paragraph" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Paragraph> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-presentation> a cov:ClauseCoverage ;
+    cov:clauseNumber "presentation" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Presentation> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-note-regarding-the-aria-1-1-none-role-0> a cov:ClauseCoverage ;
+    cov:clauseNumber "note-regarding-the-aria-1-1-none-role-0" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#PresentationalConflict> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-presentational-roles-conflict-resolution> a cov:ClauseCoverage ;
+    cov:clauseNumber "presentational-roles-conflict-resolution" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#PresentationalConflict> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-progressbar> a cov:ClauseCoverage ;
+    cov:clauseNumber "progressbar" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Progressbar> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-radio> a cov:ClauseCoverage ;
+    cov:clauseNumber "radio" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Radio> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-radiogroup> a cov:ClauseCoverage ;
+    cov:clauseNumber "radiogroup" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Radiogroup> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-range> a cov:ClauseCoverage ;
+    cov:clauseNumber "range" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Range> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-region> a cov:ClauseCoverage ;
+    cov:clauseNumber "region" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Region> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-roletype> a cov:ClauseCoverage ;
+    cov:clauseNumber "roletype" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Roletype> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-row> a cov:ClauseCoverage ;
+    cov:clauseNumber "row" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Row> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-rowgroup> a cov:ClauseCoverage ;
+    cov:clauseNumber "rowgroup" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Rowgroup> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-rowheader> a cov:ClauseCoverage ;
+    cov:clauseNumber "rowheader" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Rowheader> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-scrollbar> a cov:ClauseCoverage ;
+    cov:clauseNumber "scrollbar" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Scrollbar> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-search> a cov:ClauseCoverage ;
+    cov:clauseNumber "search" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Search> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-searchbox> a cov:ClauseCoverage ;
+    cov:clauseNumber "searchbox" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Searchbox> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-section> a cov:ClauseCoverage ;
+    cov:clauseNumber "section" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Section> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-sectionhead> a cov:ClauseCoverage ;
+    cov:clauseNumber "sectionhead" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Sectionhead> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-select> a cov:ClauseCoverage ;
+    cov:clauseNumber "select" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Select> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-separator> a cov:ClauseCoverage ;
+    cov:clauseNumber "separator" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Separator> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-slider> a cov:ClauseCoverage ;
+    cov:clauseNumber "slider" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Slider> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-spinbutton> a cov:ClauseCoverage ;
+    cov:clauseNumber "spinbutton" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Spinbutton> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-status> a cov:ClauseCoverage ;
+    cov:clauseNumber "status" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Status> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-strong> a cov:ClauseCoverage ;
+    cov:clauseNumber "strong" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Strong> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-structure> a cov:ClauseCoverage ;
+    cov:clauseNumber "structure" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Structure> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-subscript> a cov:ClauseCoverage ;
+    cov:clauseNumber "subscript" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Subscript> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-superscript> a cov:ClauseCoverage ;
+    cov:clauseNumber "superscript" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Superscript> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-switch> a cov:ClauseCoverage ;
+    cov:clauseNumber "switch" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Switch> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-tab> a cov:ClauseCoverage ;
+    cov:clauseNumber "tab" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Tab> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-table> a cov:ClauseCoverage ;
+    cov:clauseNumber "table" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Table> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-tablist> a cov:ClauseCoverage ;
+    cov:clauseNumber "tablist" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Tablist> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-tabpanel> a cov:ClauseCoverage ;
+    cov:clauseNumber "tabpanel" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Tabpanel> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-term> a cov:ClauseCoverage ;
+    cov:clauseNumber "term" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Term> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-textbox> a cov:ClauseCoverage ;
+    cov:clauseNumber "textbox" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Textbox> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-time> a cov:ClauseCoverage ;
+    cov:clauseNumber "time" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Time> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-timer> a cov:ClauseCoverage ;
+    cov:clauseNumber "timer" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Timer> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-toolbar> a cov:ClauseCoverage ;
+    cov:clauseNumber "toolbar" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Toolbar> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-tooltip> a cov:ClauseCoverage ;
+    cov:clauseNumber "tooltip" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Tooltip> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-tree> a cov:ClauseCoverage ;
+    cov:clauseNumber "tree" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Tree> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-treegrid> a cov:ClauseCoverage ;
+    cov:clauseNumber "treegrid" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Treegrid> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-treeitem> a cov:ClauseCoverage ;
+    cov:clauseNumber "treeitem" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Treeitem> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-widget> a cov:ClauseCoverage ;
+    cov:clauseNumber "widget" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Widget> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-window> a cov:ClauseCoverage ;
+    cov:clauseNumber "window" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Window> ;
+    cov:owningPhase "P3" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x6-1-clarification-of-states-versus-properties> a cov:ClauseCoverage ;
+    cov:clauseNumber "x6-1-clarification-of-states-versus-properties" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#State> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x6-2-1-related-concepts> a cov:ClauseCoverage ;
+    cov:clauseNumber "x6-2-1-related-concepts" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#relatedConcept> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x6-2-2-used-in-roles> a cov:ClauseCoverage ;
+    cov:clauseNumber "x6-2-2-used-in-roles" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#supportsAttribute> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x6-2-3-inherits-into-roles> a cov:ClauseCoverage ;
+    cov:clauseNumber "x6-2-3-inherits-into-roles" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#supportsAttribute> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x6-2-4-value> a cov:ClauseCoverage ;
+    cov:clauseNumber "x6-2-4-value" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#valueOf> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x6-3-1-multi-value-attribute-values> a cov:ClauseCoverage ;
+    cov:clauseNumber "x6-3-1-multi-value-attribute-values" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#multiValue> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x6-3-2-idl-reflection-of-aria-attributes> a cov:ClauseCoverage ;
+    cov:clauseNumber "x6-3-2-idl-reflection-of-aria-attributes" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "The mixin and the getters are the Web IDL binding of the reflected states and properties. Those states and properties are the quality and relator classes. OWL cannot state a host-language getter." ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x6-3-3-operating-system-accessibility-api-mapping-of-multi-value-aria-attributes> a cov:ClauseCoverage ;
+    cov:clauseNumber "x6-3-3-operating-system-accessibility-api-mapping-of-multi-value-aria-attributes" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Platform accessibility API mappings are specified by Core Accessibility API Mappings. This ontology does not declare a platform mapping class. The attributes are the quality and relator classes." ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x6-3-4-1-example-attribute-usage> a cov:ClauseCoverage ;
+    cov:clauseNumber "x6-3-4-1-example-attribute-usage" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is an example of attribute usage. The attributes it names are the quality and relator classes." ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x6-4-translatable-states-and-properties> a cov:ClauseCoverage ;
+    cov:clauseNumber "x6-4-translatable-states-and-properties" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#translatable> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x6-5-global-states-and-properties> a cov:ClauseCoverage ;
+    cov:clauseNumber "x6-5-global-states-and-properties" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#globalAttribute> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x6-6-1-widget-attributes> a cov:ClauseCoverage ;
+    cov:clauseNumber "x6-6-1-widget-attributes" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#WidgetAttribute> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x6-6-2-live-region-attributes> a cov:ClauseCoverage ;
+    cov:clauseNumber "x6-6-2-live-region-attributes" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#LiveRegionAttribute> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x6-6-3-drag-and-drop-attributes> a cov:ClauseCoverage ;
+    cov:clauseNumber "x6-6-3-drag-and-drop-attributes" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#DragDropAttribute> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x6-6-4-relationship-attributes> a cov:ClauseCoverage ;
+    cov:clauseNumber "x6-6-4-relationship-attributes" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#RelationshipAttribute> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-aria-activedescendant> a cov:ClauseCoverage ;
+    cov:clauseNumber "aria-activedescendant" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Activedescendant> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-aria-atomic> a cov:ClauseCoverage ;
+    cov:clauseNumber "aria-atomic" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Atomic> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-aria-autocomplete> a cov:ClauseCoverage ;
+    cov:clauseNumber "aria-autocomplete" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Autocomplete> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-aria-busy> a cov:ClauseCoverage ;
+    cov:clauseNumber "aria-busy" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Busy> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-aria-checked> a cov:ClauseCoverage ;
+    cov:clauseNumber "aria-checked" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Checked> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-aria-colcount> a cov:ClauseCoverage ;
+    cov:clauseNumber "aria-colcount" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Colcount> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-aria-colindex> a cov:ClauseCoverage ;
+    cov:clauseNumber "aria-colindex" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Colindex> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-aria-colspan> a cov:ClauseCoverage ;
+    cov:clauseNumber "aria-colspan" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Colspan> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-aria-controls> a cov:ClauseCoverage ;
+    cov:clauseNumber "aria-controls" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Controls> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-aria-current> a cov:ClauseCoverage ;
+    cov:clauseNumber "aria-current" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Current> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-aria-describedby> a cov:ClauseCoverage ;
+    cov:clauseNumber "aria-describedby" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Describedby> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-aria-details> a cov:ClauseCoverage ;
+    cov:clauseNumber "aria-details" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Details> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-aria-disabled> a cov:ClauseCoverage ;
+    cov:clauseNumber "aria-disabled" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Disabled> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-aria-dropeffect> a cov:ClauseCoverage ;
+    cov:clauseNumber "aria-dropeffect" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Dropeffect> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-aria-errormessage> a cov:ClauseCoverage ;
+    cov:clauseNumber "aria-errormessage" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Errormessage> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-aria-expanded> a cov:ClauseCoverage ;
+    cov:clauseNumber "aria-expanded" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Expanded> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-aria-flowto> a cov:ClauseCoverage ;
+    cov:clauseNumber "aria-flowto" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Flowto> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-aria-grabbed> a cov:ClauseCoverage ;
+    cov:clauseNumber "aria-grabbed" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Grabbed> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-aria-haspopup> a cov:ClauseCoverage ;
+    cov:clauseNumber "aria-haspopup" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Haspopup> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-aria-hidden> a cov:ClauseCoverage ;
+    cov:clauseNumber "aria-hidden" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Hidden> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-aria-invalid> a cov:ClauseCoverage ;
+    cov:clauseNumber "aria-invalid" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Invalid> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-aria-keyshortcuts> a cov:ClauseCoverage ;
+    cov:clauseNumber "aria-keyshortcuts" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Keyshortcuts> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-aria-label> a cov:ClauseCoverage ;
+    cov:clauseNumber "aria-label" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Label> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-aria-labelledby> a cov:ClauseCoverage ;
+    cov:clauseNumber "aria-labelledby" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Labelledby> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-aria-level> a cov:ClauseCoverage ;
+    cov:clauseNumber "aria-level" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Level> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-aria-live> a cov:ClauseCoverage ;
+    cov:clauseNumber "aria-live" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Live> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-aria-modal> a cov:ClauseCoverage ;
+    cov:clauseNumber "aria-modal" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Modal> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-aria-multiline> a cov:ClauseCoverage ;
+    cov:clauseNumber "aria-multiline" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Multiline> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-aria-multiselectable> a cov:ClauseCoverage ;
+    cov:clauseNumber "aria-multiselectable" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Multiselectable> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-aria-orientation> a cov:ClauseCoverage ;
+    cov:clauseNumber "aria-orientation" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Orientation> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-aria-owns> a cov:ClauseCoverage ;
+    cov:clauseNumber "aria-owns" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Owns> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-aria-placeholder> a cov:ClauseCoverage ;
+    cov:clauseNumber "aria-placeholder" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Placeholder> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-aria-posinset> a cov:ClauseCoverage ;
+    cov:clauseNumber "aria-posinset" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Posinset> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-aria-pressed> a cov:ClauseCoverage ;
+    cov:clauseNumber "aria-pressed" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Pressed> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-aria-readonly> a cov:ClauseCoverage ;
+    cov:clauseNumber "aria-readonly" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Readonly> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-aria-relevant> a cov:ClauseCoverage ;
+    cov:clauseNumber "aria-relevant" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Relevant> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-aria-required> a cov:ClauseCoverage ;
+    cov:clauseNumber "aria-required" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Required> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-aria-roledescription> a cov:ClauseCoverage ;
+    cov:clauseNumber "aria-roledescription" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Roledescription> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-aria-rowcount> a cov:ClauseCoverage ;
+    cov:clauseNumber "aria-rowcount" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Rowcount> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-aria-rowindex> a cov:ClauseCoverage ;
+    cov:clauseNumber "aria-rowindex" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Rowindex> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-aria-rowspan> a cov:ClauseCoverage ;
+    cov:clauseNumber "aria-rowspan" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Rowspan> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-aria-selected> a cov:ClauseCoverage ;
+    cov:clauseNumber "aria-selected" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Selected> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-aria-setsize> a cov:ClauseCoverage ;
+    cov:clauseNumber "aria-setsize" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Setsize> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-aria-sort> a cov:ClauseCoverage ;
+    cov:clauseNumber "aria-sort" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Sort> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-aria-valuemax> a cov:ClauseCoverage ;
+    cov:clauseNumber "aria-valuemax" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Valuemax> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-aria-valuemin> a cov:ClauseCoverage ;
+    cov:clauseNumber "aria-valuemin" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Valuemin> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-aria-valuenow> a cov:ClauseCoverage ;
+    cov:clauseNumber "aria-valuenow" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Valuenow> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-aria-valuetext> a cov:ClauseCoverage ;
+    cov:clauseNumber "aria-valuetext" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#Valuetext> ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x7-1-excluding-elements-from-the-accessibility-tree> a cov:ClauseCoverage ;
+    cov:clauseNumber "x7-1-excluding-elements-from-the-accessibility-tree" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#TreeExclusion> ;
+    cov:owningPhase "P5" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x7-2-including-elements-in-the-accessibility-tree> a cov:ClauseCoverage ;
+    cov:clauseNumber "x7-2-including-elements-in-the-accessibility-tree" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#AccessibleObject> ;
+    cov:owningPhase "P5" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x8-1-role-attribute> a cov:ClauseCoverage ;
+    cov:clauseNumber "x8-1-role-attribute" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#RoleAttribute> ;
+    cov:owningPhase "P5" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x8-2-state-and-property-attributes> a cov:ClauseCoverage ;
+    cov:clauseNumber "x8-2-state-and-property-attributes" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#StateAttribute> ;
+    cov:owningPhase "P5" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x8-3-focus-navigation> a cov:ClauseCoverage ;
+    cov:clauseNumber "x8-3-focus-navigation" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#FocusMove> ;
+    cov:owningPhase "P5" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x8-4-implicit-wai-aria-semantics> a cov:ClauseCoverage ;
+    cov:clauseNumber "x8-4-implicit-wai-aria-semantics" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#ImplicitHostSemantics> ;
+    cov:owningPhase "P5" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x8-5-conflicts-with-host-language-semantics> a cov:ClauseCoverage ;
+    cov:clauseNumber "x8-5-conflicts-with-host-language-semantics" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#HostSemanticConflict> ;
+    cov:owningPhase "P5" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x8-6-state-and-property-attribute-processing> a cov:ClauseCoverage ;
+    cov:clauseNumber "x8-6-state-and-property-attribute-processing" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Ordered processing of state and property attributes is a procedure. OWL cannot state that order. The attributes are the quality and relator classes." ;
+    cov:owningPhase "P5" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x8-6-1-id-reference-error-processing> a cov:ClauseCoverage ;
+    cov:clauseNumber "x8-6-1-id-reference-error-processing" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Identifier-reference repair is an ordered procedure. OWL cannot state that order. The reference properties are the relator classes." ;
+    cov:owningPhase "P5" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x8-7-css-selectors> a cov:ClauseCoverage ;
+    cov:clauseNumber "x8-7-css-selectors" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#AttributeSelectorSupport> ;
+    cov:owningPhase "P5" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x9-1-roles> a cov:ClauseCoverage ;
+    cov:clauseNumber "x9-1-roles" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#AuthorRoleError> ;
+    cov:owningPhase "P5" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x9-2-states-and-properties> a cov:ClauseCoverage ;
+    cov:clauseNumber "x9-2-states-and-properties" ;
+    cov:status "encoded" ;
+    cov:addressedBy <https://hiltonroscoe.com/ns/gufo/aria#AuthorStateError> ;
+    cov:owningPhase "P5" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x10-idl-interface> a cov:ClauseCoverage ;
+    cov:clauseNumber "x10-idl-interface" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "The mixin and the getters are the Web IDL binding of the reflected states and properties. Those states and properties are the quality and relator classes. OWL cannot state a host-language getter." ;
+    cov:owningPhase "P5" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x10-1-interface-mixin-ariamixin> a cov:ClauseCoverage ;
+    cov:clauseNumber "x10-1-interface-mixin-ariamixin" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "The interface mixin is the Web IDL binding. OWL cannot state a host-language interface. The reflected states and properties are the quality and relator classes." ;
+    cov:owningPhase "P5" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x10-2-1-disambiguation-pattern> a cov:ClauseCoverage ;
+    cov:clauseNumber "x10-2-1-disambiguation-pattern" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "The disambiguation pattern is a Web IDL naming rule. OWL cannot state that naming rule. The reflected states and properties are the quality and relator classes." ;
+    cov:owningPhase "P5" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x10-2-2-idl-attribute-name-notes-or-exceptions> a cov:ClauseCoverage ;
+    cov:clauseNumber "x10-2-2-idl-attribute-name-notes-or-exceptions" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "The notes are Web IDL naming exceptions. OWL cannot state those exceptions. The reflected states and properties are the quality and relator classes." ;
+    cov:owningPhase "P5" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x10-3-ariamixin-mixed-in-to-element> a cov:ClauseCoverage ;
+    cov:clauseNumber "x10-3-ariamixin-mixed-in-to-element" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Mixing the interface into the host element is the Web IDL binding. OWL cannot state a host-language mixin. The reflected states and properties are the quality and relator classes." ;
+    cov:owningPhase "P5" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x10-4-example-idl-attribute-usage> a cov:ClauseCoverage ;
+    cov:clauseNumber "x10-4-example-idl-attribute-usage" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is an example of IDL attribute usage. The attributes it names are the quality and relator classes." ;
+    cov:owningPhase "P5" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-x11-privacy-and-security-considerations> a cov:ClauseCoverage ;
+    cov:clauseNumber "x11-privacy-and-security-considerations" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section 11. Privacy and Security Considerations states no requirement keyword and does not define a role, a state, a property, or a tree construct." ;
+    cov:owningPhase "P2" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-a-mapping-wai-aria-value-types-to-languages> a cov:ClauseCoverage ;
+    cov:clauseNumber "a-mapping-wai-aria-value-types-to-languages" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This appendix maps value types onto host-language types. Token and the literal qualities are the value classes. The host-language mapping table is not a second value space." ;
+    cov:owningPhase "P4" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-b-substantive-changes-since-the-wai-aria-1-1-recommendation> a cov:ClauseCoverage ;
+    cov:clauseNumber "b-substantive-changes-since-the-wai-aria-1-1-recommendation" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This appendix lists edits relative to the recommendation of 14 December 2017. The requirement words name those edits. The constructs of this edition are the classes of the recommendation of 6 June 2023." ;
+    cov:owningPhase "P5" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-c-1-participants-active-in-the-aria-wg-at-the-time-of-publication> a cov:ClauseCoverage ;
+    cov:clauseNumber "c-1-participants-active-in-the-aria-wg-at-the-time-of-publication" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section C.1 Participants active in the ARIA WG at the time of publication states no requirement keyword and does not define a role, a state, a property, or a tree construct." ;
+    cov:owningPhase "P5" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-c-2-other-aria-contributors-commenters-and-previously-active-participants> a cov:ClauseCoverage ;
+    cov:clauseNumber "c-2-other-aria-contributors-commenters-and-previously-active-participants" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section C.2 Other ARIA contributors, commenters, and previously active participants states no requirement keyword and does not define a role, a state, a property, or a tree construct." ;
+    cov:owningPhase "P5" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-c-3-enabling-funders> a cov:ClauseCoverage ;
+    cov:clauseNumber "c-3-enabling-funders" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Section C.3 Enabling funders states no requirement keyword and does not define a role, a state, a property, or a tree construct." ;
+    cov:owningPhase "P5" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-d-1-normative-references> a cov:ClauseCoverage ;
+    cov:clauseNumber "d-1-normative-references" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is the normative bibliography. The citation records are the individuals in ontology/references.ttl. Those individuals are not domain classes." ;
+    cov:owningPhase "P5" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Coverage-d-2-informative-references> a cov:ClauseCoverage ;
+    cov:clauseNumber "d-2-informative-references" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This section is the informative bibliography. The citation records are the individuals in ontology/references.ttl. Those individuals are not domain classes." ;
+    cov:owningPhase "P5" .

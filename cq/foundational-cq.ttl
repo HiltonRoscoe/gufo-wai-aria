@@ -1,0 +1,124 @@
+@prefix aria: <https://hiltonroscoe.com/ns/gufo/aria#> .
+@prefix cq: <https://hiltonroscoe.com/ns/gufo/cq#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#foundational-cq> a owl:Ontology ;
+    dc:title "gUFO-WAI-ARIA 1.2 competency questions"@en ;
+    rdfs:comment "Positive questions are ASK entailments. A negative is an inconsistency probe or an asserted disjointness."@en .
+
+<https://hiltonroscoe.com/ns/gufo/aria#cq-imports-gufo> a cq:Question ;
+    cq:id "imports-gufo" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX owl: <http://www.w3.org/2002/07/owl#>
+        ASK { <https://hiltonroscoe.com/ns/gufo/aria#> owl:imports <http://purl.org/nemo/gufo#> }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/aria#cq-imports-markup> a cq:Question ;
+    cq:id "imports-markup" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX owl: <http://www.w3.org/2002/07/owl#>
+        ASK { <https://hiltonroscoe.com/ns/gufo/aria#> owl:imports <https://hiltonroscoe.com/ns/gufo/markup#> }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/aria#cq-button-object> a cq:Question ;
+    cq:id "sample-button-is-accessible-object" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX aria: <https://hiltonroscoe.com/ns/gufo/aria#>
+        ASK { aria:sampleButton a aria:AccessibleObject }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/aria#cq-button-role> a cq:Question ;
+    cq:id "sample-button-is-button" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX aria: <https://hiltonroscoe.com/ns/gufo/aria#>
+        ASK { aria:sampleButton a aria:Button }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/aria#cq-defines> a cq:Question ;
+    cq:id "recommendation-defines-language" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX aria: <https://hiltonroscoe.com/ns/gufo/aria#>
+        PREFIX markup: <https://hiltonroscoe.com/ns/gufo/markup#>
+        ASK { aria:rec20230606 markup:defines aria:waiAria12 }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/aria#cq-language> a cq:Question ;
+    cq:id "language-is-formal-language" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX aria: <https://hiltonroscoe.com/ns/gufo/aria#>
+        PREFIX markup: <https://hiltonroscoe.com/ns/gufo/markup#>
+        ASK { aria:waiAria12 a markup:FormalLanguage }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/aria#cq-disjoint-roles> a cq:Question ;
+    cq:id "abstract-role-disjoint-concrete-role" ;
+    cq:polarity "negative" ;
+    cq:form "disjoint" ;
+    cq:left aria:AbstractRole ;
+    cq:right aria:ConcreteRole .
+
+<https://hiltonroscoe.com/ns/gufo/aria#cq-disjoint-host> a cq:Question ;
+    cq:id "host-element-disjoint-accessible-object" ;
+    cq:polarity "negative" ;
+    cq:form "disjoint" ;
+    cq:left aria:HostElement ;
+    cq:right aria:AccessibleObject .
+
+<https://hiltonroscoe.com/ns/gufo/aria#cq-probe-abstract> a cq:Question ;
+    cq:id "button-cannot-be-an-abstract-role" ;
+    cq:polarity "negative" ;
+    cq:form "inconsistency" ;
+    cq:probe """
+        @prefix aria: <https://hiltonroscoe.com/ns/gufo/aria#> .
+        aria:Button a aria:AbstractRole .
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/aria#cq-probe-host> a cq:Question ;
+    cq:id "host-element-cannot-be-an-accessible-object" ;
+    cq:polarity "negative" ;
+    cq:form "inconsistency" ;
+    cq:probe """
+        @prefix aria: <https://hiltonroscoe.com/ns/gufo/aria#> .
+        aria:sampleHost a aria:AccessibleObject .
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/aria#cq-button-parent> a cq:Question ;
+    cq:id "sample-button-is-parent-role" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX aria: <https://hiltonroscoe.com/ns/gufo/aria#>
+        ASK { aria:sampleButton a aria:Command }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/aria#cq-checked> a cq:Question ;
+    cq:id "sample-checked-inheres-in-checkbox" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX aria: <https://hiltonroscoe.com/ns/gufo/aria#>
+        ASK { aria:sampleChecked aria:inheresIn aria:sampleCheckbox }
+        """ .

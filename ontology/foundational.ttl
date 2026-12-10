@@ -1,0 +1,19 @@
+@prefix aria: <https://hiltonroscoe.com/ns/gufo/aria#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix gufo: <http://purl.org/nemo/gufo#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+<https://hiltonroscoe.com/ns/gufo/aria#> a owl:Ontology ;
+    owl:imports <http://purl.org/nemo/gufo#> ,
+        <https://hiltonroscoe.com/ns/gufo/markup#> ;
+    dc:title "gUFO-WAI-ARIA 1.2 spine"@en ;
+    rdfs:comment "Phase spine of Accessible Rich Internet Applications (WAI-ARIA) 1.2, W3C Recommendation, 6 June 2023. The pinned copy is references/REC-wai-aria-1.2-20230606.html. gUFO and markup are imported. No other ontology is imported by this spine. This file declares no domain class. Reference rows, before any axiom. gUFO: import, http://purl.org/nemo/gufo#. markup: import, https://hiltonroscoe.com/ns/gufo/markup#. Publication, formal language, constraint, violation, and alignsWith stay in that namespace. Selectors Level 3, W3C Recommendation, 6 November 2018: T5, same construct. No owner axiom of selectors:AttributeSelector is false. The host module imports https://hiltonroscoe.com/ns/gufo/selectors#language and does not declare a selector class. DOM Standard, Living Standard, undated: T2 against DOM Standard Review Draft, 15 June 2020. Citation, not import, not subclass. aria:AccessibleObject aligns with the DOM element. The axioms are in ontology/alignment.ttl. HTML Standard, Living Standard, undated: T2 against HTML5, W3C Recommendation, 28 October 2014. Citation, not import, not subclass. aria:HostElement aligns with the HTML element. MathML Version 3.0 2nd Edition, 10 April 2014: T2 against MathML Core, Candidate Recommendation Snapshot, 24 June 2025. Citation only. That ontology has no domain class, so there is no alignsWith. SVG 2, Candidate Recommendation, 4 October 2018: T2 against SVG 2, Candidate Recommendation Snapshot, 6 October 2026. Citation only. That ontology has no domain class, so there is no alignsWith. Namespaces in XML 1.0 (Third Edition), 8 December 2009: editions match gufo-xmlns. T4, not import. This recommendation does not define an expanded name, a namespace node, or a namespace-well-formed document. Accessible Name and Description Computation 1.2, Working Draft, 11 July 2019: T4. No ontology. Core Accessibility API Mappings 1.1 and 1.2: T4. No ontology. RFC 2119, March 1997: T4. No ontology. Role Attribute 1.0, 28 March 2013: T4. No separate ontology. Section 8.1 is this recommendation's host-language requirement and is aria:RoleAttribute. UI Events KeyboardEvent key Values, Candidate Recommendation, 30 May 2023: T4. No ontology. aria-keyshortcuts remains a property class and does not enumerate that key vocabulary. Web IDL, Living Standard: T4. No ontology. WAI-ARIA 1.1, 14 December 2017: T4, previous edition. No separate ontology. WAI-ARIA 1.0 is a catalog member and is not in this recommendation's bibliography, so it is not a citation. The catalog crawl that lists 2026 drafts is not the bibliography of this edition. Citation triples live in ontology/references.ttl and are not imported by a reasoned module. aria:specQuote is declared and unused. Clause numbers use cov:clauseNumber, declared below. This spine does not import the coverage vocabulary."@en .
+
+aria:specQuote a owl:AnnotationProperty ;
+    rdfs:label "specification quotation"@en ;
+    rdfs:comment "Local fidelity annotation. Committed files contain zero triples of this property."@en .
+
+cov:clauseNumber a owl:AnnotationProperty .

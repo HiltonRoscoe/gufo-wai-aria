@@ -1,0 +1,705 @@
+@prefix aria: <https://hiltonroscoe.com/ns/gufo/aria#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix gufo: <http://purl.org/nemo/gufo#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#attributes> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/aria#> ;
+    dc:title "WAI-ARIA 1.2 states and properties"@en ;
+    rdfs:comment "States are qualities. Properties are qualities, except an identifier reference, which is a relator and not also a quality. Token values are reified. Literal values use a data property. Imports the spine only."@en .
+
+aria:AriaAttribute a owl:Class, gufo:Category ;
+    rdfs:label "ARIA attribute"@en ;
+    rdfs:comment "A category over states, value properties, and identifier-reference relators. Particulars come from those subclasses. Stereotype: Category."@en ;
+    cov:clauseNumber "x6-1-clarification-of-states-versus-properties" .
+
+aria:ObjectQuality a owl:Class, gufo:Mixin ;
+    rdfs:subClassOf gufo:Quality ;
+    rdfs:label "object quality"@en ;
+    rdfs:comment "A measurable aspect of an accessible object. Particular: quality. Stereotype: Mixin."@en ;
+    cov:clauseNumber "x4-2-wai-aria-states-and-properties" .
+
+aria:State a owl:Class, gufo:Kind ;
+    rdfs:subClassOf aria:ObjectQuality, aria:AriaAttribute ;
+    rdfs:label "state"@en ;
+    rdfs:comment "A measurable state of an accessible object. Particular: quality. Stereotype: Kind."@en ;
+    cov:clauseNumber "x6-1-clarification-of-states-versus-properties" .
+
+aria:ValueProperty a owl:Class, gufo:Kind ;
+    rdfs:subClassOf aria:ObjectQuality, aria:AriaAttribute ;
+    rdfs:label "value property"@en ;
+    rdfs:comment "A measurable property of an accessible object. Particular: quality. Stereotype: Kind. Disjoint from state."@en ;
+    cov:clauseNumber "x6-1-clarification-of-states-versus-properties" .
+
+aria:TokenQuality a owl:Class, gufo:Mixin ;
+    rdfs:subClassOf gufo:Quality ;
+    rdfs:label "token quality"@en ;
+    rdfs:comment "A quality whose value is a reified token. Particular: quality. Stereotype: Mixin."@en ;
+    cov:clauseNumber "x6-2-4-value" .
+
+aria:LiteralQuality a owl:Class, gufo:Mixin ;
+    rdfs:subClassOf gufo:Quality ;
+    rdfs:label "literal quality"@en ;
+    rdfs:comment "A quality whose value is a literal. Particular: quality. Stereotype: Mixin."@en ;
+    cov:clauseNumber "x6-2-4-value" .
+
+aria:ReferenceProperty a owl:Class, gufo:Kind ;
+    rdfs:subClassOf gufo:Relator, aria:AriaAttribute ;
+    rdfs:label "reference property"@en ;
+    rdfs:comment "A relator that connects accessible objects by an identifier reference. Particular: relator. Stereotype: Kind. It is not a quality."@en ;
+    cov:clauseNumber "x6-6-4-relationship-attributes" .
+
+aria:Token a owl:Class, gufo:AbstractIndividualType ;
+    rdfs:subClassOf gufo:QualityValue ;
+    rdfs:label "token"@en ;
+    rdfs:comment "Particular: abstract individual. Stereotype: AbstractIndividualType. A reified value shared by token qualities."@en ;
+    cov:clauseNumber "x6-2-4-value" .
+
+aria:Focus a owl:Class, gufo:Kind ;
+    rdfs:subClassOf aria:ObjectQuality ;
+    rdfs:label "focus"@en ;
+    rdfs:comment "Keyboard focus as a measurable quality of an accessible object. Particular: quality. Stereotype: Kind."@en ;
+    cov:clauseNumber "x4-3-1-information-for-authors" .
+
+aria:State owl:disjointWith aria:ValueProperty .
+
+aria:WidgetAttribute a owl:Class, gufo:Category ;
+    rdfs:subClassOf aria:AriaAttribute ;
+    rdfs:label "WidgetAttribute"@en ;
+    rdfs:comment "A category of WAI-ARIA attributes. Particulars come from the member attributes. Stereotype: Category."@en .
+
+aria:LiveRegionAttribute a owl:Class, gufo:Category ;
+    rdfs:subClassOf aria:AriaAttribute ;
+    rdfs:label "LiveRegionAttribute"@en ;
+    rdfs:comment "A category of WAI-ARIA attributes. Particulars come from the member attributes. Stereotype: Category."@en .
+
+aria:DragDropAttribute a owl:Class, gufo:Category ;
+    rdfs:subClassOf aria:AriaAttribute ;
+    rdfs:label "DragDropAttribute"@en ;
+    rdfs:comment "A category of WAI-ARIA attributes. Particulars come from the member attributes. Stereotype: Category."@en .
+
+aria:RelationshipAttribute a owl:Class, gufo:Category ;
+    rdfs:subClassOf aria:AriaAttribute ;
+    rdfs:label "RelationshipAttribute"@en ;
+    rdfs:comment "A category of WAI-ARIA attributes. Particulars come from the member attributes. Stereotype: Category."@en .
+
+aria:reifiedValue a owl:ObjectProperty ;
+    rdfs:subPropertyOf gufo:hasReifiedQualityValue ;
+    rdfs:label "reified value"@en ;
+    rdfs:domain aria:TokenQuality ;
+    rdfs:range aria:Token .
+aria:literalValue a owl:DatatypeProperty ;
+    rdfs:subPropertyOf gufo:hasQualityValue ;
+    rdfs:label "literal value"@en ;
+    rdfs:domain aria:LiteralQuality ;
+    rdfs:range xsd:string .
+aria:qualityValue a owl:DatatypeProperty ;
+    rdfs:subPropertyOf gufo:hasQualityValue ;
+    rdfs:label "quality value"@en ;
+    rdfs:domain aria:ObjectQuality ;
+    rdfs:range xsd:string .
+aria:focusValue a owl:DatatypeProperty ;
+    rdfs:subPropertyOf gufo:hasQualityValue ;
+    rdfs:label "focus value"@en ;
+    rdfs:domain aria:Focus ;
+    rdfs:range xsd:boolean .
+aria:inheresIn a owl:ObjectProperty ;
+    rdfs:subPropertyOf gufo:inheresIn ;
+    rdfs:label "inheres in"@en ;
+    rdfs:domain aria:ObjectQuality ;
+    rdfs:range aria:AccessibleObject .
+aria:mediates a owl:ObjectProperty ;
+    rdfs:subPropertyOf gufo:mediates ;
+    rdfs:label "mediates"@en ;
+    rdfs:domain aria:ReferenceProperty ;
+    rdfs:range aria:AccessibleObject .
+aria:valueOf a owl:AnnotationProperty ;
+    rdfs:label "value type"@en .
+aria:multiValue a owl:AnnotationProperty ;
+    rdfs:label "multi value"@en .
+aria:translatable a owl:AnnotationProperty ;
+    rdfs:label "translatable"@en .
+aria:globalAttribute a owl:AnnotationProperty ;
+    rdfs:label "global attribute"@en .
+
+aria:token-additions a aria:Token ;
+    rdfs:label "additions"@en .
+
+aria:token-additions-text a aria:Token ;
+    rdfs:label "additions-text"@en .
+
+aria:token-all a aria:Token ;
+    rdfs:label "all"@en .
+
+aria:token-ascending a aria:Token ;
+    rdfs:label "ascending"@en .
+
+aria:token-assertive a aria:Token ;
+    rdfs:label "assertive"@en .
+
+aria:token-both a aria:Token ;
+    rdfs:label "both"@en .
+
+aria:token-copy a aria:Token ;
+    rdfs:label "copy"@en .
+
+aria:token-date a aria:Token ;
+    rdfs:label "date"@en .
+
+aria:token-descending a aria:Token ;
+    rdfs:label "descending"@en .
+
+aria:token-dialog a aria:Token ;
+    rdfs:label "dialog"@en .
+
+aria:token-execute a aria:Token ;
+    rdfs:label "execute"@en .
+
+aria:token-false a aria:Token ;
+    rdfs:label "false"@en .
+
+aria:token-grammar a aria:Token ;
+    rdfs:label "grammar"@en .
+
+aria:token-grid a aria:Token ;
+    rdfs:label "grid"@en .
+
+aria:token-horizontal a aria:Token ;
+    rdfs:label "horizontal"@en .
+
+aria:token-inline a aria:Token ;
+    rdfs:label "inline"@en .
+
+aria:token-link a aria:Token ;
+    rdfs:label "link"@en .
+
+aria:token-list a aria:Token ;
+    rdfs:label "list"@en .
+
+aria:token-listbox a aria:Token ;
+    rdfs:label "listbox"@en .
+
+aria:token-location a aria:Token ;
+    rdfs:label "location"@en .
+
+aria:token-menu a aria:Token ;
+    rdfs:label "menu"@en .
+
+aria:token-mixed a aria:Token ;
+    rdfs:label "mixed"@en .
+
+aria:token-move a aria:Token ;
+    rdfs:label "move"@en .
+
+aria:token-none a aria:Token ;
+    rdfs:label "none"@en .
+
+aria:token-off a aria:Token ;
+    rdfs:label "off"@en .
+
+aria:token-other a aria:Token ;
+    rdfs:label "other"@en .
+
+aria:token-page a aria:Token ;
+    rdfs:label "page"@en .
+
+aria:token-polite a aria:Token ;
+    rdfs:label "polite"@en .
+
+aria:token-popup a aria:Token ;
+    rdfs:label "popup"@en .
+
+aria:token-removals a aria:Token ;
+    rdfs:label "removals"@en .
+
+aria:token-spelling a aria:Token ;
+    rdfs:label "spelling"@en .
+
+aria:token-step a aria:Token ;
+    rdfs:label "step"@en .
+
+aria:token-text a aria:Token ;
+    rdfs:label "text"@en .
+
+aria:token-time a aria:Token ;
+    rdfs:label "time"@en .
+
+aria:token-tree a aria:Token ;
+    rdfs:label "tree"@en .
+
+aria:token-true a aria:Token ;
+    rdfs:label "true"@en .
+
+aria:token-undefined a aria:Token ;
+    rdfs:label "undefined"@en .
+
+aria:token-vertical a aria:Token ;
+    rdfs:label "vertical"@en .
+
+aria:Activedescendant a owl:Class, gufo:SubKind ;
+    rdfs:subClassOf aria:ReferenceProperty, aria:RelationshipAttribute ;
+    rdfs:label "aria-activedescendant"@en ;
+    rdfs:comment "The property aria-activedescendant. Particular: relator, via ReferenceProperty. Stereotype: SubKind."@en ;
+    cov:clauseNumber "aria-activedescendant" .
+
+aria:Activedescendant
+    aria:valueOf "ID reference" .
+
+aria:Atomic a owl:Class, gufo:SubKind ;
+    rdfs:subClassOf aria:ValueProperty, aria:TokenQuality, aria:LiveRegionAttribute ;
+    rdfs:label "aria-atomic"@en ;
+    rdfs:comment "The property aria-atomic. Particular: quality. Stereotype: SubKind."@en ;
+    cov:clauseNumber "aria-atomic" .
+
+aria:Atomic
+    aria:valueOf "true/false" ;
+    aria:globalAttribute "true" .
+
+aria:Autocomplete a owl:Class, gufo:SubKind ;
+    rdfs:subClassOf aria:ValueProperty, aria:TokenQuality, aria:WidgetAttribute ;
+    rdfs:label "aria-autocomplete"@en ;
+    rdfs:comment "The property aria-autocomplete. Particular: quality. Stereotype: SubKind."@en ;
+    cov:clauseNumber "aria-autocomplete" .
+
+aria:Autocomplete
+    aria:valueOf "token" .
+
+aria:Busy a owl:Class, gufo:SubKind ;
+    rdfs:subClassOf aria:State, aria:TokenQuality, aria:LiveRegionAttribute ;
+    rdfs:label "aria-busy"@en ;
+    rdfs:comment "The state aria-busy. Particular: quality. Stereotype: SubKind."@en ;
+    cov:clauseNumber "aria-busy" .
+
+aria:Busy
+    aria:valueOf "true/false" ;
+    aria:globalAttribute "true" .
+
+aria:Checked a owl:Class, gufo:SubKind ;
+    rdfs:subClassOf aria:State, aria:TokenQuality, aria:WidgetAttribute ;
+    rdfs:label "aria-checked"@en ;
+    rdfs:comment "The state aria-checked. Particular: quality. Stereotype: SubKind."@en ;
+    cov:clauseNumber "aria-checked" .
+
+aria:Checked
+    aria:valueOf "tristate" .
+
+aria:Colcount a owl:Class, gufo:SubKind ;
+    rdfs:subClassOf aria:ValueProperty, aria:LiteralQuality, aria:RelationshipAttribute ;
+    rdfs:label "aria-colcount"@en ;
+    rdfs:comment "The property aria-colcount. Particular: quality. Stereotype: SubKind."@en ;
+    cov:clauseNumber "aria-colcount" .
+
+aria:Colcount
+    aria:valueOf "integer" .
+
+aria:Colindex a owl:Class, gufo:SubKind ;
+    rdfs:subClassOf aria:ValueProperty, aria:LiteralQuality, aria:RelationshipAttribute ;
+    rdfs:label "aria-colindex"@en ;
+    rdfs:comment "The property aria-colindex. Particular: quality. Stereotype: SubKind."@en ;
+    cov:clauseNumber "aria-colindex" .
+
+aria:Colindex
+    aria:valueOf "integer" .
+
+aria:Colspan a owl:Class, gufo:SubKind ;
+    rdfs:subClassOf aria:ValueProperty, aria:LiteralQuality, aria:RelationshipAttribute ;
+    rdfs:label "aria-colspan"@en ;
+    rdfs:comment "The property aria-colspan. Particular: quality. Stereotype: SubKind."@en ;
+    cov:clauseNumber "aria-colspan" .
+
+aria:Colspan
+    aria:valueOf "integer" .
+
+aria:Controls a owl:Class, gufo:SubKind ;
+    rdfs:subClassOf aria:ReferenceProperty, aria:RelationshipAttribute ;
+    rdfs:label "aria-controls"@en ;
+    rdfs:comment "The property aria-controls. Particular: relator, via ReferenceProperty. Stereotype: SubKind."@en ;
+    cov:clauseNumber "aria-controls" .
+
+aria:Controls
+    aria:valueOf "ID reference list" ;
+    aria:multiValue "true" ;
+    aria:globalAttribute "true" .
+
+aria:Current a owl:Class, gufo:SubKind ;
+    rdfs:subClassOf aria:State, aria:TokenQuality ;
+    rdfs:label "aria-current"@en ;
+    rdfs:comment "The state aria-current. Particular: quality. Stereotype: SubKind."@en ;
+    cov:clauseNumber "aria-current" .
+
+aria:Current
+    aria:valueOf "token" ;
+    aria:globalAttribute "true" .
+
+aria:Describedby a owl:Class, gufo:SubKind ;
+    rdfs:subClassOf aria:ReferenceProperty, aria:RelationshipAttribute ;
+    rdfs:label "aria-describedby"@en ;
+    rdfs:comment "The property aria-describedby. Particular: relator, via ReferenceProperty. Stereotype: SubKind."@en ;
+    cov:clauseNumber "aria-describedby" .
+
+aria:Describedby
+    aria:valueOf "ID reference list" ;
+    aria:multiValue "true" ;
+    aria:globalAttribute "true" .
+
+aria:Details a owl:Class, gufo:SubKind ;
+    rdfs:subClassOf aria:ReferenceProperty, aria:RelationshipAttribute ;
+    rdfs:label "aria-details"@en ;
+    rdfs:comment "The property aria-details. Particular: relator, via ReferenceProperty. Stereotype: SubKind."@en ;
+    cov:clauseNumber "aria-details" .
+
+aria:Details
+    aria:valueOf "ID reference" ;
+    aria:globalAttribute "true" .
+
+aria:Disabled a owl:Class, gufo:SubKind ;
+    rdfs:subClassOf aria:State, aria:TokenQuality, aria:WidgetAttribute ;
+    rdfs:label "aria-disabled"@en ;
+    rdfs:comment "The state aria-disabled. Particular: quality. Stereotype: SubKind."@en ;
+    cov:clauseNumber "aria-disabled" .
+
+aria:Disabled
+    aria:valueOf "true/false" ;
+    aria:globalAttribute "true" .
+
+aria:Dropeffect a owl:Class, gufo:SubKind ;
+    rdfs:subClassOf aria:ValueProperty, aria:TokenQuality, aria:DragDropAttribute ;
+    rdfs:label "aria-dropeffect"@en ;
+    rdfs:comment "The property aria-dropeffect. Particular: quality. Stereotype: SubKind."@en ;
+    cov:clauseNumber "aria-dropeffect" .
+
+aria:Dropeffect
+    aria:valueOf "token list" ;
+    aria:multiValue "true" ;
+    aria:globalAttribute "true" .
+
+aria:Errormessage a owl:Class, gufo:SubKind ;
+    rdfs:subClassOf aria:ReferenceProperty, aria:WidgetAttribute, aria:RelationshipAttribute ;
+    rdfs:label "aria-errormessage"@en ;
+    rdfs:comment "The property aria-errormessage. Particular: relator, via ReferenceProperty. Stereotype: SubKind."@en ;
+    cov:clauseNumber "aria-errormessage" .
+
+aria:Errormessage
+    aria:valueOf "ID reference" ;
+    aria:globalAttribute "true" .
+
+aria:Expanded a owl:Class, gufo:SubKind ;
+    rdfs:subClassOf aria:State, aria:TokenQuality, aria:WidgetAttribute ;
+    rdfs:label "aria-expanded"@en ;
+    rdfs:comment "The state aria-expanded. Particular: quality. Stereotype: SubKind."@en ;
+    cov:clauseNumber "aria-expanded" .
+
+aria:Expanded
+    aria:valueOf "true/false/undefined" .
+
+aria:Flowto a owl:Class, gufo:SubKind ;
+    rdfs:subClassOf aria:ReferenceProperty, aria:RelationshipAttribute ;
+    rdfs:label "aria-flowto"@en ;
+    rdfs:comment "The property aria-flowto. Particular: relator, via ReferenceProperty. Stereotype: SubKind."@en ;
+    cov:clauseNumber "aria-flowto" .
+
+aria:Flowto
+    aria:valueOf "ID reference list" ;
+    aria:multiValue "true" ;
+    aria:globalAttribute "true" .
+
+aria:Grabbed a owl:Class, gufo:SubKind ;
+    rdfs:subClassOf aria:State, aria:TokenQuality, aria:DragDropAttribute ;
+    rdfs:label "aria-grabbed"@en ;
+    rdfs:comment "The state aria-grabbed. Particular: quality. Stereotype: SubKind."@en ;
+    cov:clauseNumber "aria-grabbed" .
+
+aria:Grabbed
+    aria:valueOf "true/false/undefined" ;
+    aria:globalAttribute "true" .
+
+aria:Haspopup a owl:Class, gufo:SubKind ;
+    rdfs:subClassOf aria:ValueProperty, aria:TokenQuality, aria:WidgetAttribute ;
+    rdfs:label "aria-haspopup"@en ;
+    rdfs:comment "The property aria-haspopup. Particular: quality. Stereotype: SubKind."@en ;
+    cov:clauseNumber "aria-haspopup" .
+
+aria:Haspopup
+    aria:valueOf "token" ;
+    aria:globalAttribute "true" .
+
+aria:Hidden a owl:Class, gufo:SubKind ;
+    rdfs:subClassOf aria:State, aria:TokenQuality, aria:WidgetAttribute ;
+    rdfs:label "aria-hidden"@en ;
+    rdfs:comment "The state aria-hidden. Particular: quality. Stereotype: SubKind."@en ;
+    cov:clauseNumber "aria-hidden" .
+
+aria:Hidden
+    aria:valueOf "true/false/undefined" ;
+    aria:globalAttribute "true" .
+
+aria:Invalid a owl:Class, gufo:SubKind ;
+    rdfs:subClassOf aria:State, aria:TokenQuality, aria:WidgetAttribute ;
+    rdfs:label "aria-invalid"@en ;
+    rdfs:comment "The state aria-invalid. Particular: quality. Stereotype: SubKind."@en ;
+    cov:clauseNumber "aria-invalid" .
+
+aria:Invalid
+    aria:valueOf "token" ;
+    aria:globalAttribute "true" .
+
+aria:Keyshortcuts a owl:Class, gufo:SubKind ;
+    rdfs:subClassOf aria:ValueProperty, aria:LiteralQuality ;
+    rdfs:label "aria-keyshortcuts"@en ;
+    rdfs:comment "The property aria-keyshortcuts. Particular: quality. Stereotype: SubKind."@en ;
+    cov:clauseNumber "aria-keyshortcuts" .
+
+aria:Keyshortcuts
+    aria:valueOf "string" ;
+    aria:globalAttribute "true" .
+
+aria:Label a owl:Class, gufo:SubKind ;
+    rdfs:subClassOf aria:ValueProperty, aria:LiteralQuality, aria:WidgetAttribute ;
+    rdfs:label "aria-label"@en ;
+    rdfs:comment "The property aria-label. Particular: quality. Stereotype: SubKind."@en ;
+    cov:clauseNumber "aria-label" .
+
+aria:Label
+    aria:valueOf "string" ;
+    aria:globalAttribute "true" ;
+    aria:translatable "true" .
+
+aria:Labelledby a owl:Class, gufo:SubKind ;
+    rdfs:subClassOf aria:ReferenceProperty, aria:RelationshipAttribute ;
+    rdfs:label "aria-labelledby"@en ;
+    rdfs:comment "The property aria-labelledby. Particular: relator, via ReferenceProperty. Stereotype: SubKind."@en ;
+    cov:clauseNumber "aria-labelledby" .
+
+aria:Labelledby
+    aria:valueOf "ID reference list" ;
+    aria:multiValue "true" ;
+    aria:globalAttribute "true" .
+
+aria:Level a owl:Class, gufo:SubKind ;
+    rdfs:subClassOf aria:ValueProperty, aria:LiteralQuality, aria:WidgetAttribute ;
+    rdfs:label "aria-level"@en ;
+    rdfs:comment "The property aria-level. Particular: quality. Stereotype: SubKind."@en ;
+    cov:clauseNumber "aria-level" .
+
+aria:Level
+    aria:valueOf "integer" .
+
+aria:Live a owl:Class, gufo:SubKind ;
+    rdfs:subClassOf aria:ValueProperty, aria:TokenQuality, aria:LiveRegionAttribute, aria:LiveRegionAttribute ;
+    rdfs:label "aria-live"@en ;
+    rdfs:comment "The property aria-live. Particular: quality. Stereotype: SubKind."@en ;
+    cov:clauseNumber "aria-live" .
+
+aria:Live
+    aria:valueOf "token" ;
+    aria:globalAttribute "true" .
+
+aria:Modal a owl:Class, gufo:SubKind ;
+    rdfs:subClassOf aria:ValueProperty, aria:TokenQuality, aria:WidgetAttribute ;
+    rdfs:label "aria-modal"@en ;
+    rdfs:comment "The property aria-modal. Particular: quality. Stereotype: SubKind."@en ;
+    cov:clauseNumber "aria-modal" .
+
+aria:Modal
+    aria:valueOf "true/false" .
+
+aria:Multiline a owl:Class, gufo:SubKind ;
+    rdfs:subClassOf aria:ValueProperty, aria:TokenQuality, aria:WidgetAttribute ;
+    rdfs:label "aria-multiline"@en ;
+    rdfs:comment "The property aria-multiline. Particular: quality. Stereotype: SubKind."@en ;
+    cov:clauseNumber "aria-multiline" .
+
+aria:Multiline
+    aria:valueOf "true/false" .
+
+aria:Multiselectable a owl:Class, gufo:SubKind ;
+    rdfs:subClassOf aria:ValueProperty, aria:TokenQuality, aria:WidgetAttribute ;
+    rdfs:label "aria-multiselectable"@en ;
+    rdfs:comment "The property aria-multiselectable. Particular: quality. Stereotype: SubKind."@en ;
+    cov:clauseNumber "aria-multiselectable" .
+
+aria:Multiselectable
+    aria:valueOf "true/false" .
+
+aria:Orientation a owl:Class, gufo:SubKind ;
+    rdfs:subClassOf aria:ValueProperty, aria:TokenQuality, aria:WidgetAttribute ;
+    rdfs:label "aria-orientation"@en ;
+    rdfs:comment "The property aria-orientation. Particular: quality. Stereotype: SubKind."@en ;
+    cov:clauseNumber "aria-orientation" .
+
+aria:Orientation
+    aria:valueOf "token" .
+
+aria:Owns a owl:Class, gufo:SubKind ;
+    rdfs:subClassOf aria:ReferenceProperty, aria:RelationshipAttribute ;
+    rdfs:label "aria-owns"@en ;
+    rdfs:comment "The property aria-owns. Particular: relator, via ReferenceProperty. Stereotype: SubKind."@en ;
+    cov:clauseNumber "aria-owns" .
+
+aria:Owns
+    aria:valueOf "ID reference list" ;
+    aria:multiValue "true" ;
+    aria:globalAttribute "true" .
+
+aria:Placeholder a owl:Class, gufo:SubKind ;
+    rdfs:subClassOf aria:ValueProperty, aria:LiteralQuality, aria:WidgetAttribute ;
+    rdfs:label "aria-placeholder"@en ;
+    rdfs:comment "The property aria-placeholder. Particular: quality. Stereotype: SubKind."@en ;
+    cov:clauseNumber "aria-placeholder" .
+
+aria:Placeholder
+    aria:valueOf "string" ;
+    aria:translatable "true" .
+
+aria:Posinset a owl:Class, gufo:SubKind ;
+    rdfs:subClassOf aria:ValueProperty, aria:LiteralQuality, aria:RelationshipAttribute ;
+    rdfs:label "aria-posinset"@en ;
+    rdfs:comment "The property aria-posinset. Particular: quality. Stereotype: SubKind."@en ;
+    cov:clauseNumber "aria-posinset" .
+
+aria:Posinset
+    aria:valueOf "integer" .
+
+aria:Pressed a owl:Class, gufo:SubKind ;
+    rdfs:subClassOf aria:State, aria:TokenQuality, aria:WidgetAttribute ;
+    rdfs:label "aria-pressed"@en ;
+    rdfs:comment "The state aria-pressed. Particular: quality. Stereotype: SubKind."@en ;
+    cov:clauseNumber "aria-pressed" .
+
+aria:Pressed
+    aria:valueOf "tristate" .
+
+aria:Readonly a owl:Class, gufo:SubKind ;
+    rdfs:subClassOf aria:ValueProperty, aria:TokenQuality, aria:WidgetAttribute ;
+    rdfs:label "aria-readonly"@en ;
+    rdfs:comment "The property aria-readonly. Particular: quality. Stereotype: SubKind."@en ;
+    cov:clauseNumber "aria-readonly" .
+
+aria:Readonly
+    aria:valueOf "true/false" .
+
+aria:Relevant a owl:Class, gufo:SubKind ;
+    rdfs:subClassOf aria:ValueProperty, aria:TokenQuality, aria:LiveRegionAttribute ;
+    rdfs:label "aria-relevant"@en ;
+    rdfs:comment "The property aria-relevant. Particular: quality. Stereotype: SubKind."@en ;
+    cov:clauseNumber "aria-relevant" .
+
+aria:Relevant
+    aria:valueOf "token list" ;
+    aria:multiValue "true" ;
+    aria:globalAttribute "true" .
+
+aria:Required a owl:Class, gufo:SubKind ;
+    rdfs:subClassOf aria:ValueProperty, aria:TokenQuality, aria:WidgetAttribute ;
+    rdfs:label "aria-required"@en ;
+    rdfs:comment "The property aria-required. Particular: quality. Stereotype: SubKind."@en ;
+    cov:clauseNumber "aria-required" .
+
+aria:Required
+    aria:valueOf "true/false" .
+
+aria:Roledescription a owl:Class, gufo:SubKind ;
+    rdfs:subClassOf aria:ValueProperty, aria:LiteralQuality ;
+    rdfs:label "aria-roledescription"@en ;
+    rdfs:comment "The property aria-roledescription. Particular: quality. Stereotype: SubKind."@en ;
+    cov:clauseNumber "aria-roledescription" .
+
+aria:Roledescription
+    aria:valueOf "string" ;
+    aria:globalAttribute "true" ;
+    aria:translatable "true" .
+
+aria:Rowcount a owl:Class, gufo:SubKind ;
+    rdfs:subClassOf aria:ValueProperty, aria:LiteralQuality, aria:RelationshipAttribute ;
+    rdfs:label "aria-rowcount"@en ;
+    rdfs:comment "The property aria-rowcount. Particular: quality. Stereotype: SubKind."@en ;
+    cov:clauseNumber "aria-rowcount" .
+
+aria:Rowcount
+    aria:valueOf "integer" .
+
+aria:Rowindex a owl:Class, gufo:SubKind ;
+    rdfs:subClassOf aria:ValueProperty, aria:LiteralQuality, aria:RelationshipAttribute ;
+    rdfs:label "aria-rowindex"@en ;
+    rdfs:comment "The property aria-rowindex. Particular: quality. Stereotype: SubKind."@en ;
+    cov:clauseNumber "aria-rowindex" .
+
+aria:Rowindex
+    aria:valueOf "integer" .
+
+aria:Rowspan a owl:Class, gufo:SubKind ;
+    rdfs:subClassOf aria:ValueProperty, aria:LiteralQuality, aria:RelationshipAttribute ;
+    rdfs:label "aria-rowspan"@en ;
+    rdfs:comment "The property aria-rowspan. Particular: quality. Stereotype: SubKind."@en ;
+    cov:clauseNumber "aria-rowspan" .
+
+aria:Rowspan
+    aria:valueOf "integer" .
+
+aria:Selected a owl:Class, gufo:SubKind ;
+    rdfs:subClassOf aria:State, aria:TokenQuality, aria:WidgetAttribute ;
+    rdfs:label "aria-selected"@en ;
+    rdfs:comment "The state aria-selected. Particular: quality. Stereotype: SubKind."@en ;
+    cov:clauseNumber "aria-selected" .
+
+aria:Selected
+    aria:valueOf "true/false/undefined" .
+
+aria:Setsize a owl:Class, gufo:SubKind ;
+    rdfs:subClassOf aria:ValueProperty, aria:LiteralQuality, aria:RelationshipAttribute ;
+    rdfs:label "aria-setsize"@en ;
+    rdfs:comment "The property aria-setsize. Particular: quality. Stereotype: SubKind."@en ;
+    cov:clauseNumber "aria-setsize" .
+
+aria:Setsize
+    aria:valueOf "integer" .
+
+aria:Sort a owl:Class, gufo:SubKind ;
+    rdfs:subClassOf aria:ValueProperty, aria:TokenQuality, aria:WidgetAttribute ;
+    rdfs:label "aria-sort"@en ;
+    rdfs:comment "The property aria-sort. Particular: quality. Stereotype: SubKind."@en ;
+    cov:clauseNumber "aria-sort" .
+
+aria:Sort
+    aria:valueOf "token" .
+
+aria:Valuemax a owl:Class, gufo:SubKind ;
+    rdfs:subClassOf aria:ValueProperty, aria:LiteralQuality, aria:WidgetAttribute ;
+    rdfs:label "aria-valuemax"@en ;
+    rdfs:comment "The property aria-valuemax. Particular: quality. Stereotype: SubKind."@en ;
+    cov:clauseNumber "aria-valuemax" .
+
+aria:Valuemax
+    aria:valueOf "number" .
+
+aria:Valuemin a owl:Class, gufo:SubKind ;
+    rdfs:subClassOf aria:ValueProperty, aria:LiteralQuality, aria:WidgetAttribute ;
+    rdfs:label "aria-valuemin"@en ;
+    rdfs:comment "The property aria-valuemin. Particular: quality. Stereotype: SubKind."@en ;
+    cov:clauseNumber "aria-valuemin" .
+
+aria:Valuemin
+    aria:valueOf "number" .
+
+aria:Valuenow a owl:Class, gufo:SubKind ;
+    rdfs:subClassOf aria:ValueProperty, aria:LiteralQuality, aria:WidgetAttribute ;
+    rdfs:label "aria-valuenow"@en ;
+    rdfs:comment "The property aria-valuenow. Particular: quality. Stereotype: SubKind."@en ;
+    cov:clauseNumber "aria-valuenow" .
+
+aria:Valuenow
+    aria:valueOf "number" .
+
+aria:Valuetext a owl:Class, gufo:SubKind ;
+    rdfs:subClassOf aria:ValueProperty, aria:LiteralQuality, aria:WidgetAttribute ;
+    rdfs:label "aria-valuetext"@en ;
+    rdfs:comment "The property aria-valuetext. Particular: quality. Stereotype: SubKind."@en ;
+    cov:clauseNumber "aria-valuetext" .
+
+aria:Valuetext
+    aria:valueOf "string" ;
+    aria:translatable "true" .

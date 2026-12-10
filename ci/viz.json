@@ -1,0 +1,14 @@
+{
+  "title": "WAI-ARIA 1.2",
+  "modules": {
+    "foundational": "foundational.ttl",
+    "language": "language.ttl",
+    "tree": "tree.ttl",
+    "roles": "roles.ttl",
+    "attributes": "attributes.ttl",
+    "host": "host.ttl",
+    "alignment": "alignment.ttl",
+    "examples": "examples.ttl",
+    "references": "references.ttl"
+  }
+}

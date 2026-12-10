@@ -1,0 +1,33 @@
+@prefix aria: <https://hiltonroscoe.com/ns/gufo/aria#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix gufo: <http://purl.org/nemo/gufo#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#examples> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/aria#> ;
+    dc:title "WAI-ARIA 1.2 examples"@en ;
+    rdfs:comment "Example individuals for the competency questions. Imports the spine only."@en .
+
+aria:sampleHost a aria:HostElement ;
+    rdfs:label "sample host"@en .
+aria:sampleTree a aria:AccessibilityTree ;
+    rdfs:label "sample tree"@en .
+aria:sampleButton a aria:Button ;
+    rdfs:label "sample button"@en ;
+    aria:exposes aria:sampleHost ;
+    aria:memberOf aria:sampleTree .
+aria:sampleRoleAttr a aria:RoleAttribute ;
+    rdfs:label "sample role attribute"@en ;
+    aria:modeInheresIn aria:sampleHost ;
+    aria:namesRole aria:Button .
+
+aria:sampleCheckbox a aria:Checkbox ;
+    rdfs:label "sample checkbox"@en .
+aria:sampleChecked a aria:Checked ;
+    rdfs:label "sample checked"@en ;
+    aria:inheresIn aria:sampleCheckbox ;
+    aria:reifiedValue aria:token-true .

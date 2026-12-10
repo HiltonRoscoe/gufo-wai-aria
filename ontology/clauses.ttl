@@ -1,0 +1,1816 @@
+@prefix aria: <https://hiltonroscoe.com/ns/gufo/aria#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix gufo: <http://purl.org/nemo/gufo#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#clauses> a owl:Ontology ;
+    dc:title "WAI-ARIA 1.2 clause manifest"@en .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-title> a cov:Clause ;
+    cov:clauseNumber "title" ;
+    cov:clauseTitle "Accessible Rich Internet Applications (WAI-ARIA) 1.2" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-abstract> a cov:Clause ;
+    cov:clauseNumber "abstract" ;
+    cov:clauseTitle "Abstract" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-title> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-sotd> a cov:Clause ;
+    cov:clauseNumber "sotd" ;
+    cov:clauseTitle "Status of This Document" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-title> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-table-of-contents> a cov:Clause ;
+    cov:clauseNumber "table-of-contents" ;
+    cov:clauseTitle "Table of Contents" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-title> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-dedication-0> a cov:Clause ;
+    cov:clauseNumber "dedication-0" ;
+    cov:clauseTitle "Dedication" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-title> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x1-introduction> a cov:Clause ;
+    cov:clauseNumber "x1-introduction" ;
+    cov:clauseTitle "1. Introduction" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-title> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x1-1-rich-internet-application-accessibility> a cov:Clause ;
+    cov:clauseNumber "x1-1-rich-internet-application-accessibility" ;
+    cov:clauseTitle "1.1 Rich Internet Application Accessibility" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x1-introduction> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x1-2-target-audience> a cov:Clause ;
+    cov:clauseNumber "x1-2-target-audience" ;
+    cov:clauseTitle "1.2 Target Audience" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x1-introduction> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x1-3-user-agent-support> a cov:Clause ;
+    cov:clauseNumber "x1-3-user-agent-support" ;
+    cov:clauseTitle "1.3 User Agent Support" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x1-introduction> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x1-4-co-evolution-of-wai-aria-and-host-languages> a cov:Clause ;
+    cov:clauseNumber "x1-4-co-evolution-of-wai-aria-and-host-languages" ;
+    cov:clauseTitle "1.4 Co-Evolution of WAI-ARIA and Host Languages" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x1-introduction> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x1-5-authoring-practices> a cov:Clause ;
+    cov:clauseNumber "x1-5-authoring-practices" ;
+    cov:clauseTitle "1.5 Authoring Practices" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x1-introduction> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x1-5-1-authoring-tools> a cov:Clause ;
+    cov:clauseNumber "x1-5-1-authoring-tools" ;
+    cov:clauseTitle "1.5.1 Authoring Tools" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x1-5-authoring-practices> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x1-5-2-testing-practices-and-tools> a cov:Clause ;
+    cov:clauseNumber "x1-5-2-testing-practices-and-tools" ;
+    cov:clauseTitle "1.5.2 Testing Practices and Tools" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x1-5-authoring-practices> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x1-6-assistive-technologies> a cov:Clause ;
+    cov:clauseNumber "x1-6-assistive-technologies" ;
+    cov:clauseTitle "1.6 Assistive Technologies" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x1-introduction> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x2-important-terms> a cov:Clause ;
+    cov:clauseNumber "x2-important-terms" ;
+    cov:clauseTitle "2. Important Terms" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-title> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x3-conformance> a cov:Clause ;
+    cov:clauseNumber "x3-conformance" ;
+    cov:clauseTitle "3. Conformance" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-title> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x3-1-non-interference-with-the-host-language> a cov:Clause ;
+    cov:clauseNumber "x3-1-non-interference-with-the-host-language" ;
+    cov:clauseTitle "3.1 Non-interference with the Host Language" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x3-conformance> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x3-2-all-wai-aria-in-dom> a cov:Clause ;
+    cov:clauseNumber "x3-2-all-wai-aria-in-dom" ;
+    cov:clauseTitle "3.2 All WAI-ARIA in DOM" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x3-conformance> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x3-3-assistive-technology-notifications-communicated-to-web-applications> a cov:Clause ;
+    cov:clauseNumber "x3-3-assistive-technology-notifications-communicated-to-web-applications" ;
+    cov:clauseTitle "3.3 Assistive Technology Notifications Communicated to Web Applications" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x3-conformance> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x3-4-conformance-checkers> a cov:Clause ;
+    cov:clauseNumber "x3-4-conformance-checkers" ;
+    cov:clauseTitle "3.4 Conformance Checkers" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x3-conformance> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x3-5-deprecated-requirements> a cov:Clause ;
+    cov:clauseNumber "x3-5-deprecated-requirements" ;
+    cov:clauseTitle "3.5 Deprecated Requirements" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x3-conformance> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x4-using-wai-aria> a cov:Clause ;
+    cov:clauseNumber "x4-using-wai-aria" ;
+    cov:clauseTitle "4. Using WAI-ARIA" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-title> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x4-1-wai-aria-roles> a cov:Clause ;
+    cov:clauseNumber "x4-1-wai-aria-roles" ;
+    cov:clauseTitle "4.1 WAI-ARIA Roles" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x4-using-wai-aria> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x4-2-wai-aria-states-and-properties> a cov:Clause ;
+    cov:clauseNumber "x4-2-wai-aria-states-and-properties" ;
+    cov:clauseTitle "4.2 WAI-ARIA States and Properties" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x4-using-wai-aria> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x4-3-managing-focus-and-supporting-keyboard-navigation> a cov:Clause ;
+    cov:clauseNumber "x4-3-managing-focus-and-supporting-keyboard-navigation" ;
+    cov:clauseTitle "4.3 Managing Focus and Supporting Keyboard Navigation" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P5" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x4-using-wai-aria> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x4-3-1-information-for-authors> a cov:Clause ;
+    cov:clauseNumber "x4-3-1-information-for-authors" ;
+    cov:clauseTitle "4.3.1 Information for Authors" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x4-3-managing-focus-and-supporting-keyboard-navigation> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x4-3-2-information-for-user-agents> a cov:Clause ;
+    cov:clauseNumber "x4-3-2-information-for-user-agents" ;
+    cov:clauseTitle "4.3.2 Information for User Agents" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x4-3-managing-focus-and-supporting-keyboard-navigation> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-the-roles-model> a cov:Clause ;
+    cov:clauseNumber "x5-the-roles-model" ;
+    cov:clauseTitle "5. The Roles Model" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-title> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-1-relationships-between-concepts> a cov:Clause ;
+    cov:clauseNumber "x5-1-relationships-between-concepts" ;
+    cov:clauseTitle "5.1 Relationships Between Concepts" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-the-roles-model> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-1-1-superclass-role> a cov:Clause ;
+    cov:clauseNumber "x5-1-1-superclass-role" ;
+    cov:clauseTitle "5.1.1 Superclass Role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-1-relationships-between-concepts> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-1-2-subclass-roles> a cov:Clause ;
+    cov:clauseNumber "x5-1-2-subclass-roles" ;
+    cov:clauseTitle "5.1.2 Subclass Roles" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-1-relationships-between-concepts> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-1-3-related-concepts> a cov:Clause ;
+    cov:clauseNumber "x5-1-3-related-concepts" ;
+    cov:clauseTitle "5.1.3 Related Concepts" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-1-relationships-between-concepts> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-1-4-base-concept> a cov:Clause ;
+    cov:clauseNumber "x5-1-4-base-concept" ;
+    cov:clauseTitle "5.1.4 Base Concept" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-1-relationships-between-concepts> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-2-characteristics-of-roles> a cov:Clause ;
+    cov:clauseNumber "x5-2-characteristics-of-roles" ;
+    cov:clauseTitle "5.2 Characteristics of Roles" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-the-roles-model> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-2-1-abstract-roles> a cov:Clause ;
+    cov:clauseNumber "x5-2-1-abstract-roles" ;
+    cov:clauseTitle "5.2.1 Abstract Roles" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-2-characteristics-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-2-2-required-states-and-properties> a cov:Clause ;
+    cov:clauseNumber "x5-2-2-required-states-and-properties" ;
+    cov:clauseTitle "5.2.2 Required States and Properties" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-2-characteristics-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-2-3-supported-states-and-properties> a cov:Clause ;
+    cov:clauseNumber "x5-2-3-supported-states-and-properties" ;
+    cov:clauseTitle "5.2.3 Supported States and Properties" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-2-characteristics-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-2-4-inherited-states-and-properties> a cov:Clause ;
+    cov:clauseNumber "x5-2-4-inherited-states-and-properties" ;
+    cov:clauseTitle "5.2.4 Inherited States and Properties" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-2-characteristics-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-2-5-prohibited-states-and-properties> a cov:Clause ;
+    cov:clauseNumber "x5-2-5-prohibited-states-and-properties" ;
+    cov:clauseTitle "5.2.5 Prohibited States and Properties" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-2-characteristics-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-2-6-required-owned-elements> a cov:Clause ;
+    cov:clauseNumber "x5-2-6-required-owned-elements" ;
+    cov:clauseTitle "5.2.6 Required Owned Elements" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-2-characteristics-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-2-7-required-context-role> a cov:Clause ;
+    cov:clauseNumber "x5-2-7-required-context-role" ;
+    cov:clauseTitle "5.2.7 Required Context Role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-2-characteristics-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-2-8-accessible-name-calculation> a cov:Clause ;
+    cov:clauseNumber "x5-2-8-accessible-name-calculation" ;
+    cov:clauseTitle "5.2.8 Accessible Name Calculation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-2-characteristics-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-2-8-1-name-computation> a cov:Clause ;
+    cov:clauseNumber "x5-2-8-1-name-computation" ;
+    cov:clauseTitle "5.2.8.1 Name Computation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-2-8-accessible-name-calculation> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-2-8-2-description-computation> a cov:Clause ;
+    cov:clauseNumber "x5-2-8-2-description-computation" ;
+    cov:clauseTitle "5.2.8.2 Description Computation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-2-8-accessible-name-calculation> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-2-8-3-accessible-name-and-description-computation> a cov:Clause ;
+    cov:clauseNumber "x5-2-8-3-accessible-name-and-description-computation" ;
+    cov:clauseTitle "5.2.8.3 Accessible Name and Description Computation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-2-8-accessible-name-calculation> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-2-8-4-roles-supporting-name-from-author> a cov:Clause ;
+    cov:clauseNumber "x5-2-8-4-roles-supporting-name-from-author" ;
+    cov:clauseTitle "5.2.8.4 Roles Supporting Name from Author" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-2-8-accessible-name-calculation> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-2-8-5-roles-supporting-name-from-content> a cov:Clause ;
+    cov:clauseNumber "x5-2-8-5-roles-supporting-name-from-content" ;
+    cov:clauseTitle "5.2.8.5 Roles Supporting Name from Content" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-2-8-accessible-name-calculation> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-2-8-6-roles-which-cannot-be-named-name-prohibited> a cov:Clause ;
+    cov:clauseNumber "x5-2-8-6-roles-which-cannot-be-named-name-prohibited" ;
+    cov:clauseTitle "5.2.8.6 Roles which cannot be named (Name prohibited)" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-2-8-accessible-name-calculation> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-2-9-presentational-children> a cov:Clause ;
+    cov:clauseNumber "x5-2-9-presentational-children" ;
+    cov:clauseTitle "5.2.9 Presentational Children" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-2-characteristics-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-2-10-implicit-value-for-role> a cov:Clause ;
+    cov:clauseNumber "x5-2-10-implicit-value-for-role" ;
+    cov:clauseTitle "5.2.10 Implicit Value for Role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-2-characteristics-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-3-categorization-of-roles> a cov:Clause ;
+    cov:clauseNumber "x5-3-categorization-of-roles" ;
+    cov:clauseTitle "5.3 Categorization of Roles" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-the-roles-model> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-3-1-abstract-roles> a cov:Clause ;
+    cov:clauseNumber "x5-3-1-abstract-roles" ;
+    cov:clauseTitle "5.3.1 Abstract Roles" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-3-categorization-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-3-2-widget-roles> a cov:Clause ;
+    cov:clauseNumber "x5-3-2-widget-roles" ;
+    cov:clauseTitle "5.3.2 Widget Roles" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-3-categorization-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-3-3-document-structure-roles> a cov:Clause ;
+    cov:clauseNumber "x5-3-3-document-structure-roles" ;
+    cov:clauseTitle "5.3.3 Document Structure Roles" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-3-categorization-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-3-4-landmark-roles> a cov:Clause ;
+    cov:clauseNumber "x5-3-4-landmark-roles" ;
+    cov:clauseTitle "5.3.4 Landmark Roles" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-3-categorization-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-3-5-live-region-roles> a cov:Clause ;
+    cov:clauseNumber "x5-3-5-live-region-roles" ;
+    cov:clauseTitle "5.3.5 Live Region Roles" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-3-categorization-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-3-6-window-roles> a cov:Clause ;
+    cov:clauseNumber "x5-3-6-window-roles" ;
+    cov:clauseTitle "5.3.6 Window Roles" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-3-categorization-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> a cov:Clause ;
+    cov:clauseNumber "x5-4-definition-of-roles" ;
+    cov:clauseTitle "5.4 Definition of Roles" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-the-roles-model> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-alert> a cov:Clause ;
+    cov:clauseNumber "alert" ;
+    cov:clauseTitle "alert role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-alertdialog> a cov:Clause ;
+    cov:clauseNumber "alertdialog" ;
+    cov:clauseTitle "alertdialog role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-application> a cov:Clause ;
+    cov:clauseNumber "application" ;
+    cov:clauseTitle "application role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-article> a cov:Clause ;
+    cov:clauseNumber "article" ;
+    cov:clauseTitle "article role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-banner> a cov:Clause ;
+    cov:clauseNumber "banner" ;
+    cov:clauseTitle "banner role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-blockquote> a cov:Clause ;
+    cov:clauseNumber "blockquote" ;
+    cov:clauseTitle "blockquote role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-button> a cov:Clause ;
+    cov:clauseNumber "button" ;
+    cov:clauseTitle "button role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-caption> a cov:Clause ;
+    cov:clauseNumber "caption" ;
+    cov:clauseTitle "caption role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-cell> a cov:Clause ;
+    cov:clauseNumber "cell" ;
+    cov:clauseTitle "cell role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-checkbox> a cov:Clause ;
+    cov:clauseNumber "checkbox" ;
+    cov:clauseTitle "checkbox role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-code> a cov:Clause ;
+    cov:clauseNumber "code" ;
+    cov:clauseTitle "code role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-columnheader> a cov:Clause ;
+    cov:clauseNumber "columnheader" ;
+    cov:clauseTitle "columnheader role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-combobox> a cov:Clause ;
+    cov:clauseNumber "combobox" ;
+    cov:clauseTitle "combobox role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-command> a cov:Clause ;
+    cov:clauseNumber "command" ;
+    cov:clauseTitle "command role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-complementary> a cov:Clause ;
+    cov:clauseNumber "complementary" ;
+    cov:clauseTitle "complementary role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-composite> a cov:Clause ;
+    cov:clauseNumber "composite" ;
+    cov:clauseTitle "composite role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-contentinfo> a cov:Clause ;
+    cov:clauseNumber "contentinfo" ;
+    cov:clauseTitle "contentinfo role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-definition> a cov:Clause ;
+    cov:clauseNumber "definition" ;
+    cov:clauseTitle "definition role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-deletion> a cov:Clause ;
+    cov:clauseNumber "deletion" ;
+    cov:clauseTitle "deletion role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-dialog> a cov:Clause ;
+    cov:clauseNumber "dialog" ;
+    cov:clauseTitle "dialog role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-directory> a cov:Clause ;
+    cov:clauseNumber "directory" ;
+    cov:clauseTitle "directory role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-document> a cov:Clause ;
+    cov:clauseNumber "document" ;
+    cov:clauseTitle "document role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-emphasis> a cov:Clause ;
+    cov:clauseNumber "emphasis" ;
+    cov:clauseTitle "emphasis role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-feed> a cov:Clause ;
+    cov:clauseNumber "feed" ;
+    cov:clauseTitle "feed role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-figure> a cov:Clause ;
+    cov:clauseNumber "figure" ;
+    cov:clauseTitle "figure role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-form> a cov:Clause ;
+    cov:clauseNumber "form" ;
+    cov:clauseTitle "form role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-generic> a cov:Clause ;
+    cov:clauseNumber "generic" ;
+    cov:clauseTitle "generic role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-grid> a cov:Clause ;
+    cov:clauseNumber "grid" ;
+    cov:clauseTitle "grid role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-gridcell> a cov:Clause ;
+    cov:clauseNumber "gridcell" ;
+    cov:clauseTitle "gridcell role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-group> a cov:Clause ;
+    cov:clauseNumber "group" ;
+    cov:clauseTitle "group role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-heading> a cov:Clause ;
+    cov:clauseNumber "heading" ;
+    cov:clauseTitle "heading role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-img> a cov:Clause ;
+    cov:clauseNumber "img" ;
+    cov:clauseTitle "img role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-input> a cov:Clause ;
+    cov:clauseNumber "input" ;
+    cov:clauseTitle "input role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-insertion> a cov:Clause ;
+    cov:clauseNumber "insertion" ;
+    cov:clauseTitle "insertion role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-landmark> a cov:Clause ;
+    cov:clauseNumber "landmark" ;
+    cov:clauseTitle "landmark role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-link> a cov:Clause ;
+    cov:clauseNumber "link" ;
+    cov:clauseTitle "link role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-list> a cov:Clause ;
+    cov:clauseNumber "list" ;
+    cov:clauseTitle "list role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-listbox> a cov:Clause ;
+    cov:clauseNumber "listbox" ;
+    cov:clauseTitle "listbox role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-listitem> a cov:Clause ;
+    cov:clauseNumber "listitem" ;
+    cov:clauseTitle "listitem role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-log> a cov:Clause ;
+    cov:clauseNumber "log" ;
+    cov:clauseTitle "log role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-main> a cov:Clause ;
+    cov:clauseNumber "main" ;
+    cov:clauseTitle "main role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-marquee> a cov:Clause ;
+    cov:clauseNumber "marquee" ;
+    cov:clauseTitle "marquee role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-math> a cov:Clause ;
+    cov:clauseNumber "math" ;
+    cov:clauseTitle "math role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-mathml-example-with-embedded-tex-annotation> a cov:Clause ;
+    cov:clauseNumber "mathml-example-with-embedded-tex-annotation" ;
+    cov:clauseTitle "MathML Example with Embedded TeX Annotation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-plain-html-or-polyfill-dom-result-of-the-mathml-quadratic-formula> a cov:Clause ;
+    cov:clauseNumber "plain-html-or-polyfill-dom-result-of-the-mathml-quadratic-formula" ;
+    cov:clauseTitle "Plain HTML or Polyfill DOM Result of the MathML Quadratic Formula" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-meter> a cov:Clause ;
+    cov:clauseNumber "meter" ;
+    cov:clauseTitle "meter role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-menu> a cov:Clause ;
+    cov:clauseNumber "menu" ;
+    cov:clauseTitle "menu role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-menubar> a cov:Clause ;
+    cov:clauseNumber "menubar" ;
+    cov:clauseTitle "menubar role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-menuitem> a cov:Clause ;
+    cov:clauseNumber "menuitem" ;
+    cov:clauseTitle "menuitem role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-menuitemcheckbox> a cov:Clause ;
+    cov:clauseNumber "menuitemcheckbox" ;
+    cov:clauseTitle "menuitemcheckbox role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-menuitemradio> a cov:Clause ;
+    cov:clauseNumber "menuitemradio" ;
+    cov:clauseTitle "menuitemradio role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-navigation> a cov:Clause ;
+    cov:clauseNumber "navigation" ;
+    cov:clauseTitle "navigation role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-none> a cov:Clause ;
+    cov:clauseNumber "none" ;
+    cov:clauseTitle "none role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-4-definition-of-roles> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-note-regarding-the-aria-1-1-none-role> a cov:Clause ;
+    cov:clauseNumber "note-regarding-the-aria-1-1-none-role" ;
+    cov:clauseTitle "Note regarding the ARIA 1.1 none role." ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-the-roles-model> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-note> a cov:Clause ;
+    cov:clauseNumber "note" ;
+    cov:clauseTitle "note role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-note-regarding-the-aria-1-1-none-role> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-option> a cov:Clause ;
+    cov:clauseNumber "option" ;
+    cov:clauseTitle "option role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-note-regarding-the-aria-1-1-none-role> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-paragraph> a cov:Clause ;
+    cov:clauseNumber "paragraph" ;
+    cov:clauseTitle "paragraph role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-note-regarding-the-aria-1-1-none-role> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-presentation> a cov:Clause ;
+    cov:clauseNumber "presentation" ;
+    cov:clauseTitle "presentation role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-note-regarding-the-aria-1-1-none-role> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-note-regarding-the-aria-1-1-none-role-0> a cov:Clause ;
+    cov:clauseNumber "note-regarding-the-aria-1-1-none-role-0" ;
+    cov:clauseTitle "Note regarding the ARIA 1.1 none role." ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x5-the-roles-model> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-presentational-roles-conflict-resolution> a cov:Clause ;
+    cov:clauseNumber "presentational-roles-conflict-resolution" ;
+    cov:clauseTitle "Presentational Roles Conflict Resolution" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-note-regarding-the-aria-1-1-none-role-0> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-progressbar> a cov:Clause ;
+    cov:clauseNumber "progressbar" ;
+    cov:clauseTitle "progressbar role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-note-regarding-the-aria-1-1-none-role-0> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-radio> a cov:Clause ;
+    cov:clauseNumber "radio" ;
+    cov:clauseTitle "radio role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-note-regarding-the-aria-1-1-none-role-0> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-radiogroup> a cov:Clause ;
+    cov:clauseNumber "radiogroup" ;
+    cov:clauseTitle "radiogroup role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-note-regarding-the-aria-1-1-none-role-0> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-range> a cov:Clause ;
+    cov:clauseNumber "range" ;
+    cov:clauseTitle "range role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-note-regarding-the-aria-1-1-none-role-0> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-region> a cov:Clause ;
+    cov:clauseNumber "region" ;
+    cov:clauseTitle "region role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-note-regarding-the-aria-1-1-none-role-0> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-roletype> a cov:Clause ;
+    cov:clauseNumber "roletype" ;
+    cov:clauseTitle "roletype role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-note-regarding-the-aria-1-1-none-role-0> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-row> a cov:Clause ;
+    cov:clauseNumber "row" ;
+    cov:clauseTitle "row role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-note-regarding-the-aria-1-1-none-role-0> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-rowgroup> a cov:Clause ;
+    cov:clauseNumber "rowgroup" ;
+    cov:clauseTitle "rowgroup role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-note-regarding-the-aria-1-1-none-role-0> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-rowheader> a cov:Clause ;
+    cov:clauseNumber "rowheader" ;
+    cov:clauseTitle "rowheader role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-note-regarding-the-aria-1-1-none-role-0> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-scrollbar> a cov:Clause ;
+    cov:clauseNumber "scrollbar" ;
+    cov:clauseTitle "scrollbar role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-note-regarding-the-aria-1-1-none-role-0> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-search> a cov:Clause ;
+    cov:clauseNumber "search" ;
+    cov:clauseTitle "search role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-note-regarding-the-aria-1-1-none-role-0> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-searchbox> a cov:Clause ;
+    cov:clauseNumber "searchbox" ;
+    cov:clauseTitle "searchbox role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-note-regarding-the-aria-1-1-none-role-0> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-section> a cov:Clause ;
+    cov:clauseNumber "section" ;
+    cov:clauseTitle "section role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-note-regarding-the-aria-1-1-none-role-0> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-sectionhead> a cov:Clause ;
+    cov:clauseNumber "sectionhead" ;
+    cov:clauseTitle "sectionhead role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-note-regarding-the-aria-1-1-none-role-0> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-select> a cov:Clause ;
+    cov:clauseNumber "select" ;
+    cov:clauseTitle "select role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-note-regarding-the-aria-1-1-none-role-0> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-separator> a cov:Clause ;
+    cov:clauseNumber "separator" ;
+    cov:clauseTitle "separator role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-note-regarding-the-aria-1-1-none-role-0> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-slider> a cov:Clause ;
+    cov:clauseNumber "slider" ;
+    cov:clauseTitle "slider role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-note-regarding-the-aria-1-1-none-role-0> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-spinbutton> a cov:Clause ;
+    cov:clauseNumber "spinbutton" ;
+    cov:clauseTitle "spinbutton role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-note-regarding-the-aria-1-1-none-role-0> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-status> a cov:Clause ;
+    cov:clauseNumber "status" ;
+    cov:clauseTitle "status role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-note-regarding-the-aria-1-1-none-role-0> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-strong> a cov:Clause ;
+    cov:clauseNumber "strong" ;
+    cov:clauseTitle "strong role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-note-regarding-the-aria-1-1-none-role-0> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-structure> a cov:Clause ;
+    cov:clauseNumber "structure" ;
+    cov:clauseTitle "structure role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-note-regarding-the-aria-1-1-none-role-0> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-subscript> a cov:Clause ;
+    cov:clauseNumber "subscript" ;
+    cov:clauseTitle "subscript role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-note-regarding-the-aria-1-1-none-role-0> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-superscript> a cov:Clause ;
+    cov:clauseNumber "superscript" ;
+    cov:clauseTitle "superscript role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-note-regarding-the-aria-1-1-none-role-0> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-switch> a cov:Clause ;
+    cov:clauseNumber "switch" ;
+    cov:clauseTitle "switch role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-note-regarding-the-aria-1-1-none-role-0> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-tab> a cov:Clause ;
+    cov:clauseNumber "tab" ;
+    cov:clauseTitle "tab role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-note-regarding-the-aria-1-1-none-role-0> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-table> a cov:Clause ;
+    cov:clauseNumber "table" ;
+    cov:clauseTitle "table role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-note-regarding-the-aria-1-1-none-role-0> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-tablist> a cov:Clause ;
+    cov:clauseNumber "tablist" ;
+    cov:clauseTitle "tablist role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-note-regarding-the-aria-1-1-none-role-0> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-tabpanel> a cov:Clause ;
+    cov:clauseNumber "tabpanel" ;
+    cov:clauseTitle "tabpanel role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-note-regarding-the-aria-1-1-none-role-0> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-term> a cov:Clause ;
+    cov:clauseNumber "term" ;
+    cov:clauseTitle "term role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-note-regarding-the-aria-1-1-none-role-0> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-textbox> a cov:Clause ;
+    cov:clauseNumber "textbox" ;
+    cov:clauseTitle "textbox role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-note-regarding-the-aria-1-1-none-role-0> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-time> a cov:Clause ;
+    cov:clauseNumber "time" ;
+    cov:clauseTitle "time role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-note-regarding-the-aria-1-1-none-role-0> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-timer> a cov:Clause ;
+    cov:clauseNumber "timer" ;
+    cov:clauseTitle "timer role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-note-regarding-the-aria-1-1-none-role-0> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-toolbar> a cov:Clause ;
+    cov:clauseNumber "toolbar" ;
+    cov:clauseTitle "toolbar role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-note-regarding-the-aria-1-1-none-role-0> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-tooltip> a cov:Clause ;
+    cov:clauseNumber "tooltip" ;
+    cov:clauseTitle "tooltip role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-note-regarding-the-aria-1-1-none-role-0> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-tree> a cov:Clause ;
+    cov:clauseNumber "tree" ;
+    cov:clauseTitle "tree role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-note-regarding-the-aria-1-1-none-role-0> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-treegrid> a cov:Clause ;
+    cov:clauseNumber "treegrid" ;
+    cov:clauseTitle "treegrid role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-note-regarding-the-aria-1-1-none-role-0> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-treeitem> a cov:Clause ;
+    cov:clauseNumber "treeitem" ;
+    cov:clauseTitle "treeitem role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-note-regarding-the-aria-1-1-none-role-0> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-widget> a cov:Clause ;
+    cov:clauseNumber "widget" ;
+    cov:clauseTitle "widget role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-note-regarding-the-aria-1-1-none-role-0> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-window> a cov:Clause ;
+    cov:clauseNumber "window" ;
+    cov:clauseTitle "window role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-note-regarding-the-aria-1-1-none-role-0> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-supported-states-and-properties> a cov:Clause ;
+    cov:clauseNumber "x6-supported-states-and-properties" ;
+    cov:clauseTitle "6. Supported States and Properties" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-title> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-1-clarification-of-states-versus-properties> a cov:Clause ;
+    cov:clauseNumber "x6-1-clarification-of-states-versus-properties" ;
+    cov:clauseTitle "6.1 Clarification of States versus Properties" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-supported-states-and-properties> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-2-characteristics-of-states-and-properties> a cov:Clause ;
+    cov:clauseNumber "x6-2-characteristics-of-states-and-properties" ;
+    cov:clauseTitle "6.2 Characteristics of States and Properties" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-supported-states-and-properties> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-2-1-related-concepts> a cov:Clause ;
+    cov:clauseNumber "x6-2-1-related-concepts" ;
+    cov:clauseTitle "6.2.1 Related Concepts" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-2-characteristics-of-states-and-properties> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-2-2-used-in-roles> a cov:Clause ;
+    cov:clauseNumber "x6-2-2-used-in-roles" ;
+    cov:clauseTitle "6.2.2 Used in Roles" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-2-characteristics-of-states-and-properties> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-2-3-inherits-into-roles> a cov:Clause ;
+    cov:clauseNumber "x6-2-3-inherits-into-roles" ;
+    cov:clauseTitle "6.2.3 Inherits into Roles" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-2-characteristics-of-states-and-properties> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-2-4-value> a cov:Clause ;
+    cov:clauseNumber "x6-2-4-value" ;
+    cov:clauseTitle "6.2.4 Value" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-2-characteristics-of-states-and-properties> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-3-aria-attributes> a cov:Clause ;
+    cov:clauseNumber "x6-3-aria-attributes" ;
+    cov:clauseTitle "6.3 ARIA Attributes" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-supported-states-and-properties> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-3-1-multi-value-attribute-values> a cov:Clause ;
+    cov:clauseNumber "x6-3-1-multi-value-attribute-values" ;
+    cov:clauseTitle "6.3.1 Multi-value Attribute Values" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-3-aria-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-3-2-idl-reflection-of-aria-attributes> a cov:Clause ;
+    cov:clauseNumber "x6-3-2-idl-reflection-of-aria-attributes" ;
+    cov:clauseTitle "6.3.2 IDL reflection of ARIA attributes" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-3-aria-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-3-3-operating-system-accessibility-api-mapping-of-multi-value-aria-attributes> a cov:Clause ;
+    cov:clauseNumber "x6-3-3-operating-system-accessibility-api-mapping-of-multi-value-aria-attributes" ;
+    cov:clauseTitle "6.3.3 Operating System Accessibility API mapping of multi-value ARIA attributes" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-3-aria-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-3-4-aria-nullable-domstring-attributes> a cov:Clause ;
+    cov:clauseNumber "x6-3-4-aria-nullable-domstring-attributes" ;
+    cov:clauseTitle "6.3.4 ARIA nullable DOMString Attributes" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-3-aria-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-3-4-1-example-attribute-usage> a cov:Clause ;
+    cov:clauseNumber "x6-3-4-1-example-attribute-usage" ;
+    cov:clauseTitle "6.3.4.1 Example Attribute Usage" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-3-4-aria-nullable-domstring-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-4-translatable-states-and-properties> a cov:Clause ;
+    cov:clauseNumber "x6-4-translatable-states-and-properties" ;
+    cov:clauseTitle "6.4 Translatable States and Properties" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-supported-states-and-properties> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-5-global-states-and-properties> a cov:Clause ;
+    cov:clauseNumber "x6-5-global-states-and-properties" ;
+    cov:clauseTitle "6.5 Global States and Properties" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-supported-states-and-properties> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-6-taxonomy-of-wai-aria-states-and-properties> a cov:Clause ;
+    cov:clauseNumber "x6-6-taxonomy-of-wai-aria-states-and-properties" ;
+    cov:clauseTitle "6.6 Taxonomy of WAI-ARIA States and Properties" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-supported-states-and-properties> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-6-1-widget-attributes> a cov:Clause ;
+    cov:clauseNumber "x6-6-1-widget-attributes" ;
+    cov:clauseTitle "6.6.1 Widget Attributes" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-6-taxonomy-of-wai-aria-states-and-properties> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-6-2-live-region-attributes> a cov:Clause ;
+    cov:clauseNumber "x6-6-2-live-region-attributes" ;
+    cov:clauseTitle "6.6.2 Live Region Attributes" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-6-taxonomy-of-wai-aria-states-and-properties> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-6-3-drag-and-drop-attributes> a cov:Clause ;
+    cov:clauseNumber "x6-6-3-drag-and-drop-attributes" ;
+    cov:clauseTitle "6.6.3 Drag-and-Drop Attributes" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-6-taxonomy-of-wai-aria-states-and-properties> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-6-4-relationship-attributes> a cov:Clause ;
+    cov:clauseNumber "x6-6-4-relationship-attributes" ;
+    cov:clauseTitle "6.6.4 Relationship Attributes" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-6-taxonomy-of-wai-aria-states-and-properties> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-7-definitions-of-states-and-properties-all-aria-attributes> a cov:Clause ;
+    cov:clauseNumber "x6-7-definitions-of-states-and-properties-all-aria-attributes" ;
+    cov:clauseTitle "6.7 Definitions of States and Properties (all aria-* attributes)" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-supported-states-and-properties> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-aria-activedescendant> a cov:Clause ;
+    cov:clauseNumber "aria-activedescendant" ;
+    cov:clauseTitle "aria-activedescendant property" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-7-definitions-of-states-and-properties-all-aria-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-aria-atomic> a cov:Clause ;
+    cov:clauseNumber "aria-atomic" ;
+    cov:clauseTitle "aria-atomic property" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-7-definitions-of-states-and-properties-all-aria-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-aria-autocomplete> a cov:Clause ;
+    cov:clauseNumber "aria-autocomplete" ;
+    cov:clauseTitle "aria-autocomplete property" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-7-definitions-of-states-and-properties-all-aria-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-aria-busy> a cov:Clause ;
+    cov:clauseNumber "aria-busy" ;
+    cov:clauseTitle "aria-busy state" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-7-definitions-of-states-and-properties-all-aria-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-aria-checked> a cov:Clause ;
+    cov:clauseNumber "aria-checked" ;
+    cov:clauseTitle "aria-checked state" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-7-definitions-of-states-and-properties-all-aria-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-aria-colcount> a cov:Clause ;
+    cov:clauseNumber "aria-colcount" ;
+    cov:clauseTitle "aria-colcount property" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-7-definitions-of-states-and-properties-all-aria-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-aria-colindex> a cov:Clause ;
+    cov:clauseNumber "aria-colindex" ;
+    cov:clauseTitle "aria-colindex property" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-7-definitions-of-states-and-properties-all-aria-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-aria-colspan> a cov:Clause ;
+    cov:clauseNumber "aria-colspan" ;
+    cov:clauseTitle "aria-colspan property" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-7-definitions-of-states-and-properties-all-aria-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-aria-controls> a cov:Clause ;
+    cov:clauseNumber "aria-controls" ;
+    cov:clauseTitle "aria-controls property" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-7-definitions-of-states-and-properties-all-aria-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-aria-current> a cov:Clause ;
+    cov:clauseNumber "aria-current" ;
+    cov:clauseTitle "aria-current state" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-7-definitions-of-states-and-properties-all-aria-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-aria-describedby> a cov:Clause ;
+    cov:clauseNumber "aria-describedby" ;
+    cov:clauseTitle "aria-describedby property" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-7-definitions-of-states-and-properties-all-aria-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-aria-details> a cov:Clause ;
+    cov:clauseNumber "aria-details" ;
+    cov:clauseTitle "aria-details property" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-7-definitions-of-states-and-properties-all-aria-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-aria-disabled> a cov:Clause ;
+    cov:clauseNumber "aria-disabled" ;
+    cov:clauseTitle "aria-disabled state" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-7-definitions-of-states-and-properties-all-aria-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-aria-dropeffect> a cov:Clause ;
+    cov:clauseNumber "aria-dropeffect" ;
+    cov:clauseTitle "aria-dropeffect property" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-7-definitions-of-states-and-properties-all-aria-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-aria-errormessage> a cov:Clause ;
+    cov:clauseNumber "aria-errormessage" ;
+    cov:clauseTitle "aria-errormessage property" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-7-definitions-of-states-and-properties-all-aria-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-aria-expanded> a cov:Clause ;
+    cov:clauseNumber "aria-expanded" ;
+    cov:clauseTitle "aria-expanded state" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-7-definitions-of-states-and-properties-all-aria-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-aria-flowto> a cov:Clause ;
+    cov:clauseNumber "aria-flowto" ;
+    cov:clauseTitle "aria-flowto property" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-7-definitions-of-states-and-properties-all-aria-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-aria-grabbed> a cov:Clause ;
+    cov:clauseNumber "aria-grabbed" ;
+    cov:clauseTitle "aria-grabbed state" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-7-definitions-of-states-and-properties-all-aria-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-aria-haspopup> a cov:Clause ;
+    cov:clauseNumber "aria-haspopup" ;
+    cov:clauseTitle "aria-haspopup property" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-7-definitions-of-states-and-properties-all-aria-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-aria-hidden> a cov:Clause ;
+    cov:clauseNumber "aria-hidden" ;
+    cov:clauseTitle "aria-hidden state" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-7-definitions-of-states-and-properties-all-aria-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-aria-invalid> a cov:Clause ;
+    cov:clauseNumber "aria-invalid" ;
+    cov:clauseTitle "aria-invalid state" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-7-definitions-of-states-and-properties-all-aria-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-aria-keyshortcuts> a cov:Clause ;
+    cov:clauseNumber "aria-keyshortcuts" ;
+    cov:clauseTitle "aria-keyshortcuts property" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-7-definitions-of-states-and-properties-all-aria-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-aria-label> a cov:Clause ;
+    cov:clauseNumber "aria-label" ;
+    cov:clauseTitle "aria-label property" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-7-definitions-of-states-and-properties-all-aria-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-aria-labelledby> a cov:Clause ;
+    cov:clauseNumber "aria-labelledby" ;
+    cov:clauseTitle "aria-labelledby property" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-7-definitions-of-states-and-properties-all-aria-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-aria-level> a cov:Clause ;
+    cov:clauseNumber "aria-level" ;
+    cov:clauseTitle "aria-level property" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-7-definitions-of-states-and-properties-all-aria-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-aria-live> a cov:Clause ;
+    cov:clauseNumber "aria-live" ;
+    cov:clauseTitle "aria-live property" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-7-definitions-of-states-and-properties-all-aria-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-aria-modal> a cov:Clause ;
+    cov:clauseNumber "aria-modal" ;
+    cov:clauseTitle "aria-modal property" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-7-definitions-of-states-and-properties-all-aria-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-aria-multiline> a cov:Clause ;
+    cov:clauseNumber "aria-multiline" ;
+    cov:clauseTitle "aria-multiline property" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-7-definitions-of-states-and-properties-all-aria-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-aria-multiselectable> a cov:Clause ;
+    cov:clauseNumber "aria-multiselectable" ;
+    cov:clauseTitle "aria-multiselectable property" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-7-definitions-of-states-and-properties-all-aria-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-aria-orientation> a cov:Clause ;
+    cov:clauseNumber "aria-orientation" ;
+    cov:clauseTitle "aria-orientation property" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-7-definitions-of-states-and-properties-all-aria-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-aria-owns> a cov:Clause ;
+    cov:clauseNumber "aria-owns" ;
+    cov:clauseTitle "aria-owns property" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-7-definitions-of-states-and-properties-all-aria-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-aria-placeholder> a cov:Clause ;
+    cov:clauseNumber "aria-placeholder" ;
+    cov:clauseTitle "aria-placeholder property" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-7-definitions-of-states-and-properties-all-aria-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-aria-posinset> a cov:Clause ;
+    cov:clauseNumber "aria-posinset" ;
+    cov:clauseTitle "aria-posinset property" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-7-definitions-of-states-and-properties-all-aria-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-aria-pressed> a cov:Clause ;
+    cov:clauseNumber "aria-pressed" ;
+    cov:clauseTitle "aria-pressed state" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-7-definitions-of-states-and-properties-all-aria-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-aria-readonly> a cov:Clause ;
+    cov:clauseNumber "aria-readonly" ;
+    cov:clauseTitle "aria-readonly property" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-7-definitions-of-states-and-properties-all-aria-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-aria-relevant> a cov:Clause ;
+    cov:clauseNumber "aria-relevant" ;
+    cov:clauseTitle "aria-relevant property" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-7-definitions-of-states-and-properties-all-aria-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-aria-required> a cov:Clause ;
+    cov:clauseNumber "aria-required" ;
+    cov:clauseTitle "aria-required property" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-7-definitions-of-states-and-properties-all-aria-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-aria-roledescription> a cov:Clause ;
+    cov:clauseNumber "aria-roledescription" ;
+    cov:clauseTitle "aria-roledescription property" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-7-definitions-of-states-and-properties-all-aria-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-aria-rowcount> a cov:Clause ;
+    cov:clauseNumber "aria-rowcount" ;
+    cov:clauseTitle "aria-rowcount property" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-7-definitions-of-states-and-properties-all-aria-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-aria-rowindex> a cov:Clause ;
+    cov:clauseNumber "aria-rowindex" ;
+    cov:clauseTitle "aria-rowindex property" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-7-definitions-of-states-and-properties-all-aria-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-aria-rowspan> a cov:Clause ;
+    cov:clauseNumber "aria-rowspan" ;
+    cov:clauseTitle "aria-rowspan property" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-7-definitions-of-states-and-properties-all-aria-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-aria-selected> a cov:Clause ;
+    cov:clauseNumber "aria-selected" ;
+    cov:clauseTitle "aria-selected state" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-7-definitions-of-states-and-properties-all-aria-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-aria-setsize> a cov:Clause ;
+    cov:clauseNumber "aria-setsize" ;
+    cov:clauseTitle "aria-setsize property" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-7-definitions-of-states-and-properties-all-aria-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-aria-sort> a cov:Clause ;
+    cov:clauseNumber "aria-sort" ;
+    cov:clauseTitle "aria-sort property" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-7-definitions-of-states-and-properties-all-aria-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-aria-valuemax> a cov:Clause ;
+    cov:clauseNumber "aria-valuemax" ;
+    cov:clauseTitle "aria-valuemax property" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-7-definitions-of-states-and-properties-all-aria-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-aria-valuemin> a cov:Clause ;
+    cov:clauseNumber "aria-valuemin" ;
+    cov:clauseTitle "aria-valuemin property" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-7-definitions-of-states-and-properties-all-aria-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-aria-valuenow> a cov:Clause ;
+    cov:clauseNumber "aria-valuenow" ;
+    cov:clauseTitle "aria-valuenow property" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-7-definitions-of-states-and-properties-all-aria-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-aria-valuetext> a cov:Clause ;
+    cov:clauseNumber "aria-valuetext" ;
+    cov:clauseTitle "aria-valuetext property" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x6-7-definitions-of-states-and-properties-all-aria-attributes> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x7-accessibility-tree> a cov:Clause ;
+    cov:clauseNumber "x7-accessibility-tree" ;
+    cov:clauseTitle "7. Accessibility Tree" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P5" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-title> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x7-1-excluding-elements-from-the-accessibility-tree> a cov:Clause ;
+    cov:clauseNumber "x7-1-excluding-elements-from-the-accessibility-tree" ;
+    cov:clauseTitle "7.1 Excluding Elements from the Accessibility Tree" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x7-accessibility-tree> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x7-2-including-elements-in-the-accessibility-tree> a cov:Clause ;
+    cov:clauseNumber "x7-2-including-elements-in-the-accessibility-tree" ;
+    cov:clauseTitle "7.2 Including Elements in the Accessibility Tree" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x7-accessibility-tree> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x8-implementation-in-host-languages> a cov:Clause ;
+    cov:clauseNumber "x8-implementation-in-host-languages" ;
+    cov:clauseTitle "8. Implementation in Host Languages" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P5" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-title> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x8-1-role-attribute> a cov:Clause ;
+    cov:clauseNumber "x8-1-role-attribute" ;
+    cov:clauseTitle "8.1 Role Attribute" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x8-implementation-in-host-languages> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x8-2-state-and-property-attributes> a cov:Clause ;
+    cov:clauseNumber "x8-2-state-and-property-attributes" ;
+    cov:clauseTitle "8.2 State and Property Attributes" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x8-implementation-in-host-languages> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x8-3-focus-navigation> a cov:Clause ;
+    cov:clauseNumber "x8-3-focus-navigation" ;
+    cov:clauseTitle "8.3 Focus Navigation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x8-implementation-in-host-languages> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x8-4-implicit-wai-aria-semantics> a cov:Clause ;
+    cov:clauseNumber "x8-4-implicit-wai-aria-semantics" ;
+    cov:clauseTitle "8.4 Implicit WAI-ARIA Semantics" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x8-implementation-in-host-languages> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x8-5-conflicts-with-host-language-semantics> a cov:Clause ;
+    cov:clauseNumber "x8-5-conflicts-with-host-language-semantics" ;
+    cov:clauseTitle "8.5 Conflicts with Host Language Semantics" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x8-implementation-in-host-languages> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x8-6-state-and-property-attribute-processing> a cov:Clause ;
+    cov:clauseNumber "x8-6-state-and-property-attribute-processing" ;
+    cov:clauseTitle "8.6 State and Property Attribute Processing" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x8-implementation-in-host-languages> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x8-6-1-id-reference-error-processing> a cov:Clause ;
+    cov:clauseNumber "x8-6-1-id-reference-error-processing" ;
+    cov:clauseTitle "8.6.1 ID Reference Error Processing" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x8-6-state-and-property-attribute-processing> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x8-7-css-selectors> a cov:Clause ;
+    cov:clauseNumber "x8-7-css-selectors" ;
+    cov:clauseTitle "8.7 CSS Selectors" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x8-implementation-in-host-languages> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x9-handling-author-errors> a cov:Clause ;
+    cov:clauseNumber "x9-handling-author-errors" ;
+    cov:clauseTitle "9. Handling Author Errors" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P5" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-title> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x9-1-roles> a cov:Clause ;
+    cov:clauseNumber "x9-1-roles" ;
+    cov:clauseTitle "9.1 Roles" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x9-handling-author-errors> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x9-2-states-and-properties> a cov:Clause ;
+    cov:clauseNumber "x9-2-states-and-properties" ;
+    cov:clauseTitle "9.2 States and Properties" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x9-handling-author-errors> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x10-idl-interface> a cov:Clause ;
+    cov:clauseNumber "x10-idl-interface" ;
+    cov:clauseTitle "10. IDL Interface" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-title> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x10-1-interface-mixin-ariamixin> a cov:Clause ;
+    cov:clauseNumber "x10-1-interface-mixin-ariamixin" ;
+    cov:clauseTitle "10.1 Interface Mixin ARIAMixin" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x10-idl-interface> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x10-2-aria-attribute-correspondence> a cov:Clause ;
+    cov:clauseNumber "x10-2-aria-attribute-correspondence" ;
+    cov:clauseTitle "10.2 ARIA Attribute Correspondence" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P5" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x10-idl-interface> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x10-2-1-disambiguation-pattern> a cov:Clause ;
+    cov:clauseNumber "x10-2-1-disambiguation-pattern" ;
+    cov:clauseTitle "10.2.1 Disambiguation Pattern" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x10-2-aria-attribute-correspondence> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x10-2-2-idl-attribute-name-notes-or-exceptions> a cov:Clause ;
+    cov:clauseNumber "x10-2-2-idl-attribute-name-notes-or-exceptions" ;
+    cov:clauseTitle "10.2.2 IDL Attribute Name Notes or Exceptions" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x10-2-aria-attribute-correspondence> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x10-3-ariamixin-mixed-in-to-element> a cov:Clause ;
+    cov:clauseNumber "x10-3-ariamixin-mixed-in-to-element" ;
+    cov:clauseTitle "10.3 ARIAMixin Mixed in to Element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x10-idl-interface> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x10-4-example-idl-attribute-usage> a cov:Clause ;
+    cov:clauseNumber "x10-4-example-idl-attribute-usage" ;
+    cov:clauseTitle "10.4 Example IDL Attribute Usage" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-x10-idl-interface> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-x11-privacy-and-security-considerations> a cov:Clause ;
+    cov:clauseNumber "x11-privacy-and-security-considerations" ;
+    cov:clauseTitle "11. Privacy and Security Considerations" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-title> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-a-mapping-wai-aria-value-types-to-languages> a cov:Clause ;
+    cov:clauseNumber "a-mapping-wai-aria-value-types-to-languages" ;
+    cov:clauseTitle "A. Mapping WAI-ARIA Value types to languages" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-title> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-b-substantive-changes-since-the-wai-aria-1-1-recommendation> a cov:Clause ;
+    cov:clauseNumber "b-substantive-changes-since-the-wai-aria-1-1-recommendation" ;
+    cov:clauseTitle "B. Substantive changes since the WAI-ARIA 1.1 Recommendation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-title> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-c-acknowledgments> a cov:Clause ;
+    cov:clauseNumber "c-acknowledgments" ;
+    cov:clauseTitle "C. Acknowledgments" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P5" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-title> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-c-1-participants-active-in-the-aria-wg-at-the-time-of-publication> a cov:Clause ;
+    cov:clauseNumber "c-1-participants-active-in-the-aria-wg-at-the-time-of-publication" ;
+    cov:clauseTitle "C.1 Participants active in the ARIA WG at the time of publication" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-c-acknowledgments> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-c-2-other-aria-contributors-commenters-and-previously-active-participants> a cov:Clause ;
+    cov:clauseNumber "c-2-other-aria-contributors-commenters-and-previously-active-participants" ;
+    cov:clauseTitle "C.2 Other ARIA contributors, commenters, and previously active participants" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-c-acknowledgments> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-c-3-enabling-funders> a cov:Clause ;
+    cov:clauseNumber "c-3-enabling-funders" ;
+    cov:clauseTitle "C.3 Enabling funders" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-c-acknowledgments> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-d-references> a cov:Clause ;
+    cov:clauseNumber "d-references" ;
+    cov:clauseTitle "D. References" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P5" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-title> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-d-1-normative-references> a cov:Clause ;
+    cov:clauseNumber "d-1-normative-references" ;
+    cov:clauseTitle "D.1 Normative references" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-d-references> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#Clause-d-2-informative-references> a cov:Clause ;
+    cov:clauseNumber "d-2-informative-references" ;
+    cov:clauseTitle "D.2 Informative references" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    cov:parentClause <https://hiltonroscoe.com/ns/gufo/aria#Clause-d-references> .
