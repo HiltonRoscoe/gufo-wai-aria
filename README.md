@@ -43,4 +43,14 @@ Sibling checkouts, each at the default branch tip named in `ci/upstream.lock`:
 
 An accessible object is a node of the accessibility tree. A host element is a different object. Some host elements are excluded from the tree. DOM, HTML, MathML, and SVG are citations of a different edition, not imports. Selectors Level 3 is the same edition as `gufo-selectors`, and section 8.7 uses `selectors:AttributeSelector`.
 
+## Event-B
+
+Read with `skills/eventb-spec-reading/SKILL.md` against the pinned recommendation. Camille text under `eventb/` is the source. The Rodin save is produced by the build and is not committed.
+
+The closure document for clause 3.3 is `https://hiltonroscoe.com/ns/gufo/aria#language`. That document imports the spine, which imports gUFO and markup. It does not import the roles module, the attributes module, the tree module, Selectors, or CSS. `eventb/at-notification/` is the notification the user agent gives the application after a change in the accessibility API. The phase is machine state. The changed state is the occasion, not the after-state, and it is not a carrier.
+
+The same clause asks authors to update the application and does not choose a value. That sentence is recorded. Focus movement, selector display, presentational exposure, host-language conflicts, the state-change channel, and author-error exposure are recorded in `eventb/behavior-coverage.ttl`. Each rationale names the clause and the closure. A class outside that closure is not given a machine, and this repository does not add an import to reach it.
+
+Role classes, state and property classes, and the inclusion and exclusion rules for the accessibility tree are classifications. They are true of the individuals with no before and no after. Required owned elements and the superclass relation are shapes of individuals that are present together. Those sentences stay in the OWL modules. The registry does not import a reasoned module, and no reasoned module imports `https://hiltonroscoe.com/ns/gufo/eventb-coverage#`.
+
 When the gate fails, use `skills/ontology-inconsistency-triage/`.

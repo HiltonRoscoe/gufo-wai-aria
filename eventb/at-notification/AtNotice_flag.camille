@@ -1,0 +1,32 @@
+machine AtNotice_flag /* delivered records that the notification was given. It is not a second event class. */
+
+refines AtNotice
+
+sees AriaNotice
+
+variables
+  phase /* Retained from the abstract machine. */
+  delivered /* The application has been notified. Not a second situation class. */
+
+invariants
+  @typing_phase phase∈Notice /* phase is retained from the abstract machine. */
+  @typing_flag delivered∈BOOL /* The flag is Boolean. */
+  @glue phase=notified⇔delivered=TRUE /* Gluing invariant. Notified is exactly the flag. */
+
+events
+  event INITIALISATION /* The same enabling phase, and the flag is clear. */
+  then
+  @init_phase phase ≔ changed
+  @init_flag delivered ≔ FALSE
+  end
+
+  event notify /* The same guard, and record the delivery. */
+  refines notify
+  where
+  @grd_phase phase=changed
+  then
+  @act_phase phase ≔ notified
+  @act_flag delivered ≔ TRUE
+  end
+
+end

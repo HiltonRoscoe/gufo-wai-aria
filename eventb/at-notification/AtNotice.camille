@@ -1,0 +1,24 @@
+machine AtNotice /* Notify the application only after a change in the accessibility API. */
+
+sees AriaNotice
+
+variables
+  phase /* Whether the application has been notified of that change. */
+
+invariants
+  @typing_phase phase∈Notice /* phase is one of the notice constants. */
+
+events
+  event INITIALISATION /* A change has occurred and the application has not been notified. */
+  then
+  @init_phase phase ≔ changed
+  end
+
+  event notify /* Clause 3.3. The user agent notifies the web application. */
+  where
+  @grd_phase phase=changed
+  then
+  @act_phase phase ≔ notified
+  end
+
+end
