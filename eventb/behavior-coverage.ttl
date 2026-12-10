@@ -1,0 +1,145 @@
+@prefix ebcov: <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix aria: <https://hiltonroscoe.com/ns/gufo/aria#> .
+
+# WAI-ARIA 1.2 behavioral sentences.
+# Not part of the reasoned ontology. No reasoned module imports this
+# document or https://hiltonroscoe.com/ns/gufo/eventb-coverage#.
+# The vocabulary is the ontology in HiltonRoscoe/gufo-eventb-coverage.
+
+<https://hiltonroscoe.com/ns/gufo/aria#eventb-coverage> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> ;
+    dc:title "WAI-ARIA 1.2 Event-B coverage"@en ;
+    rdfs:comment "Clause 3.3 notifies the application after a change in the accessibility API. Other user-agent steps name a class this closure does not import, or name no single after-state."@en .
+
+aria:EventB-notice-phase a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x3-3-assistive-technology-notifications-communicated-to-web-applications" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "AriaNotice.buc" ;
+    ebcov:rodinElement "Notice" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: phase is changed or notified. The phase is machine state, not a gUFO class."@en ;
+    rdfs:label "notice phase"@en .
+
+aria:EventB-notice-notify a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x3-3-assistive-technology-notifications-communicated-to-web-applications" ;
+    ebcov:status "machine" ;
+    ebcov:rodinComponent "AtNotice.bum" ;
+    ebcov:rodinElement "notify" ;
+    ebcov:guard "phase=changed" ;
+    ebcov:action "phase ≔ notified" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/aria#AtNotification; carrier: none; class: Transition; claim: phase=changed, then phase ≔ notified. Clause 3.3 requires the user agent to notify the web application when a change occurs to states or properties in the accessibility API. The changed states are the occasion. Their classes are not the after-state."@en ;
+    rdfs:label "notify the application"@en .
+
+aria:EventB-notice-notify-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x3-3-assistive-technology-notifications-communicated-to-web-applications" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "AtNotice_flag.bum" ;
+    ebcov:rodinElement "notify" ;
+    ebcov:guard "phase=changed" ;
+    ebcov:action "phase ≔ notified" ;
+    ebcov:action "delivered ≔ TRUE" ;
+    ebcov:refines "notify" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/aria#AtNotification; carrier: none; class: Transition; claim: phase=changed, then phase ≔ notified and delivered ≔ TRUE."@en ;
+    rdfs:label "notify refinement"@en .
+
+aria:EventB-notice-glue a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x3-3-assistive-technology-notifications-communicated-to-web-applications" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "AtNotice_flag.bum" ;
+    ebcov:rodinElement "glue" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/aria#AtNotification; carrier: none; class: Transition; claim: phase=notified exactly when delivered is TRUE."@en ;
+    rdfs:label "notice gluing invariant"@en .
+
+aria:EventB-notice-flag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x3-3-assistive-technology-notifications-communicated-to-web-applications" ;
+    ebcov:status "refinement" ;
+    ebcov:rodinComponent "AtNotice_flag.bum" ;
+    ebcov:rodinElement "delivered" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: delivered records that the application was notified. It is not a second situation class."@en ;
+    rdfs:label "notice flag"@en .
+
+aria:EventB-notice-author-update a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x3-3-assistive-technology-notifications-communicated-to-web-applications" ;
+    ebcov:status "recorded" ;
+    ebcov:rationale "event: none; carrier: none; class: Undetermined; claim: unresolved. Clause 3.3 asks authors to update the application when notified and does not choose the resulting value."@en ;
+    rdfs:label "author update after notification"@en .
+
+aria:EventB-focus-author-move a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x4-3-1-information-for-authors" ;
+    ebcov:status "recorded" ;
+    ebcov:rationale "event: none; carrier: none; class: Undetermined; claim: unresolved. Clause 4.3.1 says an author who removes the focused element should move focus to a logical element, and names no single target. The closure document is https://hiltonroscoe.com/ns/gufo/aria#attributes."@en ;
+    rdfs:label "author focus move"@en .
+
+aria:EventB-focus-activedescendant a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x4-3-2-information-for-user-agents" ;
+    ebcov:status "recorded" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/aria#FocusMove; carrier: https://hiltonroscoe.com/ns/gufo/aria#Focus; class: Not imported; claim: not-imported https://hiltonroscoe.com/ns/gufo/aria#attributes. Clause 4.3.2 moves the focused state when aria-activedescendant changes on an element that has DOM focus. The closure document is https://hiltonroscoe.com/ns/gufo/aria#tree, which does not import the attributes module that declares Focus."@en ;
+    rdfs:label "activedescendant focus move"@en .
+
+aria:EventB-focus-at-request a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x4-3-2-information-for-user-agents" ;
+    ebcov:status "recorded" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/aria#FocusMove; carrier: https://hiltonroscoe.com/ns/gufo/aria#Focus; class: Not imported; claim: not-imported https://hiltonroscoe.com/ns/gufo/aria#attributes. Clause 4.3.2 removes the platform focused state from the previous object when an assistive technology requests a focus change, and sets focus on the requested object. The enabling condition differs from the activedescendant sentence. The same attributes module is outside the tree closure."@en ;
+    rdfs:label "assistive-technology focus request"@en .
+
+aria:EventB-selector-display a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x3-1-non-interference-with-the-host-language" ;
+    ebcov:status "recorded" ;
+    ebcov:rationale "event: none; carrier: none; class: Not imported; claim: not-imported https://hiltonroscoe.com/ns/gufo/css#. Clause 3.1 updates the visual display of elements matched by a selector that names a WAI-ARIA attribute, whenever that attribute is added, changed, or removed. The closure document is https://hiltonroscoe.com/ns/gufo/aria#language. It does not import the CSS ontology."@en ;
+    rdfs:label "selector display update"@en .
+
+aria:EventB-presentation-update a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x8-7-css-selectors" ;
+    ebcov:status "recorded" ;
+    ebcov:rationale "event: none; carrier: none; class: Not imported; claim: not-imported https://hiltonroscoe.com/ns/gufo/css#. Clause 8.7 updates presentation when a WAI-ARIA attribute changes. The enabling condition is any dynamic change, not only a selector match, so this is not the clause 3.1 sentence. The closure document is https://hiltonroscoe.com/ns/gufo/aria#host. It imports Selectors and does not import the CSS ontology."@en ;
+    rdfs:label "presentation update"@en .
+
+aria:EventB-presentational-exposure a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "presentational-roles-conflict-resolution" ;
+    ebcov:status "recorded" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/aria#Role; class: Not imported; claim: not-imported https://hiltonroscoe.com/ns/gufo/aria#roles. The presentational-role rules choose whether an element is exposed, and under which role, from focusability, required owned elements, and global states. The closure document is https://hiltonroscoe.com/ns/gufo/aria#language, which does not import the roles module."@en ;
+    rdfs:label "presentational exposure"@en .
+
+aria:EventB-host-role-semantic a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x8-5-conflicts-with-host-language-semantics" ;
+    ebcov:status "recorded" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/aria#Role; class: Not imported; claim: not-imported https://hiltonroscoe.com/ns/gufo/aria#roles. Clause 8.5 uses the WAI-ARIA role for processing when one is provided, except where the host language forbids a required state. The closure document is https://hiltonroscoe.com/ns/gufo/aria#language, which does not import the roles module."@en ;
+    rdfs:label "host role override"@en .
+
+aria:EventB-host-attribute-conflict a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x8-5-conflicts-with-host-language-semantics" ;
+    ebcov:status "recorded" ;
+    ebcov:rationale "event: none; carrier: none; class: Not imported; claim: not-imported https://hiltonroscoe.com/ns/gufo/html#, https://hiltonroscoe.com/ns/gufo/svg2#, https://hiltonroscoe.com/ns/gufo/mathml#. Clause 8.5 ignores a WAI-ARIA attribute that the host language declares to be in direct semantic conflict, and uses the native attribute. The edition does not choose among HTML, SVG, and MathML. None of those ontologies is imported by https://hiltonroscoe.com/ns/gufo/aria#language. An alignment triple is not an import."@en ;
+    rdfs:label "native attribute wins"@en .
+
+aria:EventB-state-change-notice a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x6-6-1-widget-attributes" ;
+    ebcov:status "recorded" ;
+    ebcov:rationale "event: none; carrier: none; class: Undetermined; claim: unresolved. Clause 6.6.1 requires a way to notify assistive technologies when states change, and offers DOM attribute events or platform accessibility API events without choosing. The closure document is https://hiltonroscoe.com/ns/gufo/aria#attributes."@en ;
+    rdfs:label "state-change notification channel"@en .
+
+aria:EventB-author-error-string a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x9-2-states-and-properties" ;
+    ebcov:status "recorded" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/aria#LiteralQuality; class: Not imported; claim: not-imported https://hiltonroscoe.com/ns/gufo/aria#attributes. Clause 9.2 returns the author string when a decimal or integer value is not numeric and the string form is requested. The closure document is https://hiltonroscoe.com/ns/gufo/aria#language, which does not import the attributes module."@en ;
+    rdfs:label "non-numeric string return"@en .
+
+aria:EventB-author-error-expose a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x9-2-states-and-properties" ;
+    ebcov:status "recorded" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/aria#AriaAttribute; class: Not imported; claim: not-imported https://hiltonroscoe.com/ns/gufo/aria#attributes. Clause 9.2 exposes an unknown or disallowed value to the platform accessibility API without substituting another value. The attributes module is outside the language closure."@en ;
+    rdfs:label "unknown value exposure"@en .
+
+aria:EventB-roledescription-guard a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x9-2-states-and-properties" ;
+    ebcov:status "recorded" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/aria#Roledescription; class: Not imported; claim: not-imported https://hiltonroscoe.com/ns/gufo/aria#attributes. Clause 9.2 withholds aria-roledescription when the role is invalid or the element has no implicit role. That condition would be a guard on exposure. The attributes module that declares the property is outside the language closure, so the exposure has no machine here."@en ;
+    rdfs:label "role description withheld"@en .
+
+aria:EventB-role-mapping a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "x5-the-roles-model" ;
+    ebcov:status "recorded" ;
+    ebcov:rationale "event: none; carrier: none; class: Not imported; claim: not-imported. The introduction of section 5 is not a coverage leaf, and no class declares that clause number, so there is no closure document. It asks the user agent to refresh the accessibility API mapping when the role attribute changes. Core Accessibility API Mappings has no ontology in this repository."@en ;
+    rdfs:label "role mapping refresh"@en .

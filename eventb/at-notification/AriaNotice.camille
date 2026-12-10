@@ -1,0 +1,13 @@
+context AriaNotice /* Notice is machine state. It is not a gUFO class and not an enumeration of one. */
+
+sets
+  Notice /* A change has been seen, or the application has been notified. */
+
+constants
+  changed
+  notified
+
+axioms
+  @phases partition(Notice,{changed},{notified}) /* The enabling phase, or the phase after notification. */
+
+end
