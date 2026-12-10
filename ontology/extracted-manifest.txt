@@ -1,0 +1,676 @@
+FILE references/REC-wai-aria-1.2-20230606.html
+SECTIONS
+title		Accessible Rich Internet Applications (WAI-ARIA) 1.2
+abstract	title	Abstract
+sotd	title	Status of This Document
+table-of-contents	title	Table of Contents
+dedication-0	title	Dedication
+x1-introduction	title	 1.  Introduction
+x1-1-rich-internet-application-accessibility	x1-introduction	 1.1  Rich Internet Application Accessibility
+x1-2-target-audience	x1-introduction	 1.2  Target Audience
+x1-3-user-agent-support	x1-introduction	 1.3  User Agent Support
+x1-4-co-evolution-of-wai-aria-and-host-languages	x1-introduction	 1.4  Co-Evolution of  WAI-ARIA  and Host Languages
+x1-5-authoring-practices	x1-introduction	 1.5  Authoring Practices
+x1-5-1-authoring-tools	x1-5-authoring-practices	 1.5.1  Authoring Tools
+x1-5-2-testing-practices-and-tools	x1-5-authoring-practices	 1.5.2  Testing Practices and Tools
+x1-6-assistive-technologies	x1-introduction	 1.6  Assistive Technologies
+x2-important-terms	title	 2.  Important Terms
+x3-conformance	title	 3.  Conformance
+x3-1-non-interference-with-the-host-language	x3-conformance	 3.1  Non-interference with the Host Language
+x3-2-all-wai-aria-in-dom	x3-conformance	 3.2  All  WAI-ARIA  in  DOM 
+x3-3-assistive-technology-notifications-communicated-to-web-applications	x3-conformance	 3.3  Assistive Technology Notifications Communicated to Web Applications
+x3-4-conformance-checkers	x3-conformance	 3.4  Conformance Checkers
+x3-5-deprecated-requirements	x3-conformance	 3.5  Deprecated Requirements
+x4-using-wai-aria	title	 4.  Using  WAI-ARIA 
+x4-1-wai-aria-roles	x4-using-wai-aria	 4.1   WAI-ARIA  Roles
+x4-2-wai-aria-states-and-properties	x4-using-wai-aria	 4.2   WAI-ARIA  States and Properties
+x4-3-managing-focus-and-supporting-keyboard-navigation	x4-using-wai-aria	 4.3  Managing Focus and Supporting Keyboard Navigation
+x4-3-1-information-for-authors	x4-3-managing-focus-and-supporting-keyboard-navigation	 4.3.1  Information for Authors
+x4-3-2-information-for-user-agents	x4-3-managing-focus-and-supporting-keyboard-navigation	 4.3.2  Information for User Agents
+x5-the-roles-model	title	 5.  The Roles Model
+x5-1-relationships-between-concepts	x5-the-roles-model	 5.1  Relationships Between Concepts
+x5-1-1-superclass-role	x5-1-relationships-between-concepts	 5.1.1  Superclass Role
+x5-1-2-subclass-roles	x5-1-relationships-between-concepts	 5.1.2  Subclass Roles
+x5-1-3-related-concepts	x5-1-relationships-between-concepts	 5.1.3  Related Concepts
+x5-1-4-base-concept	x5-1-relationships-between-concepts	 5.1.4  Base Concept
+x5-2-characteristics-of-roles	x5-the-roles-model	 5.2  Characteristics of Roles
+x5-2-1-abstract-roles	x5-2-characteristics-of-roles	 5.2.1  Abstract Roles
+x5-2-2-required-states-and-properties	x5-2-characteristics-of-roles	 5.2.2  Required States and Properties
+x5-2-3-supported-states-and-properties	x5-2-characteristics-of-roles	 5.2.3  Supported States and Properties
+x5-2-4-inherited-states-and-properties	x5-2-characteristics-of-roles	 5.2.4  Inherited States and Properties
+x5-2-5-prohibited-states-and-properties	x5-2-characteristics-of-roles	 5.2.5  Prohibited States and Properties
+x5-2-6-required-owned-elements	x5-2-characteristics-of-roles	 5.2.6  Required Owned Elements
+x5-2-7-required-context-role	x5-2-characteristics-of-roles	 5.2.7  Required Context Role
+x5-2-8-accessible-name-calculation	x5-2-characteristics-of-roles	 5.2.8  Accessible Name Calculation
+x5-2-8-1-name-computation	x5-2-8-accessible-name-calculation	 5.2.8.1  Name Computation
+x5-2-8-2-description-computation	x5-2-8-accessible-name-calculation	 5.2.8.2  Description Computation
+x5-2-8-3-accessible-name-and-description-computation	x5-2-8-accessible-name-calculation	 5.2.8.3  Accessible Name and Description Computation
+x5-2-8-4-roles-supporting-name-from-author	x5-2-8-accessible-name-calculation	 5.2.8.4  Roles Supporting Name from Author
+x5-2-8-5-roles-supporting-name-from-content	x5-2-8-accessible-name-calculation	 5.2.8.5  Roles Supporting Name from Content
+x5-2-8-6-roles-which-cannot-be-named-name-prohibited	x5-2-8-accessible-name-calculation	 5.2.8.6  Roles which cannot be named (Name prohibited)
+x5-2-9-presentational-children	x5-2-characteristics-of-roles	 5.2.9  Presentational Children
+x5-2-10-implicit-value-for-role	x5-2-characteristics-of-roles	 5.2.10  Implicit Value for Role
+x5-3-categorization-of-roles	x5-the-roles-model	 5.3  Categorization of Roles
+x5-3-1-abstract-roles	x5-3-categorization-of-roles	 5.3.1  Abstract Roles
+x5-3-2-widget-roles	x5-3-categorization-of-roles	 5.3.2  Widget Roles
+x5-3-3-document-structure-roles	x5-3-categorization-of-roles	 5.3.3  Document Structure Roles
+x5-3-4-landmark-roles	x5-3-categorization-of-roles	 5.3.4  Landmark Roles
+x5-3-5-live-region-roles	x5-3-categorization-of-roles	 5.3.5  Live Region Roles
+x5-3-6-window-roles	x5-3-categorization-of-roles	 5.3.6  Window Roles
+x5-4-definition-of-roles	x5-the-roles-model	 5.4  Definition of Roles
+alert	x5-4-definition-of-roles	 alert   role 
+alertdialog	x5-4-definition-of-roles	 alertdialog   role 
+application	x5-4-definition-of-roles	 application   role 
+article	x5-4-definition-of-roles	 article   role 
+banner	x5-4-definition-of-roles	 banner   role 
+blockquote	x5-4-definition-of-roles	 blockquote   role 
+button	x5-4-definition-of-roles	 button   role 
+caption	x5-4-definition-of-roles	 caption   role 
+cell	x5-4-definition-of-roles	 cell   role 
+checkbox	x5-4-definition-of-roles	 checkbox   role 
+code	x5-4-definition-of-roles	 code   role 
+columnheader	x5-4-definition-of-roles	 columnheader   role 
+combobox	x5-4-definition-of-roles	 combobox   role 
+command	x5-4-definition-of-roles	 command   role 
+complementary	x5-4-definition-of-roles	 complementary   role 
+composite	x5-4-definition-of-roles	 composite   role 
+contentinfo	x5-4-definition-of-roles	 contentinfo   role 
+definition	x5-4-definition-of-roles	 definition   role 
+deletion	x5-4-definition-of-roles	 deletion   role 
+dialog	x5-4-definition-of-roles	 dialog   role 
+directory	x5-4-definition-of-roles	 directory   role 
+document	x5-4-definition-of-roles	 document   role 
+emphasis	x5-4-definition-of-roles	 emphasis   role 
+feed	x5-4-definition-of-roles	 feed   role 
+figure	x5-4-definition-of-roles	 figure   role 
+form	x5-4-definition-of-roles	 form   role 
+generic	x5-4-definition-of-roles	 generic   role 
+grid	x5-4-definition-of-roles	 grid   role 
+gridcell	x5-4-definition-of-roles	 gridcell   role 
+group	x5-4-definition-of-roles	 group   role 
+heading	x5-4-definition-of-roles	 heading   role 
+img	x5-4-definition-of-roles	 img   role 
+input	x5-4-definition-of-roles	 input   role 
+insertion	x5-4-definition-of-roles	 insertion   role 
+landmark	x5-4-definition-of-roles	 landmark   role 
+link	x5-4-definition-of-roles	 link   role 
+list	x5-4-definition-of-roles	 list   role 
+listbox	x5-4-definition-of-roles	 listbox   role 
+listitem	x5-4-definition-of-roles	 listitem   role 
+log	x5-4-definition-of-roles	 log   role 
+main	x5-4-definition-of-roles	 main   role 
+marquee	x5-4-definition-of-roles	 marquee   role 
+math	x5-4-definition-of-roles	 math   role 
+mathml-example-with-embedded-tex-annotation	x5-4-definition-of-roles	 MathML  Example with Embedded TeX Annotation
+plain-html-or-polyfill-dom-result-of-the-mathml-quadratic-formula	x5-4-definition-of-roles	Plain  HTML  or Polyfill  DOM  Result of the  MathML  Quadratic Formula
+meter	x5-4-definition-of-roles	 meter   role 
+menu	x5-4-definition-of-roles	 menu   role 
+menubar	x5-4-definition-of-roles	 menubar   role 
+menuitem	x5-4-definition-of-roles	 menuitem   role 
+menuitemcheckbox	x5-4-definition-of-roles	 menuitemcheckbox   role 
+menuitemradio	x5-4-definition-of-roles	 menuitemradio   role 
+navigation	x5-4-definition-of-roles	 navigation   role 
+none	x5-4-definition-of-roles	 none   role 
+note-regarding-the-aria-1-1-none-role	x5-the-roles-model	Note regarding the ARIA 1.1  none  role.
+note	note-regarding-the-aria-1-1-none-role	 note   role 
+option	note-regarding-the-aria-1-1-none-role	 option   role 
+paragraph	note-regarding-the-aria-1-1-none-role	 paragraph   role 
+presentation	note-regarding-the-aria-1-1-none-role	 presentation   role 
+note-regarding-the-aria-1-1-none-role-0	x5-the-roles-model	Note regarding the ARIA 1.1   none   role.
+presentational-roles-conflict-resolution	note-regarding-the-aria-1-1-none-role-0	Presentational Roles Conflict Resolution
+progressbar	note-regarding-the-aria-1-1-none-role-0	 progressbar   role 
+radio	note-regarding-the-aria-1-1-none-role-0	 radio   role 
+radiogroup	note-regarding-the-aria-1-1-none-role-0	 radiogroup   role 
+range	note-regarding-the-aria-1-1-none-role-0	 range   role 
+region	note-regarding-the-aria-1-1-none-role-0	 region   role 
+roletype	note-regarding-the-aria-1-1-none-role-0	 roletype   role 
+row	note-regarding-the-aria-1-1-none-role-0	 row   role 
+rowgroup	note-regarding-the-aria-1-1-none-role-0	 rowgroup   role 
+rowheader	note-regarding-the-aria-1-1-none-role-0	 rowheader   role 
+scrollbar	note-regarding-the-aria-1-1-none-role-0	 scrollbar   role 
+search	note-regarding-the-aria-1-1-none-role-0	 search   role 
+searchbox	note-regarding-the-aria-1-1-none-role-0	 searchbox   role 
+section	note-regarding-the-aria-1-1-none-role-0	 section   role 
+sectionhead	note-regarding-the-aria-1-1-none-role-0	 sectionhead   role 
+select	note-regarding-the-aria-1-1-none-role-0	 select   role 
+separator	note-regarding-the-aria-1-1-none-role-0	 separator   role 
+slider	note-regarding-the-aria-1-1-none-role-0	 slider   role 
+spinbutton	note-regarding-the-aria-1-1-none-role-0	 spinbutton   role 
+status	note-regarding-the-aria-1-1-none-role-0	 status   role 
+strong	note-regarding-the-aria-1-1-none-role-0	 strong   role 
+structure	note-regarding-the-aria-1-1-none-role-0	 structure   role 
+subscript	note-regarding-the-aria-1-1-none-role-0	 subscript   role 
+superscript	note-regarding-the-aria-1-1-none-role-0	 superscript   role 
+switch	note-regarding-the-aria-1-1-none-role-0	 switch   role 
+tab	note-regarding-the-aria-1-1-none-role-0	 tab   role 
+table	note-regarding-the-aria-1-1-none-role-0	 table   role 
+tablist	note-regarding-the-aria-1-1-none-role-0	 tablist   role 
+tabpanel	note-regarding-the-aria-1-1-none-role-0	 tabpanel   role 
+term	note-regarding-the-aria-1-1-none-role-0	 term   role 
+textbox	note-regarding-the-aria-1-1-none-role-0	 textbox   role 
+time	note-regarding-the-aria-1-1-none-role-0	 time   role 
+timer	note-regarding-the-aria-1-1-none-role-0	 timer   role 
+toolbar	note-regarding-the-aria-1-1-none-role-0	 toolbar   role 
+tooltip	note-regarding-the-aria-1-1-none-role-0	 tooltip   role 
+tree	note-regarding-the-aria-1-1-none-role-0	 tree   role 
+treegrid	note-regarding-the-aria-1-1-none-role-0	 treegrid   role 
+treeitem	note-regarding-the-aria-1-1-none-role-0	 treeitem   role 
+widget	note-regarding-the-aria-1-1-none-role-0	 widget   role 
+window	note-regarding-the-aria-1-1-none-role-0	 window   role 
+x6-supported-states-and-properties	title	 6.  Supported States and Properties
+x6-1-clarification-of-states-versus-properties	x6-supported-states-and-properties	 6.1  Clarification of States versus Properties
+x6-2-characteristics-of-states-and-properties	x6-supported-states-and-properties	 6.2  Characteristics of States and Properties
+x6-2-1-related-concepts	x6-2-characteristics-of-states-and-properties	 6.2.1  Related Concepts
+x6-2-2-used-in-roles	x6-2-characteristics-of-states-and-properties	 6.2.2  Used in Roles
+x6-2-3-inherits-into-roles	x6-2-characteristics-of-states-and-properties	 6.2.3  Inherits into Roles
+x6-2-4-value	x6-2-characteristics-of-states-and-properties	 6.2.4  Value
+x6-3-aria-attributes	x6-supported-states-and-properties	 6.3  ARIA Attributes
+x6-3-1-multi-value-attribute-values	x6-3-aria-attributes	 6.3.1  Multi-value Attribute Values
+x6-3-2-idl-reflection-of-aria-attributes	x6-3-aria-attributes	 6.3.2  IDL reflection of ARIA attributes
+x6-3-3-operating-system-accessibility-api-mapping-of-multi-value-aria-attributes	x6-3-aria-attributes	 6.3.3  Operating System Accessibility  API  mapping of multi-value ARIA attributes
+x6-3-4-aria-nullable-domstring-attributes	x6-3-aria-attributes	 6.3.4  ARIA nullable DOMString Attributes
+x6-3-4-1-example-attribute-usage	x6-3-4-aria-nullable-domstring-attributes	 6.3.4.1  Example Attribute Usage
+x6-4-translatable-states-and-properties	x6-supported-states-and-properties	 6.4  Translatable States and Properties
+x6-5-global-states-and-properties	x6-supported-states-and-properties	 6.5  Global States and Properties
+x6-6-taxonomy-of-wai-aria-states-and-properties	x6-supported-states-and-properties	 6.6  Taxonomy of  WAI-ARIA  States and Properties
+x6-6-1-widget-attributes	x6-6-taxonomy-of-wai-aria-states-and-properties	 6.6.1  Widget Attributes
+x6-6-2-live-region-attributes	x6-6-taxonomy-of-wai-aria-states-and-properties	 6.6.2  Live Region Attributes
+x6-6-3-drag-and-drop-attributes	x6-6-taxonomy-of-wai-aria-states-and-properties	 6.6.3  Drag-and-Drop Attributes
+x6-6-4-relationship-attributes	x6-6-taxonomy-of-wai-aria-states-and-properties	 6.6.4  Relationship Attributes
+x6-7-definitions-of-states-and-properties-all-aria-attributes	x6-supported-states-and-properties	 6.7  Definitions of States and Properties (all aria-* attributes)
+aria-activedescendant	x6-7-definitions-of-states-and-properties-all-aria-attributes	  aria-activedescendant   property  
+aria-atomic	x6-7-definitions-of-states-and-properties-all-aria-attributes	  aria-atomic   property  
+aria-autocomplete	x6-7-definitions-of-states-and-properties-all-aria-attributes	  aria-autocomplete   property  
+aria-busy	x6-7-definitions-of-states-and-properties-all-aria-attributes	  aria-busy   state  
+aria-checked	x6-7-definitions-of-states-and-properties-all-aria-attributes	  aria-checked   state  
+aria-colcount	x6-7-definitions-of-states-and-properties-all-aria-attributes	  aria-colcount   property  
+aria-colindex	x6-7-definitions-of-states-and-properties-all-aria-attributes	  aria-colindex   property  
+aria-colspan	x6-7-definitions-of-states-and-properties-all-aria-attributes	  aria-colspan   property  
+aria-controls	x6-7-definitions-of-states-and-properties-all-aria-attributes	  aria-controls   property  
+aria-current	x6-7-definitions-of-states-and-properties-all-aria-attributes	  aria-current   state  
+aria-describedby	x6-7-definitions-of-states-and-properties-all-aria-attributes	  aria-describedby   property  
+aria-details	x6-7-definitions-of-states-and-properties-all-aria-attributes	  aria-details   property  
+aria-disabled	x6-7-definitions-of-states-and-properties-all-aria-attributes	  aria-disabled   state  
+aria-dropeffect	x6-7-definitions-of-states-and-properties-all-aria-attributes	  aria-dropeffect   property  
+aria-errormessage	x6-7-definitions-of-states-and-properties-all-aria-attributes	  aria-errormessage   property  
+aria-expanded	x6-7-definitions-of-states-and-properties-all-aria-attributes	  aria-expanded   state  
+aria-flowto	x6-7-definitions-of-states-and-properties-all-aria-attributes	  aria-flowto   property  
+aria-grabbed	x6-7-definitions-of-states-and-properties-all-aria-attributes	  aria-grabbed   state  
+aria-haspopup	x6-7-definitions-of-states-and-properties-all-aria-attributes	  aria-haspopup   property  
+aria-hidden	x6-7-definitions-of-states-and-properties-all-aria-attributes	  aria-hidden   state  
+aria-invalid	x6-7-definitions-of-states-and-properties-all-aria-attributes	  aria-invalid   state  
+aria-keyshortcuts	x6-7-definitions-of-states-and-properties-all-aria-attributes	  aria-keyshortcuts   property  
+aria-label	x6-7-definitions-of-states-and-properties-all-aria-attributes	  aria-label   property  
+aria-labelledby	x6-7-definitions-of-states-and-properties-all-aria-attributes	  aria-labelledby   property  
+aria-level	x6-7-definitions-of-states-and-properties-all-aria-attributes	  aria-level   property  
+aria-live	x6-7-definitions-of-states-and-properties-all-aria-attributes	  aria-live   property  
+aria-modal	x6-7-definitions-of-states-and-properties-all-aria-attributes	  aria-modal   property  
+aria-multiline	x6-7-definitions-of-states-and-properties-all-aria-attributes	  aria-multiline   property  
+aria-multiselectable	x6-7-definitions-of-states-and-properties-all-aria-attributes	  aria-multiselectable   property  
+aria-orientation	x6-7-definitions-of-states-and-properties-all-aria-attributes	  aria-orientation   property  
+aria-owns	x6-7-definitions-of-states-and-properties-all-aria-attributes	  aria-owns   property  
+aria-placeholder	x6-7-definitions-of-states-and-properties-all-aria-attributes	  aria-placeholder   property  
+aria-posinset	x6-7-definitions-of-states-and-properties-all-aria-attributes	  aria-posinset   property  
+aria-pressed	x6-7-definitions-of-states-and-properties-all-aria-attributes	  aria-pressed   state  
+aria-readonly	x6-7-definitions-of-states-and-properties-all-aria-attributes	  aria-readonly   property  
+aria-relevant	x6-7-definitions-of-states-and-properties-all-aria-attributes	  aria-relevant   property  
+aria-required	x6-7-definitions-of-states-and-properties-all-aria-attributes	  aria-required   property  
+aria-roledescription	x6-7-definitions-of-states-and-properties-all-aria-attributes	  aria-roledescription   property  
+aria-rowcount	x6-7-definitions-of-states-and-properties-all-aria-attributes	  aria-rowcount   property  
+aria-rowindex	x6-7-definitions-of-states-and-properties-all-aria-attributes	  aria-rowindex   property  
+aria-rowspan	x6-7-definitions-of-states-and-properties-all-aria-attributes	  aria-rowspan   property  
+aria-selected	x6-7-definitions-of-states-and-properties-all-aria-attributes	  aria-selected   state  
+aria-setsize	x6-7-definitions-of-states-and-properties-all-aria-attributes	  aria-setsize   property  
+aria-sort	x6-7-definitions-of-states-and-properties-all-aria-attributes	  aria-sort   property  
+aria-valuemax	x6-7-definitions-of-states-and-properties-all-aria-attributes	  aria-valuemax   property  
+aria-valuemin	x6-7-definitions-of-states-and-properties-all-aria-attributes	  aria-valuemin   property  
+aria-valuenow	x6-7-definitions-of-states-and-properties-all-aria-attributes	  aria-valuenow   property  
+aria-valuetext	x6-7-definitions-of-states-and-properties-all-aria-attributes	  aria-valuetext   property  
+x7-accessibility-tree	title	 7.  Accessibility Tree
+x7-1-excluding-elements-from-the-accessibility-tree	x7-accessibility-tree	 7.1  Excluding Elements from the Accessibility Tree
+x7-2-including-elements-in-the-accessibility-tree	x7-accessibility-tree	 7.2  Including Elements in the Accessibility Tree
+x8-implementation-in-host-languages	title	 8.  Implementation in Host Languages
+x8-1-role-attribute	x8-implementation-in-host-languages	 8.1  Role Attribute
+x8-2-state-and-property-attributes	x8-implementation-in-host-languages	 8.2  State and Property Attributes
+x8-3-focus-navigation	x8-implementation-in-host-languages	 8.3  Focus Navigation
+x8-4-implicit-wai-aria-semantics	x8-implementation-in-host-languages	 8.4  Implicit  WAI-ARIA  Semantics
+x8-5-conflicts-with-host-language-semantics	x8-implementation-in-host-languages	 8.5  Conflicts with Host Language Semantics
+x8-6-state-and-property-attribute-processing	x8-implementation-in-host-languages	 8.6  State and Property Attribute Processing
+x8-6-1-id-reference-error-processing	x8-6-state-and-property-attribute-processing	 8.6.1  ID Reference Error Processing
+x8-7-css-selectors	x8-implementation-in-host-languages	 8.7   CSS  Selectors
+x9-handling-author-errors	title	 9.  Handling Author Errors
+x9-1-roles	x9-handling-author-errors	 9.1  Roles
+x9-2-states-and-properties	x9-handling-author-errors	 9.2  States and Properties
+x10-idl-interface	title	 10.  IDL Interface
+x10-1-interface-mixin-ariamixin	x10-idl-interface	 10.1  Interface Mixin   ARIAMixin  
+x10-2-aria-attribute-correspondence	x10-idl-interface	 10.2  ARIA Attribute Correspondence
+x10-2-1-disambiguation-pattern	x10-2-aria-attribute-correspondence	 10.2.1  Disambiguation Pattern
+x10-2-2-idl-attribute-name-notes-or-exceptions	x10-2-aria-attribute-correspondence	 10.2.2  IDL Attribute Name Notes or Exceptions
+x10-3-ariamixin-mixed-in-to-element	x10-idl-interface	 10.3   ARIAMixin  Mixed in to  Element 
+x10-4-example-idl-attribute-usage	x10-idl-interface	 10.4  Example IDL Attribute Usage
+x11-privacy-and-security-considerations	title	 11.  Privacy and Security Considerations
+a-mapping-wai-aria-value-types-to-languages	title	 A.  Mapping  WAI-ARIA  Value types to languages
+b-substantive-changes-since-the-wai-aria-1-1-recommendation	title	 B.  Substantive changes since the   WAI-ARIA  1.1 Recommendation 
+c-acknowledgments	title	 C.  Acknowledgments
+c-1-participants-active-in-the-aria-wg-at-the-time-of-publication	c-acknowledgments	 C.1  Participants active in the ARIA WG at the time of publication
+c-2-other-aria-contributors-commenters-and-previously-active-participants	c-acknowledgments	 C.2  Other ARIA contributors, commenters, and previously active participants
+c-3-enabling-funders	c-acknowledgments	 C.3  Enabling funders
+d-references	title	 D.  References
+d-1-normative-references	d-references	 D.1  Normative references
+d-2-informative-references	d-references	 D.2  Informative references
+PRODUCTIONS
+PROVISIONS
+x3-conformance	MUST	The keywords MUST , MUST NOT , REQUIRED , SHALL , SHALL NOT , SHOULD , RECOMMENDED , MAY , and OPTIONAL in this document are to be interpreted as described in Keywords for use in RFCs to indicate requirement levels [ RFC2119 ].
+x3-conformance	MUST	Normative sections provide requirements that authors, user agents and assistive technologies MUST follow for an implementation to conform to this specification.
+x3-1-non-interference-with-the-host-language	MUST NOT	WAI-ARIA processing by the user agent MUST NOT interfere with the normal operation of the built-in features of the host language.
+x3-1-non-interference-with-the-host-language	MUST	If a CSS selector includes a WAI-ARIA attribute (e.g., input[aria-invalid="true"] ), user agents MUST update the visual display of any elements matching (or no longer matching) the selector any time the attribute is added/changed/removed in the DOM .
+x3-1-non-interference-with-the-host-language	MAY	The user agent MAY alter the mapping of the host language features into an accessibility API , but the user agent MUST NOT alter the DOM in order to remap WAI-ARIA markup into host language features.
+x3-2-all-wai-aria-in-dom	MUST	A conforming user agent which implements a document object model that does not conform to the W3C DOM specification MUST include the content attribute for role and its WAI-ARIA role values , as well as the WAI-ARIA States and Properties in the DOM as specified by the author, even though processing may affect how the elements are exposed to accessibility APIs .
+x3-3-assistive-technology-notifications-communicated-to-web-applications	MUST	User agents MUST provide a method to notify the web application when a change occurs to states or properties in the system accessibility API .
+x3-3-assistive-technology-notifications-communicated-to-web-applications	SHOULD	Likewise, web application authors SHOULD update the web application accordingly when notified of a change request from the user agent or assistive technology.
+x3-4-conformance-checkers	SHOULD	Any application or script verifying document conformance or validity SHOULD include a test for all of the normative author requirements in this specification.
+x3-4-conformance-checkers	MUST	If testing for a given requirement, conformance checkers MUST issue an error if an author " MUST " requirement isn't met, and MUST issue a warning if an author " SHOULD " requirement isn't met.
+x4-1-wai-aria-roles	MUST	User agents MUST use the first token in the sequence of tokens in the role attribute value that matches the name of any non-abstract WAI-ARIA role .
+x4-3-1-information-for-authors	SHOULD	If the author removes the element with focus, the author SHOULD move focus to a logical element.
+x4-3-1-information-for-authors	SHOULD	Similarly, authors SHOULD not scroll the element with focus off screen unless the user performed a scrolling action.
+x4-3-1-information-for-authors	SHOULD	Authors SHOULD ensure that all interactive elements are focusable and that all parts of composite widgets are either focusable or have a documented alternative method to achieve their function.
+x4-3-1-information-for-authors	MUST	Authors MUST manage focus on the following container roles: grid listbox menu menubar radiogroup tree treegrid tablist User agents that support WAI-ARIA expand the usage of host language mechanisms such as tabindex , focus , and blur to allow them on all elements .
+x4-3-1-information-for-authors	MAY	Where the host language supports it, authors MAY add any element such as a div , span , or img to the default tab order by setting tabindex="0" .
+x4-3-1-information-for-authors	MAY	Authors MAY use aria-activedescendant to inform assistive technologies which descendant of a widget element is treated as having keyboard focus in the user interface if the role of the widget element supports aria-activedescendant .
+x4-3-2-information-for-user-agents	MUST	The user agent MUST do the following to implement aria-activedescendant : Implement the host language method for keyboard navigation so that widgets that support aria-activedescendant may be included in the tab order.
+x4-3-2-information-for-user-agents	MUST	When an assistive technology uses its platform's accessibility API to request a change of focus, user agents MUST do the following: Remove the platform's focused state from the previously focused object.
+x4-3-2-information-for-user-agents	MUST	Set the DOM focus: If the element can take DOM focus, the user agent MUST set the DOM focus to it.
+x4-3-2-information-for-user-agents	MUST	Otherwise, if the current element has an ID and the ID is referenced by the aria-activedescendant attribute of an element that is focusable, the user agent MUST set DOM focus to the element that has the aria-activedescendant attribute.
+x4-3-2-information-for-user-agents	MAY	Otherwise, the user agent MAY attempt to set DOM focus to the child element itself.
+x4-3-2-information-for-user-agents	MUST	If the current element has an ID and is owned by either a container element with both an aria-activedescendant attribute and has DOM focus, or by a container element that is controlled by an element with both an aria-activedescendant attribute and has DOM focus, the user agent MUST set the accessibility API focused state and fire an accessibility API focus event on the element identified by the value of aria-activedescendant .
+x5-the-roles-model	SHOULD	In order to reflect the content in the DOM , user agents SHOULD map the role attribute to the appropriate value in the implemented accessibility API , and user agents SHOULD update the mapping when the role attribute changes.
+x5-2-1-abstract-roles	MUST NOT	Content authors MUST NOT use abstract roles because they are not implemented in the API binding.
+x5-2-1-abstract-roles	MUST NOT	User agents MUST NOT map abstract roles to the standard role mechanism of the accessibility API .
+x5-2-2-required-states-and-properties	MUST	Content authors MUST provide a non-empty value for required states and properties.
+x5-2-2-required-states-and-properties	MUST NOT	Content authors MUST NOT use the value undefined for required states and properties, unless undefined is an explicitly-supported value of that state or property.
+x5-2-3-supported-states-and-properties	MAY	Content authors MAY provide values for supported states and properties, but need not in cases where default values are sufficient.
+x5-2-3-supported-states-and-properties	MUST	User agents MUST map all supported states and properties for the role to an accessibility API .
+x5-2-3-supported-states-and-properties	SHOULD	If the state or property is undefined and it has a default value for the role, user agents SHOULD expose the default value.
+x5-2-5-prohibited-states-and-properties	MUST NOT	Authors MUST NOT specify a prohibited state or property.
+x5-2-6-required-owned-elements	MUST	When a widget is missing required owned elements due to script execution or loading, authors MUST mark a containing element with aria-busy equal to true .
+x5-2-7-required-context-role	MUST	If a role has a required context, authors MUST ensure that an element with the role is contained inside (or owned by) an element with the required context role.
+x5-2-8-accessible-name-calculation	MUST NOT	Authors MUST NOT use the aria-label or aria-labelledby attributes to name the element.
+x5-2-9-presentational-children	SHOULD NOT	User agents SHOULD NOT expose descendants of this element through the platform accessibility API .
+x5-3-1-abstract-roles	MUST NOT	Authors MUST NOT use abstract roles in content.
+x5-4-definition-of-roles	MUST NOT	Authors MUST NOT use abstract roles in content.
+x5-4-definition-of-roles	MAY	The parts of a figure MAY be user-navigable.
+alert	SHOULD	If the operating system allows, the user agent SHOULD fire a system alert event through the accessibility API when the WAI-ARIA alert is created.
+alert	SHOULD NOT	Since alerts are not required to receive focus, authors SHOULD NOT require users to close an alert.
+alert	SHOULD	If an author desires focus to move to a message when it is conveyed, the author SHOULD use alertdialog instead of alert .
+alertdialog	SHOULD	Content authors SHOULD make alert dialogs modal by ensuring that, while the alertdialog is shown, keyboard and mouse interactions only operate within the dialog.
+alertdialog	SHOULD	When the alert dialog is displayed, authors SHOULD set focus to an active element within the alert dialog, such as a form control or confirmation button.
+alertdialog	SHOULD	The user agent SHOULD fire a system alert event through the accessibility API when the alert is created, provided one is specified by the intended accessibility API .
+alertdialog	SHOULD	Authors SHOULD use aria-describedby on an alertdialog to reference the alert message element in the dialog.
+application	MAY	When there is a need to create an element with an interaction model that is not supported by any of the WAI-ARIA widget roles, authors MAY give that element role application .
+application	SHOULD	And, when a user navigates into an element with role application , assistive technologies that intercept standard input events SHOULD switch to a mode that passes most or all standard input events through to the web application.
+application	MUST	Because only the focusable elements contained in an application element are accessible to users of some assistive technologies, authors MUST use one of the following techniques to ensure all non-decorative static text or image content inside an application is accessible: Associate the content with a focusable element using aria-labelledby or aria-describedby .
+article	SHOULD	When the user navigates to an element assigned the role of article , assistive technologies that typically intercept standard keyboard events SHOULD switch to document browsing mode, as opposed to passing keyboard events through to the web application.
+article	MAY	Assistive technologies MAY provide a feature allowing the user to navigate the hierarchy of any nested article elements.
+article	MAY	When an article is in the context of a feed , the author MAY specify values for aria-posinset and aria-setsize .
+banner	SHOULD	User agents SHOULD treat elements with the role of banner as navigational landmarks .
+banner	SHOULD	Within any document or application , the author SHOULD mark no more than one element with the banner role .
+caption	SHOULD	When using caption authors SHOULD ensure: The caption is a direct child of a figure , table , grid , or treegrid .
+caption	SHOULD	Authors SHOULD set aria-labelledby on the parent figure , table , grid , or treegrid to reference the element with role caption .
+caption	MAY	However, if a caption contains content that serves as both a name and description for its parent, authors MAY instead set aria-labelledby to reference an element within the caption that contains a concise name, and set aria-describedby to reference an element within the caption that contains the descriptive content.
+cell	MUST	Authors MUST ensure elements with role cell are contained in, or owned by, an element with the role row .
+code	SHOULD	More specifically, screen readers and other tools which provide text-to-speech presentation of content SHOULD prefer full punctuation verbosity to ensure common symbols (e.g.
+columnheader	MUST	Authors MUST ensure elements with role columnheader are contained in, or owned by, an element with the role row .
+columnheader	MUST	Applying the aria-selected state on a columnheader MUST not cause the user agent to automatically propagate the aria-selected state to all the cells in the corresponding column.
+columnheader	MAY	An author MAY choose to propagate selection in this manner depending on the specific application.
+columnheader	SHOULD NOT	Therefore, authors SHOULD NOT use aria-required or aria-readonly in a columnheader that descends from a table , and user agents SHOULD NOT expose either property to assistive technologies unless the columnheader descends from a grid .
+combobox	MAY	A combobox input MAY be either a single-line text field that supports editing and typing or an element that only displays the current value of the combobox .
+combobox	MUST	If the combobox supports text input and provides autocompletion behavior as described in aria-autocomplete , authors MUST set aria-autocomplete on the combobox element to the value that corresponds to the provided behavior.
+combobox	MUST	Authors MUST set aria-expanded to true on an element with role combobox when it is expanded and false when it is collapsed.
+combobox	MUST	Authors MUST ensure the popup element associated with a combobox has a role of listbox , tree , grid , or dialog .
+combobox	MUST	Authors MUST set aria-controls on a combobox element to a value that refers to the combobox popup element.
+combobox	MUST	If the combobox popup element has a role other than listbox , authors MUST specify a value for aria-haspopup that corresponds to the role of its popup.
+combobox	SHOULD	If the user interface includes an additional icon that allows the visibility of the popup to be controlled via pointer and touch events, authors SHOULD ensure that element has role button , that it is focusable but not included in the page Tab sequence, and that it is not a descendant of the element with role combobox .
+combobox	SHOULD	In addition, to be keyboard accessible, authors SHOULD provide keyboard mechanisms for moving focus between the combobox element and elements contained in the popup.
+combobox	MAY	When a descendant of the popup element is active, authors MAY set aria-activedescendant on the combobox to a value that refers to the active element within the popup while focus remains on the combobox element.
+combobox	MUST	User agents MUST expose the value of elements with role combobox to assistive technologies .
+complementary	SHOULD	User agents SHOULD treat elements with the role of complementary as navigational landmarks .
+composite	SHOULD	Authors SHOULD ensure that a composite widget exists as a single navigation stop within the larger navigation system of the web page.
+composite	SHOULD	Once the composite widget has focus, authors SHOULD provide a separate navigation mechanism for users to navigate to elements that are descendants or owned children of the composite element.
+contentinfo	SHOULD	User agents SHOULD treat elements with the role of contentinfo as navigational landmarks .
+contentinfo	SHOULD	Within any document or application , the author SHOULD mark no more than one element with the contentinfo role.
+definition	SHOULD	Authors SHOULD identify the element being defined by giving that element a role of term and referencing it with the aria-labelledby attribute or by making the element with role term a descendant of the element with role definition .
+dialog	MUST	Authors MUST provide an accessible name for a dialog, which can be done with the aria-label or aria-labelledby attribute.
+dialog	SHOULD	Authors SHOULD ensure that all dialogs (both modal and non-modal) have at least one focusable descendant element.
+dialog	SHOULD	Authors SHOULD focus an element in the modal dialog when it is displayed, and authors SHOULD manage focus of modal dialogs.
+document	MAY	When user agent focus moves to an element assigned the role of document , assistive technologies having a reading mode for browsing static content MAY switch to that reading mode and intercept standard input events, such as Up or Down arrow keyboard events, to control the reading cursor.
+emphasis	SHOULD	Authors SHOULD use the emphasis role only if its absence would change the meaning of the content.
+feed	SHOULD	When articles are added or removed from either or both ends of a feed , authors SHOULD set aria-busy to true on the feed element before the changes are made and set it to false after the changes are complete.
+feed	SHOULD	Authors SHOULD avoid inserting or removing articles in the middle of a feed .
+feed	SHOULD	Authors SHOULD make each article in a feed focusable and ensure that the application scrolls an article into view when user agent focus is set on the article or one of its descendant elements.
+feed	SHOULD	When an assistive technology reading cursor moves from one article to another, assistive technologies SHOULD set user agent focus on the article that contains the reading cursor.
+feed	MAY	If the reading cursor lands on a focusable element inside the article , the assistive technology MAY set focus on that element in lieu of setting focus on the containing article .
+feed	SHOULD	Because the ability to scroll to another article with an assistive technology reading cursor depends on the presence of another article in the page, authors SHOULD attempt to load additional articles before user agent focus reaches an article at either end of the set of articles that has been loaded.
+feed	MAY	Alternatively, authors MAY include an article at either or both ends of the loaded set of articles that includes an element, such as a button , that lets the user request more articles to be loaded.
+feed	MAY	In addition to providing a brief label, authors MAY apply aria-describedby to article elements in a feed to suggest to screen readers which elements to speak after the label when users navigate by article .
+feed	MAY	Screen readers MAY provide users with a way to quickly scan feed content by speaking both the label and accessible description when navigating by article , enabling the user to ignore repetitive or less important elements, such as embedded interaction widgets, that the author has left out of the description.
+feed	SHOULD	Authors SHOULD provide keyboard commands for moving focus among articles in a feed so users who do not utilize an assistive technology that provides article navigation features can use the keyboard to navigate the feed .
+feed	MAY	If the number of articles available in a feed supply is static, authors MAY specify aria-setsize on article elements in that feed .
+feed	MAY	However, if the total number is extremely large, indefinite, or changes often, authors MAY set aria-setsize to -1 to communicate the unknown size of the set.
+figure	MAY	The parts of a figure MAY be user-navigable.
+figure	SHOULD	Authors SHOULD provide a reference to the figure from the main text, but the figure need not be displayed at the same location as the referencing element.
+figure	MAY	Authors MAY reference text serving as a caption using aria-describedby .
+figure	MAY	Authors MAY provide a label using aria-label or MAY reference text serving as a label using aria-labelledby .
+figure	SHOULD	Assistive technologies SHOULD enable users to quickly navigate to figures.
+figure	MAY	Mainstream user agents MAY enable users to quickly navigate to figures.
+form	SHOULD	If the purpose of a form is to submit search criteria, authors SHOULD use the search role instead of the generic form role.
+form	MUST	Authors MUST give each element with role form a brief label that describes the purpose of the form.
+form	SHOULD	Authors SHOULD reference a visible label with aria-labelledby if a visible label is present.
+form	SHOULD	Authors SHOULD include the label inside of a heading whenever possible.
+form	MAY	The heading MAY be an instance of the standard host language heading element or an instance of an element with role heading .
+form	SHOULD	If an author uses a script to submit a form based on a user action that would otherwise not trigger an onsubmit event (for example, a form submission triggered by the user changing a form element's value), the author SHOULD provide the user with advance notification of the behavior.
+form	SHOULD	User agents SHOULD treat elements with the role of form as navigational landmarks .
+generic	SHOULD NOT	Authors SHOULD NOT use this role in content.
+generic	MAY	Authors MAY use presentation or none to remove implicit accessibility semantics, or a semantic container role such as group to semantically group descendants in a named container.
+grid	MAY	Authors MAY designate a cell as a row or column header by using either the rowheader or columnheader role in lieu of the gridcell role.
+grid	MUST	Authors MUST ensure elements with role gridcell , columnheader , or rowheader are owned by elements with role row , which are in turn owned by an element with role rowgroup , or grid .
+grid	SHOULD	To be keyboard accessible , authors SHOULD manage focus of descendants of a grid as described in Managing Focus .
+grid	SHOULD	When a user is navigating the grid content with a keyboard, authors SHOULD set focus as follows: If a gridcell contains a single interactive widget that will not consume arrow key presses when it receives focus, such as a checkbox , button , or link , authors MAY set focus on the interactive element contained in that cell.
+grid	SHOULD	Otherwise, authors SHOULD ensure the element that receives focus is a gridcell , rowheader , or columnheader element.
+grid	SHOULD	Authors SHOULD provide a mechanism for changing to an interaction or edit mode that allows users to navigate and interact with content contained inside a focusable cell if that focusable cell contains any of the following: a widget that requires arrow keys to operate, e.g., a combobox or radiogroup multiple interactive elements editable content For example, if a cell in a spreadsheet contains a combobox or editable text, the Enter key might be used to activate a cell interaction or editing mode when that cell has focus so the directional arrow keys can be used to operate the contained combobox or textbox .
+grid	MAY	Authors MAY use a gridcell to display the result of a formula, which could be editable by the user.
+grid	MUST	If aria-readonly is set on an element with role grid , user agents MUST propagate the value to all gridcell elements owned by the grid and expose the value in the accessibility API .
+grid	MAY	An author MAY override the propagated value of aria-readonly for an individual gridcell element.
+grid	MAY	In a grid that provides cell content editing functions, if the content of a focusable gridcell element is not editable, authors MAY set aria-readonly to true on the gridcell element.
+grid	MAY	Authors MAY indicate that a focusable gridcell is selectable as the object of an action with the aria-selected attribute.
+grid	SHOULD	If the grid allows multiple gridcell s to be selected, the author SHOULD set aria-multiselectable to true on the element with role grid .
+grid	SHOULD	When the author is reusing a native host language table element and needs a gridcell element to span multiple rows or columns, the author SHOULD apply the appropriate host language attributes instead of WAI-ARIA aria-rowspan or aria-colspan properties.
+gridcell	SHOULD	If an author intends a gridcell to have a row header, column header, or both, and if the relevant headers cannot be determined from the DOM structure, authors SHOULD explicitly indicate which header cells are relevant to the gridcell by applying aria-describedby on the gridcell and referencing elements with role rowheader or columnheader .
+gridcell	MAY	In a treegrid , authors MAY define a gridcell as expandable by using the aria-expanded attribute.
+gridcell	MUST	Authors MUST ensure elements with role gridcell are contained in, or owned by, an element with the role row .
+group	SHOULD	Authors SHOULD use a group to form a logical collection of items in a widget , such as children in a tree widget forming a collection of siblings in a hierarchy.
+group	MUST	However, when a group is used in the context of a listbox , authors MUST limit its children to option elements.
+group	MAY	Authors MAY nest group elements.
+group	SHOULD	If a section is significant enough to warrant inclusion in the web page's table of contents, the author SHOULD assign it a role of region or a standard landmark role .
+heading	MUST	To ensure elements with a role of heading are organized into a logical outline, authors MUST use the aria-level attribute to indicate the proper nesting level.
+img	MUST	In order for elements with a role of img to be perceivable , authors MUST provide a label using the aria-label or aria-labelledby attribute.
+landmark	SHOULD	Assistive technologies SHOULD enable users to quickly navigate to landmark regions.
+landmark	MAY	Mainstream user agents MAY enable users to quickly navigate to landmark regions.
+listbox	SHOULD	To be keyboard accessible , authors SHOULD manage focus of option descendants for all instances of this role , as described in Managing Focus .
+listitem	MUST	Authors MUST ensure elements whose role is listitem are contained in, or owned by, an element whose role is list .
+main	SHOULD	User agents SHOULD treat elements with the role of main as navigational landmarks.
+main	SHOULD	Within any document or application , the author SHOULD mark no more than one element with the main role.
+math	SHOULD	Authors SHOULD ensure that images of math are labeled by text that describes the mathematical expression as it might be spoken.
+plain-html-or-polyfill-dom-result-of-the-mathml-quadratic-formula	MAY	If a rendering engine does not support a native math format such as MathML , authors MAY use JavaScript to downgrade the content to a format the browser can display, such as this HTML image using a data URI and plain text alternative.
+meter	MAY	Authors MAY set aria-valuemin and aria-valuemax to indicate the minimum and maximum values for the meter .
+meter	MUST NOT	The value of aria-valuenow MUST NOT fall below or exceed the computed values of aria-valuemin and aria-valuemax , respectively.
+meter	SHOULD NOT	Authors SHOULD NOT use the meter role to indicate progress; the progressbar role exists to address that need.
+menu	SHOULD	To be keyboard accessible , authors SHOULD manage focus of descendants for all instances of this role , as described in Managing Focus .
+menubar	SHOULD	Authors SHOULD ensure that menubar interaction is similar to the typical menu bar interaction in a desktop graphical user interface.
+menubar	SHOULD	To be keyboard accessible , authors SHOULD manage focus of descendants for all instances of this role , as described in Managing Focus .
+menuitem	MAY	Authors MAY disable a menu item with the aria-disabled attribute.
+menuitem	SHOULD	If the menu item has its aria-haspopup attribute set to true , it indicates that the menu item may be used to launch a sub-level menu, and authors SHOULD display a new sub-level menu when the menu item is activated.
+menuitem	MUST	In order to identify that they are related widgets , authors MUST ensure that menu items are owned by an element with role menu or menubar .
+menuitem	MAY	Authors MAY separate menu items into sets by use of a separator or an element with an equivalent role from the native markup language.
+menuitemcheckbox	MUST	In order to identify that they are related widgets , authors MUST ensure that menu item checkboxes are owned by an element with role menu or menubar .
+menuitemcheckbox	MAY	Authors MAY separate menu items into sets by use of a separator or an element with an equivalent role from the native markup language.
+menuitemradio	SHOULD	Authors SHOULD enforce that only one menuitemradio in a group can be checked at the same time.
+menuitemradio	MUST	In order to identify that they are related widgets , authors MUST ensure that menu item radios are owned by an element with role menu or menubar , or by a role group which itself is owned by an element with role menu or menubar .
+menuitemradio	SHOULD	If a menu or menubar contains more than one group of menuitemradio elements, or if the menu contains one group and other, unrelated menu items, authors SHOULD contain each set of related menuitemradio elements in an element using the group role.
+menuitemradio	MAY	Authors MAY also delimit the group from other menu items with an element using the separator role, or an element with an equivalent role from the native markup language.
+navigation	SHOULD	User agents SHOULD treat elements with the role of navigation as navigational landmarks .
+option	MUST	Authors MUST ensure elements with role option are contained in, or owned by, an element with the role listbox or group within a listbox .
+note-regarding-the-aria-1-1-none-role-0	MUST NOT	For any element with a role of presentation and which is not focusable, the user agent MUST NOT expose the implicit native semantics of the element (the role and its states and properties) to accessibility APIs .
+note-regarding-the-aria-1-1-none-role-0	MUST	However, the user agent MUST expose content and descendant elements that do not have an explicit or inherited role of presentation.
+note-regarding-the-aria-1-1-none-role-0	MUST	When an explicit or inherited role of presentation is applied to an element with the implicit semantic of a WAI-ARIA role that has required owned elements , in addition to the element with the explicit role of presentation , the user agent MUST apply an inherited role of presentation to any owned elements that do not have an explicit role defined.
+note-regarding-the-aria-1-1-none-role-0	MUST	Also, when an explicit or inherited role of presentation is applied to a host language element which has required children as defined by the host language specification, in addition to the element with the explicit role of presentation, the user agent MUST apply an inherited role of presentation to any required children that do not have an explicit role defined.
+note-regarding-the-aria-1-1-none-role-0	MUST	For any element with an explicit or inherited role of presentation and which is not focusable, user agents MUST ignore role-specific WAI-ARIA states and properties for that element.
+note-regarding-the-aria-1-1-none-role-0	MUST	For any element with an explicit or inherited role of presentation , user agents MUST apply an inherited role of presentation to all host-language-specific labeling elements for the presentational element.
+note-regarding-the-aria-1-1-none-role-0	SHOULD NOT	Authors SHOULD NOT provide meaningful alternative text (for example, use alt="" in HTML ) when the presentation role is applied to an image.
+presentational-roles-conflict-resolution	MUST NOT	User agents MUST NOT expose elements having explicit or inherited presentational role in the accessibility tree, with these exceptions: If an element is focusable, or otherwise interactive, user agents MUST ignore the presentation role and expose the element with its implicit role, in order to ensure that the element is operable .
+presentational-roles-conflict-resolution	MUST	If a required owned element has an explicit non-presentational role, user agents MUST ignore an inherited presentational role and expose the element with its explicit role.
+presentational-roles-conflict-resolution	MUST	If an element has global WAI-ARIA states or properties, user agents MUST ignore the presentation role and expose the element with its implicit role.
+presentational-roles-conflict-resolution	MUST NOT	However, if an element has only non-global, role-specific WAI-ARIA states or properties, the element MUST NOT be exposed unless the presentational role is inherited and an explicit non-presentational role is applied.
+progressbar	MAY	Authors MAY set aria-valuemin and aria-valuemax to indicate the minimum and maximum progress indicator values.
+progressbar	SHOULD	The author SHOULD supply a value for aria-valuenow unless the value is indeterminate, in which case the author SHOULD omit the aria-valuenow attribute.
+progressbar	SHOULD	Authors SHOULD update this value when the visual progress indicator is updated.
+progressbar	SHOULD	If the progressbar is describing the loading progress of a particular region of a page, the author SHOULD use aria-describedby to point to the status, and set the aria-busy attribute to true on the region until it is finished loading.
+radio	SHOULD	Authors SHOULD ensure that elements with role radio are explicitly grouped in order to indicate which ones affect the same value.
+radio	SHOULD	If it is not possible to make the radio buttons DOM children of the radiogroup , authors SHOULD use the aria-owns attribute on the radiogroup element to indicate the relationship to its children.
+radiogroup	SHOULD	Authors SHOULD enforce that only one radio button in a group can be checked at the same time.
+region	SHOULD	Authors SHOULD limit use of the region role to sections containing content with a purpose that is not accurately described by one of the other landmark roles, such as main , complementary , or navigation .
+region	MUST	Authors MUST give each element with role region a brief label that describes the purpose of the content in the region.
+region	SHOULD	Authors SHOULD reference a visible label with aria-labelledby if a visible label is present.
+region	SHOULD	Authors SHOULD include the label inside of a heading whenever possible.
+region	MAY	The heading MAY be an instance of the standard host language heading element or an instance of an element with role heading .
+region	SHOULD	Assistive technologies SHOULD enable users to quickly navigate to elements with role region.
+region	MAY	Mainstream user agents MAY enable users to quickly navigate to elements with role region.
+row	MUST NOT	Therefore, authors MUST NOT apply aria-expanded , aria-posinset , aria-setsize , and aria-level to a row that descends from a table or grid , and user agents SHOULD NOT expose any of these four properties to assistive technologies unless the row descends from a treegrid .
+row	MUST	Authors MUST ensure elements with role row are contained in, or owned by, an element with the role table , grid , rowgroup , or treegrid .
+rowgroup	MUST	Authors MUST ensure elements with role rowgroup are contained in, or owned by, an element with the role grid , table , or treegrid .
+rowheader	MUST	Authors MUST ensure elements with role rowheader are contained in, or owned by, an element with the role row .
+rowheader	MUST NOT	Applying the aria-selected state on a rowheader MUST NOT cause the user agent to automatically propagate the aria-selected state to all the cells in the corresponding row.
+rowheader	MAY	An author MAY choose to propagate selection in this manner depending on the specific application.
+rowheader	SHOULD NOT	Therefore, authors SHOULD NOT use aria-expanded , aria-readonly , or aria-required in a rowheader that descends from a table , and user agents SHOULD NOT expose these properties to assistive technologies unless the rowheader descends from a grid or treegrid .
+scrollbar	MUST	Authors MUST set the aria-controls attribute on the scrollbar element to reference the scrollable area it controls.
+scrollbar	MAY	Authors MAY set aria-valuemin and aria-valuemax to indicate the minimum and maximum thumb position.
+scrollbar	MUST	Authors MUST set the aria-valuenow attribute to indicate the current thumb position.
+scrollbar	MAY	If aria-valuenow is missing or has an unexpected value, browsers MAY implement the repair techniques specified in the section describing handling author errors in states and properties , which are equivalent to the repair techniques for <input[type="range"]> in [ HTML ].
+search	SHOULD	User agents SHOULD treat elements with the role of search as navigational landmarks .
+separator	MAY	Authors MAY make a separator focusable to create a widget that both provides a visible boundary between two sections of content and enables the user to change the relative size of the sections by changing the position of the separator .
+separator	MUST	If the separator is focusable, authors MUST set the value of aria-valuenow to a number reflecting the current position of the separator and update that value when it changes.
+separator	SHOULD	Authors SHOULD also provide the value of aria-valuemin if it is not 0 and the value of aria-valuemax if it is not 100 .
+separator	SHOULD	In applications where there is more than one focusable separator , authors SHOULD provide an accessible name for each one.
+slider	MAY	Authors MAY set the aria-valuemin and aria-valuemax attributes.
+slider	MUST	Authors MUST set the aria-valuenow attribute.
+slider	MAY	If aria-valuenow is missing or has an unexpected value, browsers MAY implement the repair techniques specified in the section describing handling author errors in states and properties , which are equivalent to the repair techniques for <input[type="range"]> in [ HTML ].
+spinbutton	MAY	Authors MAY create a spinbutton with children or owned elements, but MUST limit those elements to a textbox and/or two buttons .
+spinbutton	MAY	Alternatively, authors MAY apply the spinbutton role to a text input and create sibling buttons to support the increment and decrement functions.
+spinbutton	SHOULD	To be keyboard accessible , authors SHOULD manage focus of descendants for all instances of this role , as described in Managing Focus .
+spinbutton	SHOULD	When a spinbutton receives focus, authors SHOULD ensure focus is placed on the textbox element if one is present, and on the spinbutton itself otherwise.
+spinbutton	SHOULD	Authors SHOULD also ensure the up and down arrows on a keyboard perform the increment and decrement functions and that the increment and decrement button elements are NOT included in the primary navigation ring, e.g., the Tab ring in HTML .
+spinbutton	SHOULD	Authors SHOULD set the aria-valuenow attribute when the spinbutton has a value.
+spinbutton	SHOULD	Authors SHOULD set the aria-valuemin attribute when there is a minimum value, and the aria-valuemax attribute when there is a maximum value.
+status	SHOULD	Authors SHOULD ensure an element with role status does not receive focus as a result of change in status.
+status	SHOULD	If another part of the page controls what appears in the status, authors SHOULD make the relationship explicit with the aria-controls attribute .
+status	MAY	Assistive technologies MAY reserve some cells of a Braille display to render the status.
+strong	SHOULD	Authors SHOULD use the strong role only if its absence would change the meaning of the content.
+subscript	SHOULD	In general, authors SHOULD use this role only if the absence of the subscript would change the meaning of the content.
+superscript	SHOULD	In general, authors SHOULD use this role only if the absence of the superscript would change the meaning of the content.
+switch	MUST	The mixed value is invalid, and user agents MUST treat a mixed value as equivalent to false for this role.
+tab	MUST	Authors MUST ensure elements with role tab are contained in, or owned by, an element with the role tablist .
+tab	SHOULD	Authors SHOULD ensure the tabpanel associated with the currently active tab is perceivable to the user.
+tab	SHOULD	For a single-selectable tablist , authors SHOULD hide other tabpanel elements from the user until the user selects the tab associated with that tabpanel.
+tab	SHOULD	For a multi-selectable tablist , authors SHOULD ensure that the tab for each visible tabpanel has the aria-expanded attribute set to true , and that the tabs associated with the remaining hidden tabpanel elements have their aria-expanded attributes set to false .
+tab	SHOULD	In either case, authors SHOULD ensure that a selected tab has its aria-selected attribute set to true , that inactive tab elements have their aria-selected attribute set to false , and that the currently selected tab provides a visual indication that it is selected.
+tab	SHOULD	In the absence of an aria-selected attribute on the current tab, user agents SHOULD indicate to assistive technologies through the platform accessibility API that the currently focused tab is selected.
+table	SHOULD	If the tabular container maintains a selection state, provides its own two-dimensional navigation, or allows the user to rearrange or otherwise manipulate its contents or the display thereof, authors SHOULD use grid or treegrid instead.
+table	SHOULD	Authors SHOULD prefer the use of the host language's semantics for table whenever possible, such as the <table> element in [ HTML ].
+tablist	SHOULD	To be keyboard accessible , authors SHOULD manage focus of descendants for all instances of this role , as described in Managing Focus .
+tablist	SHOULD	For a single-selectable tablist , authors SHOULD hide other tabpanel elements from the user until the user selects the tab associated with that tabpanel.
+tablist	SHOULD	For a multi-selectable tablist , authors SHOULD ensure each visible tabpanel has its aria-expanded attribute set to true , and that the remaining hidden tabpanel elements have their aria-expanded attributes set to false .
+tabpanel	SHOULD	Authors SHOULD associate a tabpanel element with its tab , either by using the aria-controls attribute on the tab to reference the tab panel, or by using the aria-labelledby attribute on the tab panel to reference the tab.
+term	SHOULD NOT	Authors SHOULD NOT use the term role on interactive elements such as links because doing so could prevent users of assistive technologies from interacting with those elements.
+time	SHOULD	Authors SHOULD limit text contents to a valid date- or time-related string, or apply this future datetime -equivalent property to the element which has role time .
+timer	SHOULD	The timer value is not necessarily machine parsable, but authors SHOULD update the text contents at fixed intervals, except when the timer is paused or reaches an end-point.
+toolbar	MUST	Authors MUST supply a label on each toolbar when the application contains more than one toolbar.
+toolbar	MAY	Authors MAY manage focus of descendants for all instances of this role , as described in Managing Focus .
+tooltip	SHOULD	Authors SHOULD ensure that elements with the role tooltip are referenced through the use of aria-describedby before or at the time the tooltip is displayed.
+tree	SHOULD	To be keyboard accessible , authors SHOULD manage focus of descendants for all instances of this role , as described in Managing Focus .
+treegrid	MUST	If aria-readonly is set on an element with role treegrid , user agents MUST propagate the value to all gridcell elements owned by the treegrid and expose the value in the accessibility API .
+treegrid	MAY	An author MAY override the propagated value of aria-readonly for an individual gridcell element.
+treegrid	MAY	In a treegrid that provides content editing functions, if the content of a focusable gridcell element is not editable, authors MAY set aria-readonly to true on the gridcell element.
+treegrid	SHOULD	To be keyboard accessible , authors SHOULD manage focus of descendants for all instances of this role , as described in Managing Focus .
+treeitem	MUST	Authors MUST ensure elements with role treeitem are contained in, or owned by, an element with the role group or tree .
+widget	SHOULD	When the user navigates an element assigned any of the non-abstract subclass roles of widget , assistive technologies that typically intercept standard keyboard events SHOULD switch to an application browsing mode, and pass keyboard events through to the web application.
+x6-3-2-idl-reflection-of-aria-attributes	MUST NOT	Default values from the ARIA values tables MUST NOT reflect to IDL as the missing value default or the invalid value default for the attribute.
+x6-6-1-widget-attributes	MUST	User agents MUST provide a way for assistive technologies to be notified when states change, either through DOM attribute change events or platform accessibility API events.
+x6-7-definitions-of-states-and-properties-all-aria-attributes	MAY	aria-busy Indicates an element is being modified and that assistive technologies MAY want to wait until the modifications are complete before exposing them to the user.
+aria-activedescendant	MAY	Instead of moving DOM focus among owned elements, authors MAY set DOM focus on a container element that supports aria-activedescendant and then use aria-activedescendant to refer to the element that is active.
+aria-activedescendant	MUST	Authors MUST ensure that one of the following two sets of conditions is met when setting the value of aria-activedescendant on an element with DOM focus: The value of aria-activedescendant refers to an owned element.
+aria-activedescendant	SHOULD	Authors SHOULD also ensure that the currently active descendant is visible and in view (or scrolls into view) when focused.
+aria-atomic	SHOULD	When the content of a live region changes, user agents SHOULD examine the changed element and traverse the ancestors to find the first element with aria-atomic set, and apply the appropriate behavior for the cases below.
+aria-atomic	MAY	When aria-atomic is true , assistive technologies MAY choose to combine several changes and present the entire changed region at once.
+aria-autocomplete	SHOULD	Authors SHOULD either omit specifying a value for aria-autocomplete or set aria-autocomplete to none if an input element provides one or more input proposals where none of the proposals are dependent on the specific input provided by the user.
+aria-autocomplete	SHOULD	When an element has aria-autocomplete set to inline or both , authors SHOULD ensure that the automatically suggested portion of the text is presented as selected text.
+aria-autocomplete	MUST	If an element has aria-autocomplete set to list or both , authors MUST ensure both of the following conditions are met: The element has a value specified for aria-controls that refers to the element that contains the collection of suggested values.
+aria-autocomplete	MAY	In such implementations, authors MAY manage focus by either using aria-activedescendant if the collection container supports it or by moving DOM focus to the suggestion.
+aria-autocomplete	MUST	If an element has aria-autocomplete set to list or both , and if a suggestion is automatically selected as the user provides input, authors MUST ensure all the following conditions are met: The collection of suggestions is presented in an element with a role that supports aria-activedescendant .
+aria-autocomplete	SHOULD NOT	The aria-autocomplete property is not intended to indicate the presence of a completion suggestion, and authors SHOULD NOT dynamically change its value in order to communicate the presence of a suggestion.
+aria-autocomplete	SHOULD	When an element has aria-autocomplete set to list or both , authors SHOULD use the aria-expanded state to communicate whether the element that presents the suggestion collection is displayed.
+aria-busy	MAY	Indicates an element is being modified and that assistive technologies MAY want to wait until the modifications are complete before exposing them to the user.
+aria-busy	MAY	When aria-busy is true for an element, assistive technologies MAY ignore changes to content owned by that element and then process all changes made during the busy period as a single, atomic update when aria-busy becomes false .
+aria-busy	MAY	If it is necessary to make multiple additions, modifications, or removals within a container element that is already either partially or fully rendered, authors MAY set aria-busy to true on the container element before the first change, and then set it to false when the last change is complete.
+aria-busy	MAY	For example, if multiple changes to a live region should be spoken as a single unit of speech, authors MAY set aria-busy to true while the changes are being made and then set it to false when the changes are complete and ready to be spoken.
+aria-busy	MAY	If an element with role feed is marked busy, assistive technologies MAY defer rendering changes that occur inside the feed with the exception of user-initiated changes that occur inside the article that the user is reading during the busy period.
+aria-busy	MUST	If changes to a rendered widget would create a state where the widget is missing required owned elements during script execution, authors MUST set aria-busy to true on the widget during the update process.
+aria-checked	MUST	The mixed value is not supported on radio , menuitemradio , switch or any element that inherits from these, and user agents MUST treat a mixed value as equivalent to false for those roles .
+aria-colcount	MUST	Authors MUST set the value of aria-colcount to an integer equal to the number of columns in the full table.
+aria-colcount	MUST	If the total number of columns is unknown, authors MUST set the value of aria-colcount to -1 to indicate that the value should not be calculated by the user agent.
+aria-colindex	MUST	Authors MUST set the value for aria-colindex to an integer greater than or equal to 1, greater than the aria-colindex value of any previous elements within the same row, and less than or equal to the number of columns in the full table.
+aria-colindex	MUST	For a cell or gridcell which spans multiple columns, authors MUST set the value of aria-colindex to the start of the span.
+aria-colindex	MAY	If the set of columns which is present in the DOM is contiguous, and if there are no cells which span more than one row or column in that set, then authors MAY place aria-colindex on each row, setting the value to the index of the first column of the set.
+aria-colindex	SHOULD	Otherwise, authors SHOULD place aria-colindex on all of the children or owned elements of each row.
+aria-colspan	SHOULD	When defining the column span of cells or gridcells in a native table, authors SHOULD use the host language's attribute instead of aria-colspan .
+aria-colspan	MUST	If aria-colspan is used on an element for which the host language provides an equivalent attribute, user agents MUST ignore the value of aria-colspan and instead expose the value of the host language's attribute to assistive technologies .
+aria-colspan	MUST	Authors MUST set the value of aria-colspan to an integer greater than or equal to 1 and less than the value which would cause the cell or gridcell to overlap the next cell or gridcell in the same row.
+aria-current	SHOULD	Any value not included in the list of allowed values SHOULD be treated by assistive technologies as if the value true had been provided.
+aria-current	MUST NOT	If the attribute is not present or its value is an empty string or undefined , the default value of false applies and the aria-current state MUST NOT be exposed by user agents or assistive technologies.
+aria-current	SHOULD	Authors SHOULD only mark one element in a set of elements as current with aria-current .
+aria-current	SHOULD NOT	Authors SHOULD NOT use the aria-current attribute as a substitute for aria-selected in widgets where aria-selected has the same meaning.
+aria-details	SHOULD	Authors SHOULD ensure the element referenced by aria-details is visible to all users.
+aria-disabled	SHOULD	In addition to setting the aria-disabled attribute, authors SHOULD change the appearance (grayed out, etc.) to indicate that the item has been disabled.
+aria-dropeffect	SHOULD	In addition to setting the aria-dropeffect attribute, authors SHOULD show a visual indication of potential drop targets.
+aria-errormessage	MUST	Authors MUST use aria-invalid in conjunction with aria-errormessage .
+aria-errormessage	MAY	Authors MAY use aria-errormessage on an object that is currently valid, but only if the element referenced by aria-errormessage is hidden , because the message it contains is not pertinent.
+aria-errormessage	MUST	When aria-errormessage is pertinent, authors MUST ensure the content is not hidden so users can navigate to and examine the error message.
+aria-errormessage	MUST	Similarly, when aria-errormessage is not pertinent, authors MUST either ensure the content is hidden or remove the aria-errormessage attribute or its value.
+aria-errormessage	MUST NOT	User agents MUST NOT expose aria-errormessage for an object with an aria-invalid value of false .
+aria-errormessage	MAY	Authors MAY call attention to a newly rendered error message with a live region by either applying an aria-live property or using one of the live region roles , such as alert .
+aria-expanded	SHOULD	If a grouping container that can be expanded or collapsed is not owned by the element that has the aria-expanded attribute, the author SHOULD identify the controlling relationship by referencing the container from the element that has aria-expanded with the aria-controls property.
+aria-flowto	SHOULD	However, when aria-flowto is provided with multiple ID references, assistive technologies SHOULD present the referenced elements as path choices.
+aria-flowto	SHOULD	In the case of one or more ID references, user agents or assistive technologies SHOULD give the user the option of navigating to any of the targeted elements.
+aria-grabbed	SHOULD	When aria-grabbed is set to true , authors SHOULD update the aria-dropeffect attribute of all potential drop targets.
+aria-grabbed	SHOULD	When an element is not grabbed (the value is set to false or undefined , or the attribute is removed), authors SHOULD revert the aria-dropeffect attributes of the associated drop targets to none .
+aria-haspopup	MUST	Authors MUST ensure that the role of the element that serves as the container for the popup content is menu , listbox , tree , grid , or dialog , and that the value of aria-haspopup matches the role of the popup container.
+aria-haspopup	SHOULD	For the popup element to be keyboard accessible, authors SHOULD ensure that the element that can trigger the popup is focusable, that there is a keyboard mechanism for opening the popup, and that the popup element manages focus of all its descendants as described in Managing Focus .
+aria-haspopup	MUST	User agents MUST treat any value of aria-haspopup that is not included in the list of allowed values, including an empty string, as if the value false had been provided.
+aria-haspopup	MUST	To provide backward compatibility with ARIA 1.0 content, user agents MUST treat an aria-haspopup value of true as equivalent to a value of menu .
+aria-haspopup	SHOULD NOT	Assistive technologies SHOULD NOT expose the aria-haspopup property if it has a value of false .
+aria-hidden	MAY	Authors MAY , with caution, use aria-hidden to hide visibly rendered content from assistive technologies only if the act of hiding this content is intended to improve the experience for users of assistive technologies by removing redundant or extraneous content.
+aria-hidden	MUST	Authors using aria-hidden to hide visible content from screen readers MUST ensure that identical or equivalent meaning and functionality is exposed to assistive technologies.
+aria-invalid	SHOULD	If the value is computed to be invalid or out-of-range, the application author SHOULD set this attribute to true .
+aria-invalid	SHOULD	User agents SHOULD inform the user of the error.
+aria-invalid	SHOULD	Application authors SHOULD provide suggestions for corrections if they are known.
+aria-invalid	MAY	When the user attempts to submit data involving a field for which aria-required is true , authors MAY use the aria-invalid attribute to signal there is an error.
+aria-invalid	SHOULD NOT	However, if the user has not attempted to submit the form, authors SHOULD NOT set the aria-invalid attribute on required widgets simply because the user has not yet entered data.
+aria-invalid	MUST	Any value not recognized in the list of allowed values MUST be treated by user agents as if the value true had been provided.
+aria-keyshortcuts	MUST	Authors MUST specify modifier keys exactly according to the UI Events KeyboardEvent key Values spec [ uievents-key ] - for example, "Alt", "Control", "Shift", "Meta", or "AltGraph".
+aria-keyshortcuts	MUST	Authors MUST ensure modifier keys come first when they are part of a keyboard shortcut.
+aria-keyshortcuts	MUST	Authors MUST ensure that required non-modifier keys come last when they are part of a shortcut.
+aria-keyshortcuts	MUST	If the character used is determined by a modifier key, the author MUST specify the actual key used to generate the character, that is generated by the key, and not the resulting character.
+aria-keyshortcuts	MUST	If the key that needs to be specified is illegal in the host language or would cause a string to be terminated, authors MUST use the string escaping sequence of the host language to specify it.
+aria-keyshortcuts	MUST NOT	Examples of valid keyboard shortcuts include: "A" "Shift+Space" "Control+Alt+." "Control+Shift+'" "Alt+Shift+P Control+F" "Meta+C Meta+Shift+C" User agents MUST NOT change keyboard behavior in response to the aria-keyshortcuts attribute.
+aria-keyshortcuts	MUST	Authors MUST handle scripted keyboard events to process aria-keyshortcuts .
+aria-keyshortcuts	SHOULD	Authors SHOULD provide a way to expose keyboard shortcuts so that all users may discover them, such as through the use of a tooltip.
+aria-keyshortcuts	MUST	Authors MUST ensure that aria-keyshortcuts applied to disabled elements are unavailable.
+aria-keyshortcuts	SHOULD	Authors SHOULD avoid implementing shortcut keys that inhibit operating system, user agent, or assistive technology functionality.
+aria-label	SHOULD	typically visible text content), authors SHOULD use aria-labelledby and SHOULD NOT use aria-label .
+aria-label	MAY	In the cases where DOM content or a tooltip is undesirable, authors MAY set the accessible name of the element using aria-label .
+aria-labelledby	SHOULD	If the interface is such that it is not possible to have a visible label on the screen, authors SHOULD use aria-label and SHOULD NOT use aria-labelledby .
+aria-level	SHOULD	If the DOM ancestry does not accurately represent the level, authors SHOULD explicitly define the aria-level attribute .
+aria-level	SHOULD	User agent support for automatic calculation of level may vary; authors SHOULD test with user agents and assistive technologies to determine whether this attribute is needed.
+aria-level	SHOULD	If the author intends for the user agent to calculate the level, the author SHOULD omit this attribute.
+aria-live	MAY	User agents or assistive technologies MAY choose to clear queued changes when an assertive change occurs.
+aria-live	SHOULD	(e.g., changes in an assertive region may remove all currently queued changes) When live regions are marked as polite , assistive technologies SHOULD announce updates at the next graceful opportunity, such as at the end of speaking the current sentence or when the user pauses typing.
+aria-live	SHOULD	When live regions are marked as assertive , assistive technologies SHOULD notify the user immediately.
+aria-live	SHOULD NOT	Because an interruption may disorient users or cause them to not complete their current task, authors SHOULD NOT use the assertive value unless the interruption is imperative.
+aria-modal	SHOULD	When a modal element is displayed, assistive technologies SHOULD navigate to the element unless focus has explicitly been set elsewhere.
+aria-modal	MAY	Assistive technologies MAY limit navigation to the modal element's contents.
+aria-modal	SHOULD NOT	If focus moves to an element outside the modal element, assistive technologies SHOULD NOT limit navigation to the modal element.
+aria-modal	MUST	When a modal element is displayed, authors MUST ensure the interface can be controlled using only descendants of the modal element.
+aria-modal	SHOULD	When a modal element is displayed, authors SHOULD mark all other contents as inert (such as "inert subtrees" in HTML ) if the ability to do so exists in the host language.
+aria-multiselectable	SHOULD	Authors SHOULD ensure that selected descendants have the aria-selected attribute set to true , and selectable descendant have the aria-selected attribute set to false .
+aria-multiselectable	SHOULD NOT	Authors SHOULD NOT use the aria-selected attribute on descendants that are not selectable.
+aria-owns	SHOULD NOT	Authors SHOULD NOT use aria-owns as a replacement for the DOM hierarchy.
+aria-owns	MUST	Authors MUST ensure that an element's ID is not specified in more than one other element's aria-owns attribute at any time.
+aria-placeholder	SHOULD NOT	Authors SHOULD NOT use aria-placeholder instead of a label as their purposes are different: The label indicates what kind of information is expected.
+aria-placeholder	SHOULD	Authors SHOULD present this hint to the user by displaying the hint text at any time the control's value is the empty string.
+aria-posinset	MUST	Example 26 < h2 id = "label_fruit" > Available Fruit </ h2 > < ul role = "listbox" aria-labelledby = "label_fruit" > < li role = "option" aria-setsize = "16" aria-posinset = "5" > apples </ li > < li role = "option" aria-setsize = "16" aria-posinset = "6" > bananas </ li > < li role = "option" aria-setsize = "16" aria-posinset = "7" > cantaloupes </ li > < li role = "option" aria-setsize = "16" aria-posinset = "8" > dates </ li > </ ul > Authors MUST set the value for aria-posinset to an integer greater than or equal to 1, and less than or equal to the size of the set when that size is known.
+aria-posinset	SHOULD	Authors SHOULD use aria-setsize .
+aria-posinset	SHOULD	When exposing aria-posinset on a menuitem , menuitemcheckbox , or menuitemradio , authors SHOULD set the value of aria-posinset with respect to the total number of items in the menu , excluding any separators.
+aria-readonly	SHOULD NOT	Readonly elements are relevant to the user, and application authors SHOULD NOT restrict navigation to the element or its focusable descendants.
+aria-relevant	MUST	When text changes are denoted as relevant, user agents MUST monitor any descendant node change that affects the accessible name and description computation of the live region as if the accessible name were determined from contents ( nameFrom: contents ).
+aria-required	SHOULD	Unless an exactly equivalent native attribute is available, host languages SHOULD allow authors to use the aria-required attribute on host language form elements that require input or selection by the user.
+aria-roledescription	SHOULD	Authors SHOULD limit use of aria-roledescription to clarifying the purpose of non-interactive container roles like group or region , or to providing a more specific description of a widget .
+aria-roledescription	SHOULD	When using aria-roledescription , authors SHOULD also ensure that: The element to which aria-roledescription is applied has a valid WAI-ARIA role or has an implicit WAI-ARIA role semantic.
+aria-roledescription	MUST NOT	User agents MUST NOT expose the aria-roledescription property if any of the following conditions exist: The element to which aria-roledescription is applied does not have a valid WAI-ARIA role or does not have an implicit WAI-ARIA role semantic.
+aria-roledescription	SHOULD	Assistive technologies SHOULD use the value of aria-roledescription when presenting the role of an element, but SHOULD NOT change other functionality based on the role of an element that has a value for aria-roledescription .
+aria-roledescription	SHOULD	For example, an assistive technology that provides functions for navigating to the next region or button SHOULD allow those functions to navigate to regions and buttons that have an aria-roledescription .
+aria-rowcount	MUST	Authors MUST set the value of aria-rowcount to an integer equal to the number of rows in the full table.
+aria-rowcount	MUST	If the total number of rows is unknown, authors MUST set the value of aria-rowcount to -1 to indicate that the value should not be calculated by the user agent.
+aria-rowindex	MUST	Authors MUST set the value for aria-rowindex to an integer greater than or equal to 1, greater than the aria-rowindex value of any previous rows, and less than or equal to the number of rows in the full table.
+aria-rowindex	MUST	For a cell or gridcell which spans multiple rows, authors MUST set the value of aria-rowindex to the start of the span.
+aria-rowindex	SHOULD	Authors SHOULD place aria-rowindex on each row.
+aria-rowindex	MAY	Authors MAY also place aria-rowindex on all of the children or owned elements of each row.
+aria-rowspan	SHOULD	When defining the row span of cells or gridcells in a native table, authors SHOULD use the host language's attribute instead of aria-rowspan .
+aria-rowspan	MUST	If aria-rowspan is used on an element for which the host language provides an equivalent attribute, user agents MUST ignore the value of aria-rowspan and instead expose the value of the host language's attribute to assistive technologies .
+aria-rowspan	MUST	Authors MUST set the value of aria-rowspan to an integer greater than or equal to 0 and less than the value which would cause the cell or gridcell to overlap the next cell or gridcell in the same column.
+aria-selected	SHOULD	Authors SHOULD ensure that any selectable descendant of a container in which the aria-multiselectable attribute is true specifies a value of either true or false for the aria-selected attribute.
+aria-selected	MAY	If no DOM element in the widget is explicitly marked as selected, assistive technologies MAY convey implicit selection which follows the keyboard focus of the managed focus widget.
+aria-selected	MUST NOT	If any DOM element in the widget is explicitly marked as selected, the user agent MUST NOT convey implicit selection for the widget.
+aria-setsize	MUST	Authors MUST set the value of aria-setsize to an integer equal to the number of items in the set.
+aria-setsize	SHOULD	If the total number of items is unknown, authors SHOULD set the value of aria-setsize to -1 .
+aria-setsize	SHOULD	When exposing aria-setsize on a menuitem , menuitemcheckbox , or menuitemradio , authors SHOULD set the value of aria-setsize based on the total number of items in the menu , excluding any separators.
+aria-sort	SHOULD	Authors SHOULD only apply this property to table headers or grid headers.
+aria-sort	SHOULD	For each table or grid, authors SHOULD apply aria-sort to only one header at a time.
+aria-valuemax	MUST	Authors MUST ensure the value of aria-valuemax is greater than or equal to the value of aria-valuemin .
+aria-valuemax	SHOULD	If the aria-valuenow has a known maximum and minimum, the author SHOULD provide properties for aria-valuemax and aria-valuemin .
+aria-valuemin	MUST	Authors MUST ensure the value of aria-valuemin is less than or equal to the value of aria-valuemax .
+aria-valuemin	SHOULD	If the aria-valuenow has a known maximum and minimum, the author SHOULD provide properties for aria-valuemax and aria-valuemin .
+aria-valuenow	SHOULD NOT	If the current value is not known (for example, an indeterminate progress bar), the author SHOULD NOT set the aria-valuenow attribute .
+aria-valuenow	SHOULD	If the aria-valuenow has a known maximum and minimum, the author SHOULD provide properties for aria-valuemax and aria-valuemin .
+aria-valuenow	SHOULD	For progressbar elements and scrollbar elements, assistive technologies SHOULD render the value to users as a percent, calculated as a position on the range from aria-valuemin to aria-valuemax if both are defined, otherwise the actual value with a percent indicator.
+aria-valuenow	SHOULD	For elements with role slider and spinbutton , assistive technologies SHOULD render the actual value to users.
+aria-valuenow	SHOULD	When the rendered value cannot be accurately represented as a number, authors SHOULD use the aria-valuetext attribute in conjunction with aria-valuenow to provide a user-friendly representation of the range's current value.
+aria-valuetext	SHOULD	If the aria-valuetext attribute is set, authors SHOULD also set the aria-valuenow attribute, unless that value is unknown (for example, on an indeterminate progressbar ).
+aria-valuetext	SHOULD	Authors SHOULD only set the aria-valuetext attribute when the rendered value cannot be meaningfully represented as a number.
+aria-valuetext	SHOULD	If aria-valuetext is specified, assistive technologies SHOULD render that value instead of the value of aria-valuenow .
+x7-1-excluding-elements-from-the-accessibility-tree	MUST NOT	The following elements are not exposed via the accessibility API and user agents MUST NOT include them in the accessibility tree : Elements, including their descendent elements, that have host language semantics specifying that the element is not displayed, such as CSS display:none , visibility:hidden , or the HTML hidden attribute.
+x7-1-excluding-elements-from-the-accessibility-tree	SHOULD NOT	If not already excluded from the accessibility tree per the above rules, user agents SHOULD NOT include the following elements in the accessibility tree: Elements, including their descendants, that have aria-hidden set to true .
+x7-2-including-elements-in-the-accessibility-tree	MUST	If not excluded from or marked as hidden in the accessibility tree per the rules above in Excluding Elements in the Accessibility Tree , user agents MUST provide an accessible object in the accessibility tree for DOM elements that meet any of the following criteria: Elements that are not hidden and may fire an accessibility API event , including: Elements that are currently focused, even if the element or one of its ancestor elements has its aria-hidden attribute set to true .
+x8-1-role-attribute	MUST	An implementing host language will provide an attribute with the following characteristics: The attribute name MUST be role ; The attribute value MUST allow a token list as the value; The appearance of the name literal of any concrete WAI-ARIA role as one of these tokens MUST NOT in and of itself make the attribute value illegal in the host-language syntax; and The first name literal of a non-abstract WAI-ARIA role in the list of tokens in the role attribute defines the role according to which the user agent MUST process the element.
+x8-2-state-and-property-attributes	MUST	An implementing host language MUST allow attributes with the following characteristics: The attribute name is the name of any state or property identified in the Supported States and Properties section, such as aria-busy , aria-selected , aria-activedescendant , aria-valuetext ; The syntax does NOT prevent the attribute from appearing anywhere that it is applicable, as specified in this specification; When these attributes appear in a document instance, the attributes will be processed as defined in this specification.
+x8-2-state-and-property-attributes	MAY	Host languages that support XML Namespaces [ XML-NAMES ] MAY require that WAI-ARIA attributes be used with a namespace.
+x8-2-state-and-property-attributes	MUST	In this case, the namespace for WAI-ARIA state and property attributes MUST be http://www.w3.org/ns/wai-aria/ .
+x8-2-state-and-property-attributes	SHOULD	To use WAI-ARIA in host languages that do not explicitly describe support for it, authors SHOULD use this namespace as well, if the host language supports namespaces and there is expectation that user agents will recognize the WAI-ARIA namespace.
+x8-3-focus-navigation	MUST	An implementing host language MUST provide support for the author to make all interactive elements focusable, that is, any renderable or event-receiving elements.
+x8-3-focus-navigation	MUST	An implementing host language MUST provide a facility to allow web authors to define whether these focusable, interactive elements appear in the default tab navigation order.
+x8-5-conflicts-with-host-language-semantics	MUST	Except for the cases outlined below, user agents MUST always use the WAI-ARIA semantics to define how it exposes the element to accessibility APIs , rather than using the host language semantics.
+x8-5-conflicts-with-host-language-semantics	SHOULD	When a feature in the host language with identical role semantics and values is available, and the author has no compelling reason to avoid using the host language feature, authors SHOULD use the host language features rather than repurpose other elements with WAI-ARIA .
+x8-5-conflicts-with-host-language-semantics	MUST	When a WAI-ARIA role is provided, user agents MUST use the semantic of the WAI-ARIA role for processing, not the native semantic, unless the role requires WAI-ARIA states and properties whose attributes are explicitly forbidden on the native element by the host language.
+x8-5-conflicts-with-host-language-semantics	MUST	Therefore, to prevent providing conflicting states and properties to assistive technologies, host languages MUST explicitly declare where the use of WAI-ARIA attributes on each host language element conflicts with native attributes for that element.
+x8-5-conflicts-with-host-language-semantics	MUST	When a host language declares a WAI-ARIA attribute to be in direct semantic conflict with a native attribute for a given element, user agents MUST ignore the WAI-ARIA attribute and instead use the host language attribute with the same implicit semantic.
+x8-5-conflicts-with-host-language-semantics	MAY	Host languages MAY document features that cannot be overridden with WAI-ARIA (these are called "strong native semantics").
+x8-5-conflicts-with-host-language-semantics	MAY	Conformance checkers MAY signal an error or warning when a WAI-ARIA role is used on elements with strong native semantics, but as described above, user agents MUST still use the value of the semantic of the WAI-ARIA role when exposing the element to accessibility APIs unless the native host language semantic is permanently presentational.
+x8-5-conflicts-with-host-language-semantics	MUST NOT	Therefore, host languages MUST NOT declare strong native semantics that prevent use of the following ARIA features: aria-describedby aria-label aria-labelledby
+x8-6-state-and-property-attribute-processing	MUST	However, authors MUST only use non-global states and properties on elements with a role supporting the state or property; either defined as an explicit WAI-ARIA role, or as defined by the host language implicit WAI-ARIA semantic matching an appropriate WAI-ARIA role.
+x8-6-state-and-property-attribute-processing	MUST	User agents MUST ignore non-global states and properties used on an element without a role supporting the state or property; either defined as an explicit WAI-ARIA role, or as defined by the host language WAI-ARIA semantic matching an appropriate WAI-ARIA role.
+x8-6-state-and-property-attribute-processing	MAY	Therefore, authors MAY omit the role when setting states and properties.
+x8-6-state-and-property-attribute-processing	MAY	Authors MAY specify a zero-length string ("") for any supported (but not required) state or property.
+x8-6-state-and-property-attribute-processing	SHOULD	User agents SHOULD treat state and property attributes with a value of "" the same as they treat an absent attribute.
+x8-6-1-id-reference-error-processing	SHOULD	User agents SHOULD ignore ID references that do not match the ID of another element in the same document.
+x8-6-1-id-reference-error-processing	SHOULD	If more than one element has the same ID, the user agent SHOULD use the first element found with the given ID.
+x8-6-1-id-reference-error-processing	SHOULD	If the same element is specified multiple times in a single WAI-ARIA relation, user agents SHOULD return multiple pointers to the same element .
+x8-7-css-selectors	MUST	Support for attribute selectors MUST include WAI-ARIA attributes.
+x8-7-css-selectors	MUST	The presentation MUST be updated for dynamic changes to WAI-ARIA attributes.
+x9-1-roles	MUST NOT	User agents MUST NOT map abstract roles via the standard role mechanism of the accessibility API .
+x9-1-roles	MUST	If the role attribute contains no tokens matching the name of a non-abstract WAI-ARIA role, the user agent MUST treat the element as if no role had been provided.
+x9-2-states-and-properties	MAY	User agents MAY do some minor validation on request, such as making sure valid IDs are specified for WAI-ARIA relations, and enforcing things like aria-posinset being within 1 and aria-setsize , inclusive.
+x9-2-states-and-properties	SHOULD	If the author specifies a non-numeric value for a decimal or integer value type, the user agent SHOULD do the following: When asked for the string version of the property, return the string if specified by the author.
+x9-2-states-and-properties	SHOULD	If a WAI-ARIA property contains an unknown or disallowed value, the user agent SHOULD expose to platform accessibility APIs as follows: When exposing as a platform accessibility API attribute, expose the unknown value — do not vet it against possible values.
+x9-2-states-and-properties	MUST NOT	Note In UIA , the user agent might leave the corresponding property set to "unsupported." User agents MUST NOT expose WAI-ARIA attributes that reference unresolved IDs.
+x9-2-states-and-properties	MUST NOT	User Agents MUST NOT expose aria-roledescription when: The element it is applied to has an invalid WAI-ARIA role, or The element does not have an implicit WAI-ARIA role If a required WAI-ARIA attribute for a given role is missing, user agents SHOULD process the attribute as if the values given in the following table were provided.
+x10-idl-interface	MUST	Conforming user agents MUST implement the following IDL interface.
+x10-3-ariamixin-mixed-in-to-element	MUST	User agents MUST include ARIAMixin on Element : WebIDL Element includes ARIAMixin ; For Element : The ARIAMixin getter steps given element , idlAttribute , and contentAttribute are to return the result of the getter algorithm for idlAttribute reflecting contentAttribute on element .
+b-substantive-changes-since-the-wai-aria-1-1-recommendation	MUST	06-Dec-2017: When aria-errormessage is not pertinent, authors MUST either ensure the content is not rendered or remove the aria-errormessage attribute or its value.
+b-substantive-changes-since-the-wai-aria-1-1-recommendation	MUST NOT	User agents MUST NOT expose aria-errormessage for an object with an aria-invalid value of false .

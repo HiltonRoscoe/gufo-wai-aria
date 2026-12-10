@@ -1,0 +1,1437 @@
+@prefix aria: <https://hiltonroscoe.com/ns/gufo/aria#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix gufo: <http://purl.org/nemo/gufo#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#roles> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/aria#> ;
+    dc:title "WAI-ARIA 1.2 roles"@en ;
+    rdfs:comment "Role is a powertype that categorizes AccessibleObject. Each role token is an individual of Role and a subclass of AccessibleObject. AbstractRole and ConcreteRole are disjoint. An abstract role remains a taxonomic parent. Author misuse is AuthorRoleError, not an unsatisfiable class. Imports the spine only."@en .
+
+aria:Role a owl:Class, gufo:Type ;
+    gufo:categorizes aria:AccessibleObject ;
+    rdfs:label "role"@en ;
+    rdfs:comment "Powertype of accessible-object roles. Each role token is an individual of this class and a subclass of AccessibleObject. Particular: none beyond Type. Stereotype: Type."@en ;
+    cov:clauseNumber "x4-1-wai-aria-roles" .
+aria:AbstractRole a owl:Class, gufo:Type ;
+    rdfs:subClassOf aria:Role ;
+    rdfs:label "abstract role"@en ;
+    rdfs:comment "A role token authors are not to place on a host element. The taxonomic class remains a parent of its concrete descendants. Stereotype: Type."@en ;
+    cov:clauseNumber "x5-2-1-abstract-roles" .
+aria:ConcreteRole a owl:Class, gufo:Type ;
+    rdfs:subClassOf aria:Role ;
+    rdfs:label "concrete role"@en ;
+    rdfs:comment "A role token an author may place on a host element. Stereotype: Type."@en ;
+    cov:clauseNumber "x5-4-definition-of-roles" .
+aria:AbstractRole owl:disjointWith aria:ConcreteRole .
+aria:RoleCategory a owl:Class, gufo:AbstractIndividualType ;
+    rdfs:subClassOf gufo:AbstractIndividual ;
+    rdfs:label "role category"@en ;
+    rdfs:comment "A grouping of role tokens. Particular: abstract individual. Stereotype: AbstractIndividualType."@en ;
+    cov:clauseNumber "x5-3-1-abstract-roles" .
+aria:widgetRoles a aria:RoleCategory ;
+    rdfs:label "widget roles"@en .
+aria:documentStructureRoles a aria:RoleCategory ;
+    rdfs:label "document structure roles"@en .
+aria:landmarkRoles a aria:RoleCategory ;
+    rdfs:label "landmark roles"@en .
+aria:liveRegionRoles a aria:RoleCategory ;
+    rdfs:label "live region roles"@en .
+aria:windowRoles a aria:RoleCategory ;
+    rdfs:label "window roles"@en .
+aria:superclassRole a owl:ObjectProperty ;
+    rdfs:label "superclass role"@en ;
+    rdfs:domain aria:Role ;
+    rdfs:range aria:Role .
+aria:requiresOwnedRole a owl:ObjectProperty ;
+    rdfs:label "requires owned role"@en ;
+    rdfs:domain aria:Role ;
+    rdfs:range aria:Role .
+aria:requiresContextRole a owl:ObjectProperty ;
+    rdfs:label "requires context role"@en ;
+    rdfs:domain aria:Role ;
+    rdfs:range aria:Role .
+aria:requiresAttribute a owl:ObjectProperty ;
+    rdfs:label "requires attribute"@en ;
+    rdfs:domain aria:Role .
+aria:supportsAttribute a owl:ObjectProperty ;
+    rdfs:label "supports attribute"@en ;
+    rdfs:domain aria:Role .
+aria:prohibitsAttribute a owl:ObjectProperty ;
+    rdfs:label "prohibits attribute"@en ;
+    rdfs:domain aria:Role .
+aria:roleCategory a owl:ObjectProperty ;
+    rdfs:label "role category"@en ;
+    rdfs:domain aria:Role ;
+    rdfs:range aria:RoleCategory .
+aria:nameFromAuthor a owl:DatatypeProperty ;
+    rdfs:label "name from author"@en ;
+    rdfs:domain aria:Role ;
+    rdfs:range xsd:boolean .
+aria:nameFromContent a owl:DatatypeProperty ;
+    rdfs:label "name from content"@en ;
+    rdfs:domain aria:Role ;
+    rdfs:range xsd:boolean .
+aria:nameProhibited a owl:DatatypeProperty ;
+    rdfs:label "name prohibited"@en ;
+    rdfs:domain aria:Role ;
+    rdfs:range xsd:boolean .
+aria:nameRequired a owl:DatatypeProperty ;
+    rdfs:label "name required"@en ;
+    rdfs:domain aria:Role ;
+    rdfs:range xsd:boolean .
+aria:childrenPresentational a owl:DatatypeProperty ;
+    rdfs:label "children presentational"@en ;
+    rdfs:domain aria:Role ;
+    rdfs:range xsd:boolean .
+aria:baseConcept a owl:AnnotationProperty ;
+    rdfs:label "base concept"@en .
+aria:relatedConcept a owl:AnnotationProperty ;
+    rdfs:label "related concept"@en .
+aria:implicitValue a owl:AnnotationProperty ;
+    rdfs:label "implicit value"@en .
+
+aria:Alert a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Section ;
+    rdfs:label "alert"@en ;
+    rdfs:comment "Taxonomic role alert of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "alert" .
+
+aria:Alert aria:superclassRole aria:Section ;
+    aria:roleCategory aria:liveRegionRoles ;
+    aria:nameFromAuthor true ;
+    aria:implicitValue "Implicit Value for Role: Default for aria-live is assertive . Default for aria-a" .
+
+aria:Alertdialog a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Alert, aria:Dialog ;
+    rdfs:label "alertdialog"@en ;
+    rdfs:comment "Taxonomic role alertdialog of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "alertdialog" .
+
+aria:Alertdialog aria:superclassRole aria:Alert ;
+    aria:superclassRole aria:Dialog ;
+    aria:roleCategory aria:windowRoles ;
+    aria:nameFromAuthor true ;
+    aria:nameRequired true .
+
+aria:Application a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Structure ;
+    rdfs:label "application"@en ;
+    rdfs:comment "Taxonomic role application of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "application" .
+
+aria:Application aria:superclassRole aria:Structure ;
+    aria:supportsAttribute aria:Activedescendant ;
+    aria:supportsAttribute aria:Disabled ;
+    aria:supportsAttribute aria:Errormessage ;
+    aria:supportsAttribute aria:Expanded ;
+    aria:supportsAttribute aria:Haspopup ;
+    aria:supportsAttribute aria:Invalid ;
+    aria:roleCategory aria:documentStructureRoles ;
+    aria:nameFromAuthor true ;
+    aria:nameRequired true .
+
+aria:Article a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:DocRole ;
+    rdfs:label "article"@en ;
+    rdfs:comment "Taxonomic role article of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "article" .
+
+aria:Article aria:superclassRole aria:DocRole ;
+    aria:supportsAttribute aria:Posinset ;
+    aria:supportsAttribute aria:Setsize ;
+    aria:roleCategory aria:documentStructureRoles ;
+    aria:nameFromAuthor true ;
+    aria:relatedConcept "<article> in [ HTML ]" .
+
+aria:Banner a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Landmark ;
+    rdfs:label "banner"@en ;
+    rdfs:comment "Taxonomic role banner of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "banner" .
+
+aria:Banner aria:superclassRole aria:Landmark ;
+    aria:roleCategory aria:landmarkRoles ;
+    aria:nameFromAuthor true .
+
+aria:Blockquote a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Section ;
+    rdfs:label "blockquote"@en ;
+    rdfs:comment "Taxonomic role blockquote of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "blockquote" .
+
+aria:Blockquote aria:superclassRole aria:Section ;
+    aria:roleCategory aria:documentStructureRoles ;
+    aria:nameFromAuthor true ;
+    aria:relatedConcept "<blockquote> in [ HTML ]" .
+
+aria:Button a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Command ;
+    rdfs:label "button"@en ;
+    rdfs:comment "Taxonomic role button of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "button" .
+
+aria:Button aria:superclassRole aria:Command ;
+    aria:supportsAttribute aria:Disabled ;
+    aria:supportsAttribute aria:Haspopup ;
+    aria:supportsAttribute aria:Expanded ;
+    aria:supportsAttribute aria:Pressed ;
+    aria:roleCategory aria:widgetRoles ;
+    aria:nameFromAuthor true ;
+    aria:nameFromContent true ;
+    aria:nameRequired true ;
+    aria:childrenPresentational true ;
+    aria:baseConcept "<button> in [ HTML ]" ;
+    aria:relatedConcept "link" .
+
+aria:Caption a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Section ;
+    rdfs:label "caption"@en ;
+    rdfs:comment "Taxonomic role caption of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "caption" .
+
+aria:Caption aria:superclassRole aria:Section ;
+    aria:prohibitsAttribute aria:Label ;
+    aria:prohibitsAttribute aria:Labelledby ;
+    aria:requiresContextRole aria:Figure ;
+    aria:requiresContextRole aria:Grid ;
+    aria:requiresContextRole aria:Table ;
+    aria:requiresContextRole aria:Treegrid ;
+    aria:roleCategory aria:documentStructureRoles ;
+    aria:nameProhibited true ;
+    aria:relatedConcept "<caption> in [ HTML ] <figcaption> in [ HTML ]" .
+
+aria:Cell a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Section ;
+    rdfs:label "cell"@en ;
+    rdfs:comment "Taxonomic role cell of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "cell" .
+
+aria:Cell aria:superclassRole aria:Section ;
+    aria:supportsAttribute aria:Colindex ;
+    aria:supportsAttribute aria:Colspan ;
+    aria:supportsAttribute aria:Rowindex ;
+    aria:supportsAttribute aria:Rowspan ;
+    aria:requiresContextRole aria:Row ;
+    aria:roleCategory aria:documentStructureRoles ;
+    aria:nameFromAuthor true ;
+    aria:nameFromContent true ;
+    aria:baseConcept "<td> in [ HTML ]" .
+
+aria:Checkbox a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Input ;
+    rdfs:label "checkbox"@en ;
+    rdfs:comment "Taxonomic role checkbox of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "checkbox" .
+
+aria:Checkbox aria:superclassRole aria:Input ;
+    aria:requiresAttribute aria:Checked ;
+    aria:supportsAttribute aria:Errormessage ;
+    aria:supportsAttribute aria:Expanded ;
+    aria:supportsAttribute aria:Invalid ;
+    aria:supportsAttribute aria:Readonly ;
+    aria:supportsAttribute aria:Required ;
+    aria:roleCategory aria:widgetRoles ;
+    aria:nameFromAuthor true ;
+    aria:nameFromContent true ;
+    aria:nameRequired true ;
+    aria:childrenPresentational true ;
+    aria:relatedConcept """<input[type="checkbox"]> in [ HTML ] option""" .
+
+aria:Code a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Section ;
+    rdfs:label "code"@en ;
+    rdfs:comment "Taxonomic role code of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "code" .
+
+aria:Code aria:superclassRole aria:Section ;
+    aria:prohibitsAttribute aria:Label ;
+    aria:prohibitsAttribute aria:Labelledby ;
+    aria:nameProhibited true ;
+    aria:relatedConcept "<code> in [ HTML ]" .
+
+aria:Columnheader a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Cell, aria:Gridcell, aria:Sectionhead ;
+    rdfs:label "columnheader"@en ;
+    rdfs:comment "Taxonomic role columnheader of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "columnheader" .
+
+aria:Columnheader aria:superclassRole aria:Cell ;
+    aria:superclassRole aria:Gridcell ;
+    aria:superclassRole aria:Sectionhead ;
+    aria:supportsAttribute aria:Sort ;
+    aria:requiresContextRole aria:Row ;
+    aria:roleCategory aria:documentStructureRoles ;
+    aria:nameFromAuthor true ;
+    aria:nameFromContent true ;
+    aria:nameRequired true ;
+    aria:baseConcept """<th[scope="col"]> in [ HTML ]""" .
+
+aria:Combobox a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Input ;
+    rdfs:label "combobox"@en ;
+    rdfs:comment "Taxonomic role combobox of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "combobox" .
+
+aria:Combobox aria:superclassRole aria:Input ;
+    aria:requiresAttribute aria:Controls ;
+    aria:requiresAttribute aria:Expanded ;
+    aria:supportsAttribute aria:Activedescendant ;
+    aria:supportsAttribute aria:Autocomplete ;
+    aria:supportsAttribute aria:Errormessage ;
+    aria:supportsAttribute aria:Haspopup ;
+    aria:supportsAttribute aria:Invalid ;
+    aria:supportsAttribute aria:Readonly ;
+    aria:supportsAttribute aria:Required ;
+    aria:roleCategory aria:widgetRoles ;
+    aria:nameFromAuthor true ;
+    aria:nameRequired true ;
+    aria:relatedConcept "<select> in [ HTML ]" ;
+    aria:implicitValue "Implicit Value for Role: Default for aria-haspopup is listbox ." .
+
+aria:Command a owl:Class, gufo:SubKind, aria:Role, aria:AbstractRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Widget ;
+    rdfs:label "command"@en ;
+    rdfs:comment "Taxonomic role command of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind. Authors are not to place this role token on a host element. The class stays a taxonomic parent of its concrete descendants."@en ;
+    cov:clauseNumber "command" .
+
+aria:Command aria:superclassRole aria:Widget ;
+    aria:nameFromAuthor true .
+
+aria:Complementary a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Landmark ;
+    rdfs:label "complementary"@en ;
+    rdfs:comment "Taxonomic role complementary of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "complementary" .
+
+aria:Complementary aria:superclassRole aria:Landmark ;
+    aria:roleCategory aria:landmarkRoles ;
+    aria:nameFromAuthor true .
+
+aria:Composite a owl:Class, gufo:SubKind, aria:Role, aria:AbstractRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Widget ;
+    rdfs:label "composite"@en ;
+    rdfs:comment "Taxonomic role composite of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind. Authors are not to place this role token on a host element. The class stays a taxonomic parent of its concrete descendants."@en ;
+    cov:clauseNumber "composite" .
+
+aria:Composite aria:superclassRole aria:Widget ;
+    aria:supportsAttribute aria:Activedescendant ;
+    aria:supportsAttribute aria:Disabled ;
+    aria:nameFromAuthor true .
+
+aria:Contentinfo a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Landmark ;
+    rdfs:label "contentinfo"@en ;
+    rdfs:comment "Taxonomic role contentinfo of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "contentinfo" .
+
+aria:Contentinfo aria:superclassRole aria:Landmark ;
+    aria:roleCategory aria:landmarkRoles ;
+    aria:nameFromAuthor true .
+
+aria:Definition a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Section ;
+    rdfs:label "definition"@en ;
+    rdfs:comment "Taxonomic role definition of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "definition" .
+
+aria:Definition aria:superclassRole aria:Section ;
+    aria:roleCategory aria:documentStructureRoles ;
+    aria:nameFromAuthor true .
+
+aria:Deletion a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Section ;
+    rdfs:label "deletion"@en ;
+    rdfs:comment "Taxonomic role deletion of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "deletion" .
+
+aria:Deletion aria:superclassRole aria:Section ;
+    aria:prohibitsAttribute aria:Label ;
+    aria:prohibitsAttribute aria:Labelledby ;
+    aria:roleCategory aria:documentStructureRoles ;
+    aria:nameProhibited true ;
+    aria:relatedConcept "<del> in [ HTML ]" .
+
+aria:Dialog a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Window ;
+    rdfs:label "dialog"@en ;
+    rdfs:comment "Taxonomic role dialog of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "dialog" .
+
+aria:Dialog aria:superclassRole aria:Window ;
+    aria:roleCategory aria:windowRoles ;
+    aria:nameFromAuthor true ;
+    aria:nameRequired true .
+
+aria:Directory a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:List ;
+    rdfs:label "directory"@en ;
+    rdfs:comment "Taxonomic role directory of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "directory" .
+
+aria:Directory aria:superclassRole aria:List ;
+    aria:roleCategory aria:documentStructureRoles ;
+    aria:nameFromAuthor true .
+
+aria:DocRole a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Structure ;
+    rdfs:label "document"@en ;
+    rdfs:comment "Taxonomic role document of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "document" .
+
+aria:DocRole aria:superclassRole aria:Structure ;
+    aria:roleCategory aria:documentStructureRoles ;
+    aria:nameFromAuthor true ;
+    aria:nameRequired false .
+
+aria:Emphasis a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Section ;
+    rdfs:label "emphasis"@en ;
+    rdfs:comment "Taxonomic role emphasis of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "emphasis" .
+
+aria:Emphasis aria:superclassRole aria:Section ;
+    aria:prohibitsAttribute aria:Label ;
+    aria:prohibitsAttribute aria:Labelledby ;
+    aria:roleCategory aria:documentStructureRoles ;
+    aria:nameProhibited true ;
+    aria:relatedConcept "<em> in [ HTML ]" .
+
+aria:Feed a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:List ;
+    rdfs:label "feed"@en ;
+    rdfs:comment "Taxonomic role feed of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "feed" .
+
+aria:Feed aria:superclassRole aria:List ;
+    aria:requiresOwnedRole aria:Article ;
+    aria:roleCategory aria:documentStructureRoles ;
+    aria:nameFromAuthor true ;
+    aria:nameRequired false .
+
+aria:Figure a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Section ;
+    rdfs:label "figure"@en ;
+    rdfs:comment "Taxonomic role figure of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "figure" .
+
+aria:Figure aria:superclassRole aria:Section ;
+    aria:roleCategory aria:documentStructureRoles ;
+    aria:nameFromAuthor true ;
+    aria:nameRequired false ;
+    aria:relatedConcept "<figure> in [ HTML ]" .
+
+aria:Form a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Landmark ;
+    rdfs:label "form"@en ;
+    rdfs:comment "Taxonomic role form of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "form" .
+
+aria:Form aria:superclassRole aria:Landmark ;
+    aria:roleCategory aria:landmarkRoles ;
+    aria:nameFromAuthor true ;
+    aria:nameRequired true ;
+    aria:baseConcept "<form> in [ HTML ]" .
+
+aria:Generic a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Structure ;
+    rdfs:label "generic"@en ;
+    rdfs:comment "Taxonomic role generic of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "generic" .
+
+aria:Generic aria:superclassRole aria:Structure ;
+    aria:prohibitsAttribute aria:Label ;
+    aria:prohibitsAttribute aria:Labelledby ;
+    aria:prohibitsAttribute aria:Roledescription ;
+    aria:roleCategory aria:documentStructureRoles ;
+    aria:nameProhibited true ;
+    aria:relatedConcept "HTML div , HTML span" .
+
+aria:Grid a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Composite, aria:Table ;
+    rdfs:label "grid"@en ;
+    rdfs:comment "Taxonomic role grid of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "grid" .
+
+aria:Grid aria:superclassRole aria:Composite ;
+    aria:superclassRole aria:Table ;
+    aria:supportsAttribute aria:Multiselectable ;
+    aria:supportsAttribute aria:Readonly ;
+    aria:requiresOwnedRole aria:Row ;
+    aria:requiresOwnedRole aria:Rowgroup ;
+    aria:requiresOwnedRole aria:Row ;
+    aria:roleCategory aria:widgetRoles ;
+    aria:nameFromAuthor true ;
+    aria:nameRequired true ;
+    aria:baseConcept "<table> in [ HTML ]" .
+
+aria:Gridcell a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Cell, aria:Widget ;
+    rdfs:label "gridcell"@en ;
+    rdfs:comment "Taxonomic role gridcell of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "gridcell" .
+
+aria:Gridcell aria:superclassRole aria:Cell ;
+    aria:superclassRole aria:Widget ;
+    aria:supportsAttribute aria:Disabled ;
+    aria:supportsAttribute aria:Errormessage ;
+    aria:supportsAttribute aria:Expanded ;
+    aria:supportsAttribute aria:Haspopup ;
+    aria:supportsAttribute aria:Invalid ;
+    aria:supportsAttribute aria:Readonly ;
+    aria:supportsAttribute aria:Required ;
+    aria:supportsAttribute aria:Selected ;
+    aria:requiresContextRole aria:Row ;
+    aria:roleCategory aria:widgetRoles ;
+    aria:nameFromAuthor true ;
+    aria:nameFromContent true ;
+    aria:baseConcept "<td> in [ HTML ]" .
+
+aria:Group a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Section ;
+    rdfs:label "group"@en ;
+    rdfs:comment "Taxonomic role group of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "group" .
+
+aria:Group aria:superclassRole aria:Section ;
+    aria:supportsAttribute aria:Activedescendant ;
+    aria:supportsAttribute aria:Disabled ;
+    aria:roleCategory aria:documentStructureRoles ;
+    aria:nameFromAuthor true ;
+    aria:relatedConcept "<fieldset> in [ HTML ]" .
+
+aria:Heading a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Sectionhead ;
+    rdfs:label "heading"@en ;
+    rdfs:comment "Taxonomic role heading of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "heading" .
+
+aria:Heading aria:superclassRole aria:Sectionhead ;
+    aria:requiresAttribute aria:Level ;
+    aria:roleCategory aria:documentStructureRoles ;
+    aria:nameFromAuthor true ;
+    aria:nameFromContent true ;
+    aria:nameRequired true ;
+    aria:relatedConcept "<h1> , <h2> , <h3> , <h4> , <h5> , and <h6> in [ HTML ]" .
+
+aria:Img a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Section ;
+    rdfs:label "img"@en ;
+    rdfs:comment "Taxonomic role img of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "img" .
+
+aria:Img aria:superclassRole aria:Section ;
+    aria:roleCategory aria:documentStructureRoles ;
+    aria:nameFromAuthor true ;
+    aria:nameRequired true ;
+    aria:childrenPresentational true ;
+    aria:relatedConcept "<img> in [ HTML ]" .
+
+aria:Input a owl:Class, gufo:SubKind, aria:Role, aria:AbstractRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Widget ;
+    rdfs:label "input"@en ;
+    rdfs:comment "Taxonomic role input of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind. Authors are not to place this role token on a host element. The class stays a taxonomic parent of its concrete descendants."@en ;
+    cov:clauseNumber "input" .
+
+aria:Input aria:superclassRole aria:Widget ;
+    aria:supportsAttribute aria:Disabled ;
+    aria:nameFromAuthor true .
+
+aria:Insertion a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Section ;
+    rdfs:label "insertion"@en ;
+    rdfs:comment "Taxonomic role insertion of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "insertion" .
+
+aria:Insertion aria:superclassRole aria:Section ;
+    aria:prohibitsAttribute aria:Label ;
+    aria:prohibitsAttribute aria:Labelledby ;
+    aria:roleCategory aria:documentStructureRoles ;
+    aria:nameProhibited true ;
+    aria:relatedConcept "<ins> in [ HTML ]" .
+
+aria:Landmark a owl:Class, gufo:SubKind, aria:Role, aria:AbstractRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Section ;
+    rdfs:label "landmark"@en ;
+    rdfs:comment "Taxonomic role landmark of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind. Authors are not to place this role token on a host element. The class stays a taxonomic parent of its concrete descendants."@en ;
+    cov:clauseNumber "landmark" .
+
+aria:Landmark aria:superclassRole aria:Section ;
+    aria:nameFromAuthor true ;
+    aria:nameRequired false .
+
+aria:Link a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Command ;
+    rdfs:label "link"@en ;
+    rdfs:comment "Taxonomic role link of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "link" .
+
+aria:Link aria:superclassRole aria:Command ;
+    aria:supportsAttribute aria:Disabled ;
+    aria:supportsAttribute aria:Expanded ;
+    aria:supportsAttribute aria:Haspopup ;
+    aria:roleCategory aria:widgetRoles ;
+    aria:nameFromAuthor true ;
+    aria:nameFromContent true ;
+    aria:nameRequired true ;
+    aria:relatedConcept "<a> in [ HTML ] <link> in [ HTML ]" .
+
+aria:List a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Section ;
+    rdfs:label "list"@en ;
+    rdfs:comment "Taxonomic role list of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "list" .
+
+aria:List aria:superclassRole aria:Section ;
+    aria:requiresOwnedRole aria:Listitem ;
+    aria:roleCategory aria:documentStructureRoles ;
+    aria:nameFromAuthor true ;
+    aria:baseConcept "<ol> in [ HTML ] <ul> in [ HTML ]" .
+
+aria:Listbox a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Select ;
+    rdfs:label "listbox"@en ;
+    rdfs:comment "Taxonomic role listbox of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "listbox" .
+
+aria:Listbox aria:superclassRole aria:Select ;
+    aria:supportsAttribute aria:Errormessage ;
+    aria:supportsAttribute aria:Expanded ;
+    aria:supportsAttribute aria:Invalid ;
+    aria:supportsAttribute aria:Multiselectable ;
+    aria:supportsAttribute aria:Readonly ;
+    aria:supportsAttribute aria:Required ;
+    aria:requiresOwnedRole aria:Group ;
+    aria:requiresOwnedRole aria:Option ;
+    aria:requiresOwnedRole aria:Option ;
+    aria:roleCategory aria:widgetRoles ;
+    aria:nameFromAuthor true ;
+    aria:nameRequired true ;
+    aria:relatedConcept "list <select> in [ HTML ]" ;
+    aria:implicitValue "Implicit Value for Role: Default for aria-orientation is vertical ." .
+
+aria:Listitem a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Section ;
+    rdfs:label "listitem"@en ;
+    rdfs:comment "Taxonomic role listitem of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "listitem" .
+
+aria:Listitem aria:superclassRole aria:Section ;
+    aria:supportsAttribute aria:Level ;
+    aria:supportsAttribute aria:Posinset ;
+    aria:supportsAttribute aria:Setsize ;
+    aria:requiresContextRole aria:Directory ;
+    aria:requiresContextRole aria:List ;
+    aria:roleCategory aria:documentStructureRoles ;
+    aria:nameFromAuthor true ;
+    aria:baseConcept "<li> in [ HTML ]" .
+
+aria:Log a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Section ;
+    rdfs:label "log"@en ;
+    rdfs:comment "Taxonomic role log of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "log" .
+
+aria:Log aria:superclassRole aria:Section ;
+    aria:roleCategory aria:liveRegionRoles ;
+    aria:nameFromAuthor true ;
+    aria:implicitValue "Implicit Value for Role: Default for aria-live is polite ." .
+
+aria:Main a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Landmark ;
+    rdfs:label "main"@en ;
+    rdfs:comment "Taxonomic role main of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "main" .
+
+aria:Main aria:superclassRole aria:Landmark ;
+    aria:roleCategory aria:landmarkRoles ;
+    aria:nameFromAuthor true .
+
+aria:Marquee a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Section ;
+    rdfs:label "marquee"@en ;
+    rdfs:comment "Taxonomic role marquee of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "marquee" .
+
+aria:Marquee aria:superclassRole aria:Section ;
+    aria:roleCategory aria:liveRegionRoles ;
+    aria:nameFromAuthor true ;
+    aria:nameRequired true .
+
+aria:Math a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject ;
+    rdfs:label "math"@en ;
+    rdfs:comment "Taxonomic role math of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "math" .
+
+aria:Math aria:roleCategory aria:documentStructureRoles .
+
+aria:Menu a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Select ;
+    rdfs:label "menu"@en ;
+    rdfs:comment "Taxonomic role menu of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "menu" .
+
+aria:Menu aria:superclassRole aria:Select ;
+    aria:requiresOwnedRole aria:Group ;
+    aria:requiresOwnedRole aria:Menuitem ;
+    aria:requiresOwnedRole aria:Group ;
+    aria:requiresOwnedRole aria:Menuitemradio ;
+    aria:requiresOwnedRole aria:Group ;
+    aria:requiresOwnedRole aria:Menuitemcheckbox ;
+    aria:requiresOwnedRole aria:Menuitem ;
+    aria:requiresOwnedRole aria:Menuitemcheckbox ;
+    aria:requiresOwnedRole aria:Menuitemradio ;
+    aria:roleCategory aria:widgetRoles ;
+    aria:nameFromAuthor true ;
+    aria:relatedConcept "list" ;
+    aria:implicitValue "Implicit Value for Role: Default for aria-orientation is vertical ." .
+
+aria:Menubar a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Menu ;
+    rdfs:label "menubar"@en ;
+    rdfs:comment "Taxonomic role menubar of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "menubar" .
+
+aria:Menubar aria:superclassRole aria:Menu ;
+    aria:requiresOwnedRole aria:Group ;
+    aria:requiresOwnedRole aria:Menuitem ;
+    aria:requiresOwnedRole aria:Group ;
+    aria:requiresOwnedRole aria:Menuitemradio ;
+    aria:requiresOwnedRole aria:Group ;
+    aria:requiresOwnedRole aria:Menuitemcheckbox ;
+    aria:requiresOwnedRole aria:Menuitem ;
+    aria:requiresOwnedRole aria:Menuitemcheckbox ;
+    aria:requiresOwnedRole aria:Menuitemradio ;
+    aria:roleCategory aria:widgetRoles ;
+    aria:nameFromAuthor true ;
+    aria:relatedConcept "toolbar" ;
+    aria:implicitValue "Implicit Value for Role: Default for aria-orientation is horizontal ." .
+
+aria:Menuitem a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Command ;
+    rdfs:label "menuitem"@en ;
+    rdfs:comment "Taxonomic role menuitem of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "menuitem" .
+
+aria:Menuitem aria:superclassRole aria:Command ;
+    aria:supportsAttribute aria:Disabled ;
+    aria:supportsAttribute aria:Expanded ;
+    aria:supportsAttribute aria:Haspopup ;
+    aria:supportsAttribute aria:Posinset ;
+    aria:supportsAttribute aria:Setsize ;
+    aria:requiresContextRole aria:Group ;
+    aria:requiresContextRole aria:Menu ;
+    aria:requiresContextRole aria:Menubar ;
+    aria:roleCategory aria:widgetRoles ;
+    aria:nameFromAuthor true ;
+    aria:nameFromContent true ;
+    aria:nameRequired true ;
+    aria:relatedConcept "listitem option" .
+
+aria:Menuitemcheckbox a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Menuitem ;
+    rdfs:label "menuitemcheckbox"@en ;
+    rdfs:comment "Taxonomic role menuitemcheckbox of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "menuitemcheckbox" .
+
+aria:Menuitemcheckbox aria:superclassRole aria:Menuitem ;
+    aria:requiresAttribute aria:Checked ;
+    aria:requiresContextRole aria:Group ;
+    aria:requiresContextRole aria:Menu ;
+    aria:requiresContextRole aria:Menubar ;
+    aria:roleCategory aria:widgetRoles ;
+    aria:nameFromAuthor true ;
+    aria:nameFromContent true ;
+    aria:nameRequired true ;
+    aria:childrenPresentational true ;
+    aria:relatedConcept "menuitem" .
+
+aria:Menuitemradio a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Menuitemcheckbox ;
+    rdfs:label "menuitemradio"@en ;
+    rdfs:comment "Taxonomic role menuitemradio of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "menuitemradio" .
+
+aria:Menuitemradio aria:superclassRole aria:Menuitemcheckbox ;
+    aria:requiresContextRole aria:Group ;
+    aria:requiresContextRole aria:Menu ;
+    aria:requiresContextRole aria:Menubar ;
+    aria:roleCategory aria:widgetRoles ;
+    aria:nameFromAuthor true ;
+    aria:nameFromContent true ;
+    aria:nameRequired true ;
+    aria:childrenPresentational true ;
+    aria:relatedConcept "menuitem" .
+
+aria:Meter a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Range ;
+    rdfs:label "meter"@en ;
+    rdfs:comment "Taxonomic role meter of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "meter" .
+
+aria:Meter aria:superclassRole aria:Range ;
+    aria:requiresAttribute aria:Valuenow ;
+    aria:roleCategory aria:documentStructureRoles ;
+    aria:nameFromAuthor true ;
+    aria:nameRequired true ;
+    aria:childrenPresentational true ;
+    aria:relatedConcept "<meter> in [ HTML ]" ;
+    aria:implicitValue "Implicit Value for Role: Default for aria-valuemin is 0 . Default for aria-value" .
+
+aria:Navigation a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Landmark ;
+    rdfs:label "navigation"@en ;
+    rdfs:comment "Taxonomic role navigation of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "navigation" .
+
+aria:Navigation aria:superclassRole aria:Landmark ;
+    aria:roleCategory aria:landmarkRoles ;
+    aria:nameFromAuthor true ;
+    aria:relatedConcept "<nav> in [ HTML ]" .
+
+aria:NoneRole a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject ;
+    rdfs:label "none"@en ;
+    rdfs:comment "Taxonomic role none of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "none" .
+
+aria:NoneRole aria:roleCategory aria:documentStructureRoles .
+
+aria:Note a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Section ;
+    rdfs:label "note"@en ;
+    rdfs:comment "Taxonomic role note of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "note" .
+
+aria:Note aria:superclassRole aria:Section ;
+    aria:roleCategory aria:documentStructureRoles ;
+    aria:nameFromAuthor true .
+
+aria:Option a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Input ;
+    rdfs:label "option"@en ;
+    rdfs:comment "Taxonomic role option of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "option" .
+
+aria:Option aria:superclassRole aria:Input ;
+    aria:requiresAttribute aria:Selected ;
+    aria:supportsAttribute aria:Checked ;
+    aria:supportsAttribute aria:Posinset ;
+    aria:supportsAttribute aria:Setsize ;
+    aria:requiresContextRole aria:Group ;
+    aria:requiresContextRole aria:Listbox ;
+    aria:roleCategory aria:widgetRoles ;
+    aria:nameFromAuthor true ;
+    aria:nameFromContent true ;
+    aria:nameRequired true ;
+    aria:childrenPresentational true ;
+    aria:baseConcept "<option> in [ HTML ]" ;
+    aria:relatedConcept "listitem" ;
+    aria:implicitValue "Implicit Value for Role: Default for aria-selected is false ." .
+
+aria:Paragraph a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Section ;
+    rdfs:label "paragraph"@en ;
+    rdfs:comment "Taxonomic role paragraph of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "paragraph" .
+
+aria:Paragraph aria:superclassRole aria:Section ;
+    aria:prohibitsAttribute aria:Label ;
+    aria:prohibitsAttribute aria:Labelledby ;
+    aria:roleCategory aria:documentStructureRoles ;
+    aria:nameProhibited true ;
+    aria:relatedConcept "<p> in [ HTML ]" .
+
+aria:Presentation a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject ;
+    rdfs:label "presentation"@en ;
+    rdfs:comment "Taxonomic role presentation of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "presentation" .
+
+aria:Presentation aria:roleCategory aria:documentStructureRoles .
+
+aria:Progressbar a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Range, aria:Widget ;
+    rdfs:label "progressbar"@en ;
+    rdfs:comment "Taxonomic role progressbar of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "progressbar" .
+
+aria:Progressbar aria:superclassRole aria:Range ;
+    aria:superclassRole aria:Widget ;
+    aria:roleCategory aria:widgetRoles ;
+    aria:nameFromAuthor true ;
+    aria:nameRequired true ;
+    aria:childrenPresentational true ;
+    aria:relatedConcept "status" ;
+    aria:implicitValue "Implicit Value for Role: Default for aria-valuemin is 0 . Default for aria-value" .
+
+aria:Radio a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Input ;
+    rdfs:label "radio"@en ;
+    rdfs:comment "Taxonomic role radio of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "radio" .
+
+aria:Radio aria:superclassRole aria:Input ;
+    aria:requiresAttribute aria:Checked ;
+    aria:supportsAttribute aria:Posinset ;
+    aria:supportsAttribute aria:Setsize ;
+    aria:roleCategory aria:widgetRoles ;
+    aria:nameFromAuthor true ;
+    aria:nameFromContent true ;
+    aria:nameRequired true ;
+    aria:childrenPresentational true ;
+    aria:relatedConcept """<input[type="radio"]> in [ HTML ]""" .
+
+aria:Radiogroup a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Select ;
+    rdfs:label "radiogroup"@en ;
+    rdfs:comment "Taxonomic role radiogroup of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "radiogroup" .
+
+aria:Radiogroup aria:superclassRole aria:Select ;
+    aria:supportsAttribute aria:Errormessage ;
+    aria:supportsAttribute aria:Invalid ;
+    aria:supportsAttribute aria:Readonly ;
+    aria:supportsAttribute aria:Required ;
+    aria:requiresOwnedRole aria:Radio ;
+    aria:roleCategory aria:widgetRoles ;
+    aria:nameFromAuthor true ;
+    aria:nameRequired true .
+
+aria:Range a owl:Class, gufo:SubKind, aria:Role, aria:AbstractRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Structure ;
+    rdfs:label "range"@en ;
+    rdfs:comment "Taxonomic role range of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind. Authors are not to place this role token on a host element. The class stays a taxonomic parent of its concrete descendants."@en ;
+    cov:clauseNumber "range" .
+
+aria:Range aria:superclassRole aria:Structure ;
+    aria:supportsAttribute aria:Valuemax ;
+    aria:supportsAttribute aria:Valuemin ;
+    aria:supportsAttribute aria:Valuenow ;
+    aria:supportsAttribute aria:Valuetext ;
+    aria:nameFromAuthor true .
+
+aria:Region a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Landmark ;
+    rdfs:label "region"@en ;
+    rdfs:comment "Taxonomic role region of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "region" .
+
+aria:Region aria:superclassRole aria:Landmark ;
+    aria:roleCategory aria:landmarkRoles ;
+    aria:nameFromAuthor true ;
+    aria:nameRequired true ;
+    aria:relatedConcept "<section> in [ HTML ]" .
+
+aria:Roletype a owl:Class, gufo:SubKind, aria:Role, aria:AbstractRole ;
+    rdfs:subClassOf aria:AccessibleObject ;
+    rdfs:label "roletype"@en ;
+    rdfs:comment "Taxonomic role roletype of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind. Authors are not to place this role token on a host element. The class stays a taxonomic parent of its concrete descendants."@en ;
+    cov:clauseNumber "roletype" .
+
+aria:Roletype aria:supportsAttribute aria:Atomic ;
+    aria:supportsAttribute aria:Busy ;
+    aria:supportsAttribute aria:Controls ;
+    aria:supportsAttribute aria:Current ;
+    aria:supportsAttribute aria:Describedby ;
+    aria:supportsAttribute aria:Details ;
+    aria:supportsAttribute aria:Disabled ;
+    aria:supportsAttribute aria:Dropeffect ;
+    aria:supportsAttribute aria:Errormessage ;
+    aria:supportsAttribute aria:Flowto ;
+    aria:supportsAttribute aria:Grabbed ;
+    aria:supportsAttribute aria:Haspopup ;
+    aria:supportsAttribute aria:Hidden ;
+    aria:supportsAttribute aria:Invalid ;
+    aria:supportsAttribute aria:Keyshortcuts ;
+    aria:supportsAttribute aria:Label ;
+    aria:supportsAttribute aria:Labelledby ;
+    aria:supportsAttribute aria:Live ;
+    aria:supportsAttribute aria:Owns ;
+    aria:supportsAttribute aria:Relevant ;
+    aria:supportsAttribute aria:Roledescription .
+
+aria:Row a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Group, aria:Widget ;
+    rdfs:label "row"@en ;
+    rdfs:comment "Taxonomic role row of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "row" .
+
+aria:Row aria:superclassRole aria:Group ;
+    aria:superclassRole aria:Widget ;
+    aria:supportsAttribute aria:Colindex ;
+    aria:supportsAttribute aria:Expanded ;
+    aria:supportsAttribute aria:Level ;
+    aria:supportsAttribute aria:Posinset ;
+    aria:supportsAttribute aria:Rowindex ;
+    aria:supportsAttribute aria:Setsize ;
+    aria:supportsAttribute aria:Selected ;
+    aria:requiresOwnedRole aria:Cell ;
+    aria:requiresOwnedRole aria:Columnheader ;
+    aria:requiresOwnedRole aria:Gridcell ;
+    aria:requiresOwnedRole aria:Rowheader ;
+    aria:requiresContextRole aria:Grid ;
+    aria:requiresContextRole aria:Rowgroup ;
+    aria:requiresContextRole aria:Table ;
+    aria:requiresContextRole aria:Treegrid ;
+    aria:roleCategory aria:documentStructureRoles ;
+    aria:nameFromAuthor true ;
+    aria:nameFromContent true ;
+    aria:baseConcept "<tr> in [ HTML ]" .
+
+aria:Rowgroup a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Structure ;
+    rdfs:label "rowgroup"@en ;
+    rdfs:comment "Taxonomic role rowgroup of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "rowgroup" .
+
+aria:Rowgroup aria:superclassRole aria:Structure ;
+    aria:requiresOwnedRole aria:Row ;
+    aria:requiresContextRole aria:Grid ;
+    aria:requiresContextRole aria:Table ;
+    aria:requiresContextRole aria:Treegrid ;
+    aria:roleCategory aria:documentStructureRoles ;
+    aria:nameFromAuthor true ;
+    aria:baseConcept "<tbody> , <tfoot> and <thead> in [ HTML ]" .
+
+aria:Rowheader a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Cell, aria:Gridcell, aria:Sectionhead ;
+    rdfs:label "rowheader"@en ;
+    rdfs:comment "Taxonomic role rowheader of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "rowheader" .
+
+aria:Rowheader aria:superclassRole aria:Cell ;
+    aria:superclassRole aria:Gridcell ;
+    aria:superclassRole aria:Sectionhead ;
+    aria:supportsAttribute aria:Expanded ;
+    aria:supportsAttribute aria:Sort ;
+    aria:requiresContextRole aria:Row ;
+    aria:roleCategory aria:documentStructureRoles ;
+    aria:nameFromAuthor true ;
+    aria:nameFromContent true ;
+    aria:nameRequired true ;
+    aria:baseConcept """<th[scope="row"]> in [ HTML ]""" .
+
+aria:Scrollbar a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Range, aria:Widget ;
+    rdfs:label "scrollbar"@en ;
+    rdfs:comment "Taxonomic role scrollbar of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "scrollbar" .
+
+aria:Scrollbar aria:superclassRole aria:Range ;
+    aria:superclassRole aria:Widget ;
+    aria:requiresAttribute aria:Controls ;
+    aria:requiresAttribute aria:Valuenow ;
+    aria:supportsAttribute aria:Disabled ;
+    aria:supportsAttribute aria:Orientation ;
+    aria:supportsAttribute aria:Valuemax ;
+    aria:supportsAttribute aria:Valuemin ;
+    aria:roleCategory aria:widgetRoles ;
+    aria:nameFromAuthor true ;
+    aria:nameRequired false ;
+    aria:childrenPresentational true ;
+    aria:implicitValue "Implicit Value for Role: Default for aria-orientation is vertical . Default for" .
+
+aria:Search a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Landmark ;
+    rdfs:label "search"@en ;
+    rdfs:comment "Taxonomic role search of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "search" .
+
+aria:Search aria:superclassRole aria:Landmark ;
+    aria:roleCategory aria:landmarkRoles ;
+    aria:nameFromAuthor true .
+
+aria:Searchbox a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Textbox ;
+    rdfs:label "searchbox"@en ;
+    rdfs:comment "Taxonomic role searchbox of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "searchbox" .
+
+aria:Searchbox aria:superclassRole aria:Textbox ;
+    aria:roleCategory aria:widgetRoles ;
+    aria:nameFromAuthor true ;
+    aria:nameRequired true ;
+    aria:baseConcept """<input[type="search"]> in [ HTML ]""" .
+
+aria:Section a owl:Class, gufo:SubKind, aria:Role, aria:AbstractRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Structure ;
+    rdfs:label "section"@en ;
+    rdfs:comment "Taxonomic role section of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind. Authors are not to place this role token on a host element. The class stays a taxonomic parent of its concrete descendants."@en ;
+    cov:clauseNumber "section" .
+
+aria:Section aria:superclassRole aria:Structure .
+
+aria:Sectionhead a owl:Class, gufo:SubKind, aria:Role, aria:AbstractRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Structure ;
+    rdfs:label "sectionhead"@en ;
+    rdfs:comment "Taxonomic role sectionhead of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind. Authors are not to place this role token on a host element. The class stays a taxonomic parent of its concrete descendants."@en ;
+    cov:clauseNumber "sectionhead" .
+
+aria:Sectionhead aria:superclassRole aria:Structure ;
+    aria:nameFromAuthor true ;
+    aria:nameFromContent true .
+
+aria:Select a owl:Class, gufo:SubKind, aria:Role, aria:AbstractRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Composite, aria:Group ;
+    rdfs:label "select"@en ;
+    rdfs:comment "Taxonomic role select of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind. Authors are not to place this role token on a host element. The class stays a taxonomic parent of its concrete descendants."@en ;
+    cov:clauseNumber "select" .
+
+aria:Select aria:superclassRole aria:Composite ;
+    aria:superclassRole aria:Group ;
+    aria:supportsAttribute aria:Orientation ;
+    aria:nameFromAuthor true .
+
+aria:Separator a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Structure, aria:Widget ;
+    rdfs:label "separator"@en ;
+    rdfs:comment "Taxonomic role separator of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "separator" .
+
+aria:Separator aria:superclassRole aria:Structure ;
+    aria:superclassRole aria:Widget ;
+    aria:requiresAttribute aria:Valuenow ;
+    aria:supportsAttribute aria:Disabled ;
+    aria:supportsAttribute aria:Orientation ;
+    aria:supportsAttribute aria:Valuemax ;
+    aria:supportsAttribute aria:Valuemin ;
+    aria:supportsAttribute aria:Valuetext ;
+    aria:roleCategory aria:widgetRoles ;
+    aria:roleCategory aria:documentStructureRoles ;
+    aria:nameFromAuthor true ;
+    aria:childrenPresentational true ;
+    aria:relatedConcept "<hr> in [ HTML ]" ;
+    aria:implicitValue "Implicit Value for Role: Default for aria-orientation is horizontal . Default fo" .
+
+aria:Slider a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Input, aria:Range ;
+    rdfs:label "slider"@en ;
+    rdfs:comment "Taxonomic role slider of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "slider" .
+
+aria:Slider aria:superclassRole aria:Input ;
+    aria:superclassRole aria:Range ;
+    aria:requiresAttribute aria:Valuenow ;
+    aria:supportsAttribute aria:Errormessage ;
+    aria:supportsAttribute aria:Haspopup ;
+    aria:supportsAttribute aria:Invalid ;
+    aria:supportsAttribute aria:Orientation ;
+    aria:supportsAttribute aria:Readonly ;
+    aria:supportsAttribute aria:Valuemax ;
+    aria:supportsAttribute aria:Valuemin ;
+    aria:roleCategory aria:widgetRoles ;
+    aria:nameFromAuthor true ;
+    aria:nameRequired true ;
+    aria:childrenPresentational true ;
+    aria:implicitValue "Implicit Value for Role: Default for aria-orientation is horizontal . Default fo" .
+
+aria:Spinbutton a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Composite, aria:Input, aria:Range ;
+    rdfs:label "spinbutton"@en ;
+    rdfs:comment "Taxonomic role spinbutton of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "spinbutton" .
+
+aria:Spinbutton aria:superclassRole aria:Composite ;
+    aria:superclassRole aria:Input ;
+    aria:superclassRole aria:Range ;
+    aria:supportsAttribute aria:Errormessage ;
+    aria:supportsAttribute aria:Invalid ;
+    aria:supportsAttribute aria:Readonly ;
+    aria:supportsAttribute aria:Required ;
+    aria:supportsAttribute aria:Valuemax ;
+    aria:supportsAttribute aria:Valuemin ;
+    aria:supportsAttribute aria:Valuenow ;
+    aria:supportsAttribute aria:Valuetext ;
+    aria:roleCategory aria:widgetRoles ;
+    aria:nameFromAuthor true ;
+    aria:nameRequired true ;
+    aria:implicitValue "Implicit Value for Role: Default for aria-valuemin is that there is no minimum v" .
+
+aria:Status a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Section ;
+    rdfs:label "status"@en ;
+    rdfs:comment "Taxonomic role status of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "status" .
+
+aria:Status aria:superclassRole aria:Section ;
+    aria:roleCategory aria:liveRegionRoles ;
+    aria:nameFromAuthor true ;
+    aria:implicitValue "Implicit Value for Role: Default for aria-live is polite . Default for aria-atom" .
+
+aria:Strong a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Section ;
+    rdfs:label "strong"@en ;
+    rdfs:comment "Taxonomic role strong of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "strong" .
+
+aria:Strong aria:superclassRole aria:Section ;
+    aria:prohibitsAttribute aria:Label ;
+    aria:prohibitsAttribute aria:Labelledby ;
+    aria:roleCategory aria:documentStructureRoles ;
+    aria:nameProhibited true ;
+    aria:relatedConcept "<strong> in [ HTML ]" .
+
+aria:Structure a owl:Class, gufo:SubKind, aria:Role, aria:AbstractRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Roletype ;
+    rdfs:label "structure"@en ;
+    rdfs:comment "Taxonomic role structure of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind. Authors are not to place this role token on a host element. The class stays a taxonomic parent of its concrete descendants."@en ;
+    cov:clauseNumber "structure" .
+
+aria:Structure aria:superclassRole aria:Roletype .
+
+aria:Subscript a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Section ;
+    rdfs:label "subscript"@en ;
+    rdfs:comment "Taxonomic role subscript of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "subscript" .
+
+aria:Subscript aria:superclassRole aria:Section ;
+    aria:prohibitsAttribute aria:Label ;
+    aria:prohibitsAttribute aria:Labelledby ;
+    aria:roleCategory aria:documentStructureRoles ;
+    aria:nameProhibited true ;
+    aria:relatedConcept "<sub> and <sup> in [ HTML ]" .
+
+aria:Superscript a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Section ;
+    rdfs:label "superscript"@en ;
+    rdfs:comment "Taxonomic role superscript of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "superscript" .
+
+aria:Superscript aria:superclassRole aria:Section ;
+    aria:prohibitsAttribute aria:Label ;
+    aria:prohibitsAttribute aria:Labelledby ;
+    aria:roleCategory aria:documentStructureRoles ;
+    aria:nameProhibited true ;
+    aria:relatedConcept "<sub> and <sup> in [ HTML ]" .
+
+aria:Switch a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Checkbox ;
+    rdfs:label "switch"@en ;
+    rdfs:comment "Taxonomic role switch of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "switch" .
+
+aria:Switch aria:superclassRole aria:Checkbox ;
+    aria:requiresAttribute aria:Checked ;
+    aria:roleCategory aria:widgetRoles ;
+    aria:nameFromAuthor true ;
+    aria:nameFromContent true ;
+    aria:nameRequired true ;
+    aria:childrenPresentational true ;
+    aria:relatedConcept "button" .
+
+aria:Tab a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Sectionhead, aria:Widget ;
+    rdfs:label "tab"@en ;
+    rdfs:comment "Taxonomic role tab of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "tab" .
+
+aria:Tab aria:superclassRole aria:Sectionhead ;
+    aria:superclassRole aria:Widget ;
+    aria:supportsAttribute aria:Disabled ;
+    aria:supportsAttribute aria:Expanded ;
+    aria:supportsAttribute aria:Haspopup ;
+    aria:supportsAttribute aria:Posinset ;
+    aria:supportsAttribute aria:Selected ;
+    aria:supportsAttribute aria:Setsize ;
+    aria:requiresContextRole aria:Tablist ;
+    aria:roleCategory aria:widgetRoles ;
+    aria:nameFromAuthor true ;
+    aria:nameFromContent true ;
+    aria:childrenPresentational true ;
+    aria:implicitValue "Implicit Value for Role: Default for aria-selected is false ." .
+
+aria:Table a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Section ;
+    rdfs:label "table"@en ;
+    rdfs:comment "Taxonomic role table of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "table" .
+
+aria:Table aria:superclassRole aria:Section ;
+    aria:supportsAttribute aria:Colcount ;
+    aria:supportsAttribute aria:Rowcount ;
+    aria:requiresOwnedRole aria:Row ;
+    aria:requiresOwnedRole aria:Rowgroup ;
+    aria:requiresOwnedRole aria:Row ;
+    aria:roleCategory aria:documentStructureRoles ;
+    aria:nameFromAuthor true ;
+    aria:nameRequired true ;
+    aria:baseConcept "<table> in [ HTML ]" .
+
+aria:Tablist a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Composite ;
+    rdfs:label "tablist"@en ;
+    rdfs:comment "Taxonomic role tablist of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "tablist" .
+
+aria:Tablist aria:superclassRole aria:Composite ;
+    aria:supportsAttribute aria:Multiselectable ;
+    aria:supportsAttribute aria:Orientation ;
+    aria:requiresOwnedRole aria:Tab ;
+    aria:roleCategory aria:widgetRoles ;
+    aria:nameFromAuthor true ;
+    aria:implicitValue "Implicit Value for Role: Default for aria-orientation is horizontal ." .
+
+aria:Tabpanel a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Section ;
+    rdfs:label "tabpanel"@en ;
+    rdfs:comment "Taxonomic role tabpanel of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "tabpanel" .
+
+aria:Tabpanel aria:superclassRole aria:Section ;
+    aria:roleCategory aria:widgetRoles ;
+    aria:nameFromAuthor true ;
+    aria:nameRequired true .
+
+aria:Term a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Section ;
+    rdfs:label "term"@en ;
+    rdfs:comment "Taxonomic role term of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "term" .
+
+aria:Term aria:superclassRole aria:Section ;
+    aria:roleCategory aria:documentStructureRoles ;
+    aria:nameFromAuthor true ;
+    aria:relatedConcept "<dfn> in [ HTML ]" .
+
+aria:Textbox a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Input ;
+    rdfs:label "textbox"@en ;
+    rdfs:comment "Taxonomic role textbox of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "textbox" .
+
+aria:Textbox aria:superclassRole aria:Input ;
+    aria:supportsAttribute aria:Activedescendant ;
+    aria:supportsAttribute aria:Autocomplete ;
+    aria:supportsAttribute aria:Errormessage ;
+    aria:supportsAttribute aria:Haspopup ;
+    aria:supportsAttribute aria:Invalid ;
+    aria:supportsAttribute aria:Multiline ;
+    aria:supportsAttribute aria:Placeholder ;
+    aria:supportsAttribute aria:Readonly ;
+    aria:supportsAttribute aria:Required ;
+    aria:roleCategory aria:widgetRoles ;
+    aria:nameFromAuthor true ;
+    aria:nameRequired true ;
+    aria:relatedConcept """<textarea> in [ HTML ] <input[type="text"]> in [ HTML ]""" .
+
+aria:Time a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Section ;
+    rdfs:label "time"@en ;
+    rdfs:comment "Taxonomic role time of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "time" .
+
+aria:Time aria:superclassRole aria:Section ;
+    aria:roleCategory aria:documentStructureRoles ;
+    aria:nameFromAuthor true ;
+    aria:relatedConcept "<time> in [ HTML ]" .
+
+aria:Timer a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Status ;
+    rdfs:label "timer"@en ;
+    rdfs:comment "Taxonomic role timer of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "timer" .
+
+aria:Timer aria:superclassRole aria:Status ;
+    aria:roleCategory aria:liveRegionRoles ;
+    aria:nameFromAuthor true .
+
+aria:Toolbar a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Group ;
+    rdfs:label "toolbar"@en ;
+    rdfs:comment "Taxonomic role toolbar of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "toolbar" .
+
+aria:Toolbar aria:superclassRole aria:Group ;
+    aria:supportsAttribute aria:Orientation ;
+    aria:roleCategory aria:documentStructureRoles ;
+    aria:nameFromAuthor true ;
+    aria:relatedConcept "menubar" ;
+    aria:implicitValue "Implicit Value for Role: Default for aria-orientation is horizontal ." .
+
+aria:Tooltip a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Section ;
+    rdfs:label "tooltip"@en ;
+    rdfs:comment "Taxonomic role tooltip of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "tooltip" .
+
+aria:Tooltip aria:superclassRole aria:Section ;
+    aria:roleCategory aria:documentStructureRoles ;
+    aria:nameFromAuthor true ;
+    aria:nameFromContent true ;
+    aria:nameRequired true .
+
+aria:Tree a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Select ;
+    rdfs:label "tree"@en ;
+    rdfs:comment "Taxonomic role tree of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "tree" .
+
+aria:Tree aria:superclassRole aria:Select ;
+    aria:supportsAttribute aria:Errormessage ;
+    aria:supportsAttribute aria:Invalid ;
+    aria:supportsAttribute aria:Multiselectable ;
+    aria:supportsAttribute aria:Required ;
+    aria:requiresOwnedRole aria:Group ;
+    aria:requiresOwnedRole aria:Treeitem ;
+    aria:requiresOwnedRole aria:Treeitem ;
+    aria:roleCategory aria:widgetRoles ;
+    aria:nameFromAuthor true ;
+    aria:nameRequired true ;
+    aria:implicitValue "Implicit Value for Role: Default for aria-orientation is vertical ." .
+
+aria:Treegrid a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Grid, aria:Tree ;
+    rdfs:label "treegrid"@en ;
+    rdfs:comment "Taxonomic role treegrid of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "treegrid" .
+
+aria:Treegrid aria:superclassRole aria:Grid ;
+    aria:superclassRole aria:Tree ;
+    aria:requiresOwnedRole aria:Row ;
+    aria:requiresOwnedRole aria:Rowgroup ;
+    aria:requiresOwnedRole aria:Row ;
+    aria:roleCategory aria:widgetRoles ;
+    aria:nameFromAuthor true ;
+    aria:nameRequired true .
+
+aria:Treeitem a owl:Class, gufo:SubKind, aria:Role, aria:ConcreteRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Listitem, aria:Option ;
+    rdfs:label "treeitem"@en ;
+    rdfs:comment "Taxonomic role treeitem of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind."@en ;
+    cov:clauseNumber "treeitem" .
+
+aria:Treeitem aria:superclassRole aria:Listitem ;
+    aria:superclassRole aria:Option ;
+    aria:supportsAttribute aria:Expanded ;
+    aria:supportsAttribute aria:Haspopup ;
+    aria:requiresContextRole aria:Group ;
+    aria:requiresContextRole aria:Tree ;
+    aria:roleCategory aria:widgetRoles ;
+    aria:nameFromAuthor true ;
+    aria:nameFromContent true ;
+    aria:nameRequired true .
+
+aria:Widget a owl:Class, gufo:SubKind, aria:Role, aria:AbstractRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Roletype ;
+    rdfs:label "widget"@en ;
+    rdfs:comment "Taxonomic role widget of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind. Authors are not to place this role token on a host element. The class stays a taxonomic parent of its concrete descendants."@en ;
+    cov:clauseNumber "widget" .
+
+aria:Widget aria:superclassRole aria:Roletype .
+
+aria:Window a owl:Class, gufo:SubKind, aria:Role, aria:AbstractRole ;
+    rdfs:subClassOf aria:AccessibleObject, aria:Roletype ;
+    rdfs:label "window"@en ;
+    rdfs:comment "Taxonomic role window of an accessible object. Particular: object, via AccessibleObject. Stereotype: SubKind. Authors are not to place this role token on a host element. The class stays a taxonomic parent of its concrete descendants."@en ;
+    cov:clauseNumber "window" .
+
+aria:Window aria:superclassRole aria:Roletype ;
+    aria:supportsAttribute aria:Modal ;
+    aria:nameFromAuthor true .

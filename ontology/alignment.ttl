@@ -1,0 +1,25 @@
+@prefix aria: <https://hiltonroscoe.com/ns/gufo/aria#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix gufo: <http://purl.org/nemo/gufo#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#alignment> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/aria#> ;
+    dc:title "WAI-ARIA 1.2 alignment"@en ;
+    rdfs:comment "Alignment only. This module does not import DOM or HTML and does not declare alignsWith."@en .
+
+# No owner axiom of a DOM element is false of the alignment target: a DOM element remains a node of the DOM tree.
+# An accessible object is a node of the accessibility tree, so this is not a subclass.
+# Section 7.1 excludes some DOM elements from the accessibility tree.
+# Section 7.2 has the user agent provide an accessible object for a DOM element.
+<https://hiltonroscoe.com/ns/gufo/dom#Element> a owl:NamedIndividual .
+aria:AccessibleObject markup:alignsWith <https://hiltonroscoe.com/ns/gufo/dom#Element> .
+# No owner axiom of an HTML element is false of the alignment target: an HTML element remains an HTML element.
+# A host element may be an SVG element or a MathML element, so this is not a subclass.
+# HTML5 content models and parsing are false of those hosts.
+<https://hiltonroscoe.com/ns/gufo/html#Element> a owl:NamedIndividual .
+aria:HostElement markup:alignsWith <https://hiltonroscoe.com/ns/gufo/html#Element> .

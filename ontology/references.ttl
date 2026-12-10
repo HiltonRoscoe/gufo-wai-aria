@@ -1,0 +1,106 @@
+@prefix aria: <https://hiltonroscoe.com/ns/gufo/aria#> .
+@prefix cit: <https://hiltonroscoe.com/ns/gufo/citation#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+# Citation records. A reasoned module does not import this file.
+# Selectors Level 3 is not a citation individual: the host module imports it (T5).
+# T2 records name an ontology and a different modeled edition, and this file does not import that ontology.
+# T4 records name a publication and do not import an ontology.
+# Namespaces editions match. The record is T4 because this recommendation does not define an expanded name.
+
+<https://hiltonroscoe.com/ns/gufo/aria/references#> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/citation#> , <https://hiltonroscoe.com/ns/gufo/markup#> ;
+    dc:title "WAI-ARIA 1.2 citation records"@en ;
+    rdfs:comment "Bibliography of the recommendation of 6 June 2023. Not a domain module."@en .
+
+<https://hiltonroscoe.com/ns/gufo/dom#> a owl:Ontology ;
+    cit:modeledEdition "DOM Standard Review Draft, 15 June 2020" .
+aria:refDom a markup:ReferencedPublication ;
+    rdfs:label "DOM Standard"@en ;
+    cit:citedEdition "DOM Standard, Living Standard" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/dom#> ;
+    rdfs:comment "T2. Citation, not import, not subclass."@en .
+
+<https://hiltonroscoe.com/ns/gufo/html#> a owl:Ontology ;
+    cit:modeledEdition "HTML5, W3C Recommendation, 28 October 2014" .
+aria:refHtml a markup:ReferencedPublication ;
+    rdfs:label "HTML Standard"@en ;
+    cit:citedEdition "HTML Standard, Living Standard" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/html#> ;
+    rdfs:comment "T2. Citation, not import, not subclass."@en .
+
+<https://hiltonroscoe.com/ns/gufo/mathml#> a owl:Ontology ;
+    cit:modeledEdition "MathML Core, Candidate Recommendation Snapshot, 24 June 2025" .
+aria:refMathml a markup:ReferencedPublication ;
+    rdfs:label "MathML 3.0 2nd Edition"@en ;
+    cit:citedEdition "Mathematical Markup Language (MathML) Version 3.0 2nd Edition, 10 April 2014" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/mathml#> ;
+    rdfs:comment "T2. Citation only. The modeled ontology has no domain class, so there is no alignsWith."@en .
+
+<https://hiltonroscoe.com/ns/gufo/svg2#> a owl:Ontology ;
+    cit:modeledEdition "SVG 2, Candidate Recommendation Snapshot, 6 October 2026" .
+aria:refSvg a markup:ReferencedPublication ;
+    rdfs:label "SVG 2"@en ;
+    cit:citedEdition "Scalable Vector Graphics (SVG) 2, Candidate Recommendation, 4 October 2018" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/svg2#> ;
+    rdfs:comment "T2. Citation only. The modeled ontology has no domain class, so there is no alignsWith."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xmlns#> a owl:Ontology ;
+    cit:modeledEdition "Namespaces in XML 1.0 (Third Edition), 8 December 2009" .
+aria:refXmlns a markup:ReferencedPublication ;
+    rdfs:label "Namespaces in XML 1.0"@en ;
+    cit:citedEdition "Namespaces in XML 1.0 (Third Edition), 8 December 2009" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/xmlns#> ;
+    rdfs:comment "T4, not an import. Editions match. This recommendation does not define an expanded name, a namespace node, or a namespace-well-formed document."@en .
+
+aria:refAccname a markup:ReferencedPublication ;
+    rdfs:label "AccName 1.2"@en ;
+    cit:citedEdition "Accessible Name and Description Computation 1.2, Working Draft, 11 July 2019" ;
+    rdfs:comment "T4. No ontology."@en .
+aria:refCoreAam11 a markup:ReferencedPublication ;
+    rdfs:label "Core-AAM 1.1"@en ;
+    cit:citedEdition "Core Accessibility API Mappings 1.1, Recommendation, 14 December 2017" ;
+    rdfs:comment "T4. No ontology."@en .
+aria:refCoreAam12 a markup:ReferencedPublication ;
+    rdfs:label "Core-AAM 1.2"@en ;
+    cit:citedEdition "Core Accessibility API Mappings 1.2, Candidate Recommendation, 18 May 2023" ;
+    rdfs:comment "T4. No ontology. Not the later candidate draft."@en .
+aria:refRfc2119 a markup:ReferencedPublication ;
+    rdfs:label "RFC 2119"@en ;
+    cit:citedEdition "Key words for use in RFCs to Indicate Requirement Levels, March 1997" ;
+    rdfs:comment "T4. No ontology."@en .
+aria:refRoleAttribute a markup:ReferencedPublication ;
+    rdfs:label "Role Attribute 1.0"@en ;
+    cit:citedEdition "Role Attribute 1.0, Recommendation, 28 March 2013" ;
+    rdfs:comment "T4. No separate ontology. The host-language role attribute of this recommendation is aria:RoleAttribute."@en .
+aria:refUiEventsKey a markup:ReferencedPublication ;
+    rdfs:label "UI Events key values"@en ;
+    cit:citedEdition "UI Events KeyboardEvent key Values, Candidate Recommendation, 30 May 2023" ;
+    rdfs:comment "T4. No ontology. aria-keyshortcuts does not enumerate this vocabulary."@en .
+aria:refWebidl a markup:ReferencedPublication ;
+    rdfs:label "Web IDL"@en ;
+    cit:citedEdition "Web IDL Standard, Living Standard" ;
+    rdfs:comment "T4. No ontology."@en .
+aria:refWaiAria11 a markup:ReferencedPublication ;
+    rdfs:label "WAI-ARIA 1.1"@en ;
+    cit:citedEdition "Accessible Rich Internet Applications (WAI-ARIA) 1.1, Recommendation, 14 December 2017" ;
+    rdfs:comment "T4. Previous edition. No separate ontology."@en .
+aria:refHtmlAria a markup:ReferencedPublication ;
+    rdfs:label "ARIA in HTML"@en ;
+    cit:citedEdition "ARIA in HTML, Recommendation, 31 May 2023" ;
+    rdfs:comment "Informative reference. T4. No ontology."@en .
+aria:refPractices a markup:ReferencedPublication ;
+    rdfs:label "WAI-ARIA Authoring Practices 1.2"@en ;
+    cit:citedEdition "WAI-ARIA Authoring Practices 1.2, Working Group Note, 19 May 2022" ;
+    rdfs:comment "Informative reference. T4. No ontology."@en .
+aria:refWcag21 a markup:ReferencedPublication ;
+    rdfs:label "WCAG 2.1"@en ;
+    cit:citedEdition "Web Content Accessibility Guidelines (WCAG) 2.1, Recommendation, 5 June 2018" ;
+    rdfs:comment "Informative reference. T4. No ontology."@en .
+aria:refXsd a markup:ReferencedPublication ;
+    rdfs:label "XSD 1.1 Part 2"@en ;
+    cit:citedEdition "W3C XML Schema Definition Language (XSD) 1.1 Part 2: Datatypes, Recommendation, 5 April 2012" ;
+    rdfs:comment "Informative reference. T4. No ontology."@en .

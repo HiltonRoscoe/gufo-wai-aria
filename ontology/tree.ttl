@@ -1,0 +1,90 @@
+@prefix aria: <https://hiltonroscoe.com/ns/gufo/aria#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix gufo: <http://purl.org/nemo/gufo#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/aria#tree> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/aria#> ;
+    dc:title "WAI-ARIA 1.2 accessibility tree"@en ;
+    rdfs:comment "Accessible object, host element, and focus. Imports the spine only. An accessible object is a node of the accessibility tree. A host element is the host-language element for which a user agent may provide that object. Some host elements are excluded from the accessibility tree. The two classes are disjoint. Neither is a subclass of a DOM element or an HTML element."@en .
+
+aria:AccessibleObject a owl:Class, gufo:Kind ;
+    rdfs:subClassOf gufo:FunctionalComplex ;
+    rdfs:label "accessible object"@en ;
+    rdfs:comment "A node of the accessibility tree. Particular: object, via FunctionalComplex. Stereotype: Kind. The host element is a different object."@en ;
+    cov:clauseNumber "x7-2-including-elements-in-the-accessibility-tree" .
+
+aria:HostElement a owl:Class, gufo:Kind ;
+    rdfs:subClassOf gufo:FunctionalComplex ;
+    rdfs:label "host element"@en ;
+    rdfs:comment "The host-language element for which a user agent may provide an accessible object. Particular: object, via FunctionalComplex. Stereotype: Kind. The host may be HTML, SVG, or MathML."@en ;
+    cov:clauseNumber "x8-1-role-attribute" .
+
+aria:AccessibilityTree a owl:Class, gufo:Kind ;
+    rdfs:subClassOf gufo:FunctionalComplex ;
+    rdfs:label "accessibility tree"@en ;
+    rdfs:comment "The tree of accessible objects a user agent exposes. Particular: object, via FunctionalComplex. Stereotype: Kind."@en ;
+    cov:clauseNumber "x7-2-including-elements-in-the-accessibility-tree" .
+
+aria:UserAgent a owl:Class, gufo:Kind ;
+    rdfs:subClassOf gufo:FunctionalComplex ;
+    rdfs:label "user agent"@en ;
+    rdfs:comment "A program that builds an accessibility tree from host-language content. Particular: object, via FunctionalComplex. Stereotype: Kind."@en ;
+    cov:clauseNumber "x1-3-user-agent-support" .
+
+aria:TreeExclusion a owl:Class, gufo:AbstractIndividualType ;
+    rdfs:subClassOf markup:Constraint ;
+    rdfs:label "tree exclusion"@en ;
+    rdfs:comment "Particular: abstract individual. Stereotype: AbstractIndividualType. A host element may be kept out of the accessibility tree. No owner axiom of markup:Constraint is false of this class."@en ;
+    cov:clauseNumber "x7-1-excluding-elements-from-the-accessibility-tree" .
+
+aria:HostAttributeMode a owl:Class, gufo:Kind ;
+    rdfs:subClassOf gufo:IntrinsicMode ;
+    rdfs:label "host attribute mode"@en ;
+    rdfs:comment "A mode that inheres in a host element and carries a WAI-ARIA attribute. Particular: mode. Stereotype: Kind. The mode does not carry a literal."@en ;
+    cov:clauseNumber "x8-1-role-attribute" .
+
+aria:RoleAttribute a owl:Class, gufo:SubKind ;
+    rdfs:subClassOf aria:HostAttributeMode ;
+    rdfs:label "role attribute"@en ;
+    rdfs:comment "The host-language attribute whose token list names a role. Particular: mode, via HostAttributeMode. Stereotype: SubKind. The attribute links to a role individual. It does not carry a literal."@en ;
+    cov:clauseNumber "x8-1-role-attribute" .
+
+aria:StateAttribute a owl:Class, gufo:SubKind ;
+    rdfs:subClassOf aria:HostAttributeMode ;
+    rdfs:label "state and property attribute"@en ;
+    rdfs:comment "The host-language attribute that reflects a state or a property of an accessible object. Particular: mode, via HostAttributeMode. Stereotype: SubKind."@en ;
+    cov:clauseNumber "x8-2-state-and-property-attributes" .
+
+aria:FocusMove a owl:Class, gufo:EventType ;
+    rdfs:subClassOf gufo:Event ;
+    rdfs:label "focus move"@en ;
+    rdfs:comment "An event in which keyboard focus arrives at an accessible object. Particular: event. Stereotype: EventType."@en ;
+    cov:clauseNumber "x8-3-focus-navigation" .
+
+aria:HostElement owl:disjointWith aria:AccessibleObject .
+aria:exposes a owl:ObjectProperty ;
+    rdfs:label "exposes"@en ;
+    rdfs:comment "Relates an accessible object to the host element it is provided for."@en ;
+    rdfs:domain aria:AccessibleObject ;
+    rdfs:range aria:HostElement .
+aria:memberOf a owl:ObjectProperty ;
+    rdfs:label "member of"@en ;
+    rdfs:comment "Relates an accessible object to the accessibility tree that contains it."@en ;
+    rdfs:domain aria:AccessibleObject ;
+    rdfs:range aria:AccessibilityTree .
+aria:modeInheresIn a owl:ObjectProperty ;
+    rdfs:subPropertyOf gufo:inheresIn ;
+    rdfs:label "mode inheres in"@en ;
+    rdfs:comment "Relates a host attribute mode to the one host element it inheres in."@en ;
+    rdfs:domain aria:HostAttributeMode ;
+    rdfs:range aria:HostElement .
+aria:namesRole a owl:ObjectProperty ;
+    rdfs:label "names role"@en ;
+    rdfs:comment "Relates a role attribute to the role individual its token names. The mode does not carry a literal."@en ;
+    rdfs:domain aria:RoleAttribute ;
+    rdfs:range aria:Role .
